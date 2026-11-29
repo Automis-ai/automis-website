@@ -4,6 +4,10 @@
    «Come lavoriamo», Finder, founder e call sono i componenti originali del sito: portano i loro testi.
    Qui stanno hero, categorie e casi. Scritta pensando in portoghese europeo, non tradotta dall'inglese.
    I percorsi dei link sono senza prefisso di lingua. */
+import clinicaStats from "@/lib/clinicaStats";
+
+const C = clinicaStats("pt");
+
 export default {
   meta: {
     title: "Automis | Agência de IA para Marketing, Vendas e Administração",
@@ -42,12 +46,12 @@ export default {
     items: [
       {
         key: "clinica",
-        stat: "1.268",
-        statLabel: "chamadas em nove meses",
+        stat: C.total,
+        statLabel: "chamadas em " + C.months + " meses",
         client: "Clínica Santa Maria dos Olivais",
         meta: "Clínica dentária · Lisboa, PT",
         tag: "Rececionista de voz IA",
-        result: "Um assistente de voz no telefone da clínica: 1.268 chamadas em nove meses e 154 marcações.",
+        result: "Um assistente de voz no telefone da clínica: " + C.total + " chamadas em " + C.months + " meses e " + C.bookings + " marcações.",
         href: "/use-cases/clinica-santa-maria",
       },
       {

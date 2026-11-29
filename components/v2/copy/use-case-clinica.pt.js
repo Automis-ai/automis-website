@@ -1,7 +1,11 @@
 /* Caso Clínica Santa Maria dos Olivais (PT, pt-PT). Mesmas chaves, mesmos factos e mesmas cifras de use-case-clinica.it.js (a fonte de verdade).
-   Janela dos dados: de 1 de fevereiro a 10 de novembro de 2026 (as chamadas de novembro a janeiro eram testes da Automis e não contam).
+   Janela e números: data/clinica-stats.json via lib/clinicaStats.js, atualizados no dia 1 de cada mês (as chamadas de novembro a janeiro eram testes da Automis e não contam).
    Metadados e JSON-LD (com as FAQ) vêm de components/use-cases/clinica/meta.js, locale "pt"; as FAQ abaixo são palavra por palavra
    as desse schema. */
+import clinicaStats from "@/lib/clinicaStats";
+
+const C = clinicaStats("pt");
+
 export default {
   ui: {
     read: "Ver os resultados",
@@ -13,9 +17,9 @@ export default {
 
   hero: {
     eyebrow: "Caso de estudo",
-    title: "0 chamadas enviadas para o voicemail em nove meses numa clínica dentária",
+    title: "0 chamadas enviadas para o voicemail em " + C.months + " meses numa clínica dentária",
     highlight: "0 chamadas enviadas para o voicemail",
-    lead: "Cerca de 4.400 € por mês de faturação estimada e 154 marcações até 10 de novembro, com cerca de 22 chamadas por mês atendidas com a clínica fechada.",
+    lead: "Cerca de 4.400 € por mês de faturação estimada e " + C.bookings + " marcações até " + C.endDate + ", com cerca de " + C.afterHoursPerMonth + " chamadas por mês atendidas com a clínica fechada.",
     client: "Clínica Santa Maria dos Olivais",
     logo: "/assets/images/client-logos/clinica-santa-maria.png",
   },
@@ -42,24 +46,13 @@ export default {
     lead: "Não tentámos convencê-la com uma apresentação.",
     chart: {
       title: "Chamadas por mês",
-      total: "1.268 no total",
-      ariaLabel: "Chamadas recebidas pelo assistente em cada mês de 2026: fevereiro 81, março 45, abril 50, maio 34, junho 154, julho 168, agosto 275, setembro 169, outubro 239, novembro 53 (até ao dia 10).",
-      months: [
-        { label: "fev", value: 81 },
-        { label: "mar", value: 45 },
-        { label: "abr", value: 50 },
-        { label: "mai", value: 34 },
-        { label: "jun", value: 154 },
-        { label: "jul", value: 168 },
-        { label: "ago", value: 275 },
-        { label: "set", value: 169 },
-        { label: "out", value: 239 },
-        { label: "nov", value: 53 },
-      ],
+      total: C.total + " no total",
+      ariaLabel: C.chart.ariaLabel,
+      months: C.chart.months,
       markAt: 4,
       mark: "Junho · Google Maps",
-      year: "2026",
-      note: "Novembro até ao dia 10 (dados parciais).",
+      year: C.chart.year,
+      note: C.chart.note,
     },
     phases: [
       {
@@ -78,27 +71,27 @@ export default {
 
   numbers: {
     eyebrow: "Em números",
-    title: "De 1 de fevereiro a 10 de novembro de 2026",
+    title: "De " + C.range,
     lead: "Dados de produção.",
     label: "Os números do caso",
     items: [
-      { figure: "1.268", label: "chamadas recebidas pelo assistente", basis: "em nove meses" },
-      { figure: "729", label: "resolvidas pelo assistente, sem passar pela rececionista", basis: "57% das chamadas" },
-      { figure: "154", label: "marcações feitas", basis: "todas na agenda" },
+      { figure: C.total, label: "chamadas recebidas pelo assistente", basis: "em " + C.months + " meses" },
+      { figure: C.closed, label: "resolvidas pelo assistente, sem passar pela rececionista", basis: C.pctClosed + " das chamadas" },
+      { figure: C.bookings, label: "marcações feitas", basis: "todas na agenda" },
     ],
     split: {
-      title: "Para onde foram as 1.268 chamadas",
+      title: "Para onde foram as " + C.total + " chamadas",
       parts: [
-        { value: 729, label: "Resolvidas pelo assistente", pct: "57%" },
-        { value: 339, label: "Passadas à rececionista", pct: "27%" },
-        { value: 200, label: "Desligadas nos primeiros 10 segundos", pct: "16%" },
+        { value: C.raw.closed, label: "Resolvidas pelo assistente", pct: C.pctClosed },
+        { value: C.raw.transferred, label: "Passadas à rececionista", pct: C.pctTransferred },
+        { value: C.raw.hung_up, label: "Desligadas nos primeiros 10 segundos", pct: C.pctHungUp },
       ],
     },
     more: [
-      { figure: "219", label: "chegaram fora de horas ou com outra chamada a decorrer", basis: "17%" },
-      { figure: "533", label: "pessoas diferentes com quem falou" },
-      { figure: "1 min 35 s", label: "duração média de uma conversa" },
-      { figure: "28,2", label: "horas de telefone tratadas" },
+      { figure: C.afterHours, label: "chegaram fora de horas ou com outra chamada a decorrer", basis: C.pctAfterHours },
+      { figure: C.people, label: "pessoas diferentes com quem falou" },
+      { figure: C.avgLen, label: "duração média de uma conversa" },
+      { figure: C.hours, label: "horas de telefone tratadas" },
     ],
   },
 
@@ -172,7 +165,7 @@ export default {
       { n: "A", title: "O primeiro horário livre", line: "O assistente propõe o primeiro horário livre." },
       { n: "B", title: "A rececionista", line: "Se a clínica estiver aberta, a chamada passa para ela." },
     ],
-    note: "Prometer uma vaga imediata a quem tem dores é fácil de programar e impossível de cumprir. É a diferença entre uma demonstração e um sistema a trabalhar há nove meses.",
+    note: "Prometer uma vaga imediata a quem tem dores é fácil de programar e impossível de cumprir. É a diferença entre uma demonstração e um sistema a trabalhar há " + C.months + " meses.",
   },
 
   call: {
@@ -208,7 +201,7 @@ export default {
   handoff: {
     eyebrow: "4 · A rececionista",
     title: "Uma chamada em quatro passa à rececionista",
-    lead: "339 em 1.268. O assistente não passa a chamada a quem a pede: primeiro pergunta o motivo, e se for uma coisa que sabe resolver tenta resolvê-la. Só a passa se a pessoa insistir.",
+    lead: C.transferred + " em " + C.total + ". O assistente não passa a chamada a quem a pede: primeiro pergunta o motivo, e se for uma coisa que sabe resolver tenta resolvê-la. Só a passa se a pessoa insistir.",
     table: {
       title: "Porque passa a chamada (as primeiras 223 passagens, até 9 de setembro)",
       rows: [
@@ -281,7 +274,7 @@ export default {
     items: [
       {
         q: "Quantas chamadas tratou o assistente de voz?",
-        a: "De 1 de fevereiro a 10 de novembro de 2026 atendeu 1.268 chamadas: 729 ficaram resolvidas sem passar pela receção, 339 passaram à rececionista e 200 foram desligadas nos primeiros 10 segundos. As marcações feitas são 154.",
+        a: "De " + C.range + " atendeu " + C.total + " chamadas: " + C.closed + " ficaram resolvidas sem passar pela receção, " + C.transferred + " passaram à rececionista e " + C.hungUp + " foram desligadas nos primeiros 10 segundos. As marcações feitas são " + C.bookings + ".",
       },
       {
         q: "Em que línguas atende?",
@@ -293,7 +286,7 @@ export default {
       },
       {
         q: "Quando passa a chamada a uma pessoa?",
-        a: "Quando quem liga insiste em falar com uma pessoa depois de o assistente ter tentado resolver, para limpezas de implantes, quando alguém não quer a chamada gravada e nas urgências. Aconteceu em 339 chamadas em 1.268.",
+        a: "Quando quem liga insiste em falar com uma pessoa depois de o assistente ter tentado resolver, para limpezas de implantes, quando alguém não quer a chamada gravada e nas urgências. Aconteceu em " + C.transferred + " chamadas em " + C.total + ".",
       },
       {
         q: "Por onde vale a pena começar com um assistente de voz?",

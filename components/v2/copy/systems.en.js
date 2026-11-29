@@ -3,6 +3,10 @@
    Scheda = { id, kicker, title, short, line, more, href, caseHref, price }.
    href = pagina propria della scheda (solo prodotti); caseHref = caso studio (badge «Real case →»).
    short è la riga visibile (al massimo ~9 parole); line (cosa fa) e more (il problema) si aprono a richiesta (Disclosure). Percorsi senza prefisso di lingua. */
+import clinicaStats from "@/lib/clinicaStats";
+
+const C = clinicaStats("en");
+
 export default {
   meta: {
     title: "AI Systems for Business: Marketing, Sales, Admin | Automis",
@@ -444,7 +448,7 @@ export default {
         { card: "answers-247", glyph: "clock", label: "Replies" },
         { card: "ecommerce-support", glyph: "cart", label: "Shop" },
       ],
-      result: { value: "1,268", unit: "calls", src: "Clínica Santa Maria dos Olivais · 1 Feb to 10 Nov 2026" },
+      result: { value: C.total, unit: "calls", src: "Clínica Santa Maria dos Olivais · " + C.rangeShort },
     },
     cards: [
       {
@@ -508,7 +512,7 @@ export default {
     case: {
       eyebrow: "Real case",
       title: "Clínica Santa Maria dos Olivais",
-      line: "A voice assistant on a dental clinic's phone line: 1,268 calls from 1 February to 10 November 2026, 729 closed by the assistant and 154 appointments booked.",
+      line: "A voice assistant on a dental clinic's phone line: " + C.total + " calls from " + C.rangeDM + ", " + C.closed + " closed by the assistant and " + C.bookings + " appointments booked.",
       cta: "See the results",
       href: "/use-cases/clinica-santa-maria",
     },

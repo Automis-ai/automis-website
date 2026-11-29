@@ -5,6 +5,12 @@ import { usePathname } from "next/navigation";
 import { Section, SectionHeading, Reveal, GRAD } from "./_ui";
 import { Stethoscope, Landmark, ArrowRight } from "lucide-react";
 
+import clinicaStats from "@/lib/clinicaStats";
+
+const CE = clinicaStats("en");
+const CI = clinicaStats("it");
+const CP = clinicaStats("pt");
+
 const COPY = {
   en: {
     cases: [
@@ -13,7 +19,7 @@ const COPY = {
         meta: "Dental clinic · Lisbon, PT",
         tag: "Voice AI receptionist",
         result:
-          "A voice assistant on the clinic's phone line: 1,268 calls in nine months, 729 closed without reaching the front desk and 154 appointments booked.",
+          "A voice assistant on the clinic's phone line: " + CE.total + " calls in " + CE.months + " months, " + CE.closed + " closed without reaching the front desk and " + CE.bookings + " appointments booked.",
       },
       {
         client: "ADifesa",
@@ -43,7 +49,7 @@ const COPY = {
         meta: "Clinica dentale · Lisbona, PT",
         tag: "Segretaria IA",
         result:
-          "Un assistente vocale sul telefono della clinica: 1.268 chiamate in nove mesi, 729 chiuse senza passare dalla segretaria e 154 appuntamenti presi.",
+          "Un assistente vocale sul telefono della clinica: " + CI.total + " chiamate in " + CI.months + " mesi, " + CI.closed + " chiuse senza passare dalla segretaria e " + CI.bookings + " appuntamenti presi.",
       },
       {
         client: "ADifesa",
@@ -73,7 +79,7 @@ const COPY = {
         meta: "Clínica dentária · Lisboa, PT",
         tag: "Rececionista de voz IA",
         result:
-          "Um assistente de voz no telefone da clínica: 1.268 chamadas em nove meses, 729 resolvidas sem passar pela receção e 154 marcações.",
+          "Um assistente de voz no telefone da clínica: " + CP.total + " chamadas em " + CP.months + " meses, " + CP.closed + " resolvidas sem passar pela receção e " + CP.bookings + " marcações.",
       },
       {
         client: "ADifesa",

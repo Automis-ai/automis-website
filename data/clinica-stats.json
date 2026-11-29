@@ -1,0 +1,29 @@
+{
+  "_about": "Clinica Santa Maria case-study numbers. Rewritten on the 1st of each month by ~/Automations/server/case-study-refresh (Hetzner box). Do not edit by hand: the job compares against this file.",
+  "start": "2026-02-01",
+  "end": "2026-11-10",
+  "partial_last_month": true,
+  "months": 9,
+  "total": 1268,
+  "closed": 729,
+  "transferred": 339,
+  "hung_up": 200,
+  "bookings": 154,
+  "after_hours_or_overlap": 219,
+  "after_hours_per_month": 22,
+  "people": 533,
+  "avg_seconds": 95,
+  "hours": 28.2,
+  "monthly": [
+    { "month": "2026-02", "calls": 81 },
+    { "month": "2026-03", "calls": 45 },
+    { "month": "2026-04", "calls": 50 },
+    { "month": "2026-05", "calls": 34 },
+    { "month": "2026-06", "calls": 154 },
+    { "month": "2026-07", "calls": 168 },
+    { "month": "2026-08", "calls": 275 },
+    { "month": "2026-09", "calls": 169 },
+    { "month": "2026-10", "calls": 239 },
+    { "month": "2026-11", "calls": 53 }
+  ]
+}

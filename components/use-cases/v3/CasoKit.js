@@ -47,9 +47,9 @@ export function Bars({ chart, className = "", sep }) {
         <span className="dsv3-lab">{chart.title}</span>
         {chart.total ? <span className="cv3-chart__total">{chart.total}</span> : null}
       </div>
-      <div className="cv3-plot" style={{ "--n": chart.months.length }} role="img" aria-label={chart.ariaLabel}>
+      <div className={`cv3-plot${chart.months.length > 10 ? " is-dense" : ""}`} style={{ "--n": chart.months.length }} role="img" aria-label={chart.ariaLabel}>
         {chart.months.map((m, i) => (
-          <div key={m.label} className={`cv3-col${mark >= 0 && i >= mark ? " is-after" : ""}${i === mark ? " is-mark" : ""}`} style={{ "--h": (m.value / max) * 100, "--i": i }}>
+          <div key={`${m.label}-${i}`} className={`cv3-col${mark >= 0 && i >= mark ? " is-after" : ""}${i === mark ? " is-mark" : ""}`} style={{ "--h": (m.value / max) * 100, "--i": i }}>
             {i === mark && chart.mark ? <span className="cv3-col__tag">{chart.mark}</span> : null}
             <span className="cv3-col__v">{fmt(m.value, sep)}</span>
             <i className="cv3-col__b" />

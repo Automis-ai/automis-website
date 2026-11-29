@@ -921,6 +921,20 @@
   .cv3-plot {
     height: 230px;
   }
+  /* More than 10 months (the clinic chart grows by one bar a month): tighter numbers and labels on phones. */
+  .cv3-plot.is-dense {
+    gap: 3px;
+  }
+  .cv3-plot.is-dense .cv3-col__v {
+    font-size: 9px;
+    letter-spacing: -0.03em;
+  }
+  .cv3-plot.is-dense .cv3-col__l {
+    font-size: 9.5px;
+  }
+  .cv3-plot.is-dense:has(> .cv3-col:nth-child(14)) .cv3-col:nth-child(even) .cv3-col__l {
+    visibility: hidden;
+  }
   .cv3-col__b {
     height: calc(var(--h) * 1.45px);
   }

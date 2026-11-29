@@ -16,6 +16,12 @@
   for locale === "it" or "pt".
 */
 
+import clinicaStats from "@/lib/clinicaStats";
+
+const CE = clinicaStats("en");
+const CI = clinicaStats("it");
+const CP = clinicaStats("pt");
+
 export const CASES = [
   {
     slug: "clinica-santa-maria",
@@ -28,29 +34,29 @@ export const CASES = [
     // Written case study with production figures: rendered by ClinicaStory, not the template.
     longForm: true,
     summary:
-      "1,268 calls in nine months, 729 closed without reaching the front desk and 154 appointments booked. What changed month by month, once the clinic started trusting it.",
+      "" + CE.total + " calls in " + CE.months + " months, " + CE.closed + " closed without reaching the front desk and " + CE.bookings + " appointments booked. What changed month by month, once the clinic started trusting it.",
     headline: "7 months on a dental clinic's phone line",
     metaDescription:
-      "1,268 calls, 729 closed without reaching the front desk and 154 appointments: how a voice assistant answers the phone at a Lisbon dental clinic.",
+      "" + CE.total + " calls, " + CE.closed + " closed without reaching the front desk and " + CE.bookings + " appointments: how a voice assistant answers the phone at a Lisbon dental clinic.",
     it: {
       industry: "Clinica dentale",
       location: "Lisbona, Portogallo",
       tag: "Segretaria IA",
       summary:
-        "1.268 chiamate in nove mesi, 729 chiuse senza passare dalla segretaria e 154 appuntamenti presi. Cosa è cambiato mese per mese, da quando la clinica si è fidata.",
+        "" + CI.total + " chiamate in " + CI.months + " mesi, " + CI.closed + " chiuse senza passare dalla segretaria e " + CI.bookings + " appuntamenti presi. Cosa è cambiato mese per mese, da quando la clinica si è fidata.",
       headline: "7 mesi al telefono di una clinica dentale",
       metaDescription:
-        "1.268 chiamate, 729 chiuse senza passare dalla segretaria e 154 appuntamenti: come un assistente vocale risponde al telefono di una clinica dentale a Lisbona.",
+        "" + CI.total + " chiamate, " + CI.closed + " chiuse senza passare dalla segretaria e " + CI.bookings + " appuntamenti: come un assistente vocale risponde al telefono di una clinica dentale a Lisbona.",
     },
     pt: {
       industry: "Clínica dentária",
       location: "Lisboa, Portugal",
       tag: "Rececionista de voz IA",
       summary:
-        "1.268 chamadas em nove meses, 729 resolvidas sem passar pela receção e 154 marcações. O que mudou mês a mês, desde que a clínica passou a confiar.",
+        "" + CP.total + " chamadas em " + CP.months + " meses, " + CP.closed + " resolvidas sem passar pela receção e " + CP.bookings + " marcações. O que mudou mês a mês, desde que a clínica passou a confiar.",
       headline: "7 meses ao telefone de uma clínica dentária",
       metaDescription:
-        "1.268 chamadas, 729 resolvidas sem passar pela receção e 154 marcações: como um assistente de voz atende o telefone de uma clínica dentária em Lisboa.",
+        "" + CP.total + " chamadas, " + CP.closed + " resolvidas sem passar pela receção e " + CP.bookings + " marcações: como um assistente de voz atende o telefone de uma clínica dentária em Lisboa.",
     },
   },
   {

@@ -3,6 +3,10 @@
    Opportunity Finder, founder, call in fondo.
    «Come lavoriamo», Finder, founder e call sono i componenti originali del sito: portano i loro testi.
    Qui stanno hero, categorie e casi. I percorsi dei link sono senza prefisso di lingua. */
+import clinicaStats from "@/lib/clinicaStats";
+
+const C = clinicaStats("it");
+
 export default {
   meta: {
     title: "Automis | Agenzia IA per marketing, vendite e amministrazione",
@@ -42,12 +46,12 @@ export default {
     items: [
       {
         key: "clinica",
-        stat: "1.268",
-        statLabel: "chiamate in nove mesi",
+        stat: C.total,
+        statLabel: "chiamate in " + C.months + " mesi",
         client: "Clínica Santa Maria dos Olivais",
         meta: "Clinica dentale · Lisbona, PT",
         tag: "Segretaria IA",
-        result: "Un assistente vocale sul telefono della clinica: 1.268 chiamate in nove mesi e 154 appuntamenti presi.",
+        result: "Un assistente vocale sul telefono della clinica: " + C.total + " chiamate in " + C.months + " mesi e " + C.bookings + " appuntamenti presi.",
         href: "/use-cases/clinica-santa-maria",
       },
       {

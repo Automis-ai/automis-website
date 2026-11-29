@@ -1,8 +1,12 @@
 /* Caso Clínica Santa Maria dos Olivais (IT), nello stile di Datura e Album AI (14/10/2026).
    Stessi fatti e stesse cifre dell'articolo lungo (components/use-cases/clinica/story.it.js, generato dal secondo cervello,
    clients/clinica-santa-maria-olivais/case-study-site.md): qui il testo è accorciato e ogni passaggio ha la sua scena.
-   Finestra dei dati: dal 1° febbraio al 10 novembre 2026 (le chiamate di novembre-gennaio sono test di Automis e non si contano).
+   Finestra e numeri: data/clinica-stats.json via lib/clinicaStats.js, aggiornati il 1° di ogni mese (le chiamate di novembre-gennaio sono test di Automis e non si contano).
    Metadati e JSON-LD restano quelli di components/use-cases/clinica/meta.js. EN e PT: use-case-clinica.en.js / .pt.js, stesse chiavi. */
+import clinicaStats from "@/lib/clinicaStats";
+
+const C = clinicaStats("it");
+
 export default {
   ui: {
     read: "Guarda i risultati",
@@ -14,9 +18,9 @@ export default {
 
   hero: {
     eyebrow: "Caso studio",
-    title: "0 chiamate finite in segreteria in nove mesi in una clinica dentale",
+    title: "0 chiamate finite in segreteria in " + C.months + " mesi in una clinica dentale",
     highlight: "0 chiamate finite in segreteria",
-    lead: "Circa 4.400 € al mese di fatturato stimato e 154 appuntamenti al 10 novembre, con circa 22 chiamate al mese con risposta a clinica chiusa.",
+    lead: "Circa 4.400 € al mese di fatturato stimato e " + C.bookings + " appuntamenti " + C.alEnd + ", con circa " + C.afterHoursPerMonth + " chiamate al mese con risposta a clinica chiusa.",
     client: "Clínica Santa Maria dos Olivais",
     logo: "/assets/images/client-logos/clinica-santa-maria.png",
   },
@@ -43,24 +47,13 @@ export default {
     lead: "Non abbiamo provato a convincerla con una presentazione.",
     chart: {
       title: "Chiamate al mese",
-      total: "1.268 in totale",
-      ariaLabel: "Chiamate arrivate all'assistente ogni mese del 2026: febbraio 81, marzo 45, aprile 50, maggio 34, giugno 154, luglio 168, agosto 275, settembre 169, ottobre 239, novembre 53 (fino al 10).",
-      months: [
-        { label: "feb", value: 81 },
-        { label: "mar", value: 45 },
-        { label: "apr", value: 50 },
-        { label: "mag", value: 34 },
-        { label: "giu", value: 154 },
-        { label: "lug", value: 168 },
-        { label: "ago", value: 275 },
-        { label: "set", value: 169 },
-        { label: "ott", value: 239 },
-        { label: "nov", value: 53 },
-      ],
+      total: C.total + " in totale",
+      ariaLabel: C.chart.ariaLabel,
+      months: C.chart.months,
       markAt: 4,
       mark: "Giugno · Google Maps",
-      year: "2026",
-      note: "Novembre fino al 10 (dato parziale).",
+      year: C.chart.year,
+      note: C.chart.note,
     },
     phases: [
       {
@@ -79,27 +72,27 @@ export default {
 
   numbers: {
     eyebrow: "In numeri",
-    title: "Dal 1° febbraio al 10 novembre 2026",
+    title: "Dal " + C.range,
     lead: "Dati di produzione.",
     label: "I numeri del caso",
     items: [
-      { figure: "1.268", label: "chiamate arrivate all'assistente", basis: "in nove mesi" },
-      { figure: "729", label: "chiuse dall'assistente, senza passare dalla segretaria", basis: "il 57% delle chiamate" },
-      { figure: "154", label: "appuntamenti presi", basis: "finiti in agenda" },
+      { figure: C.total, label: "chiamate arrivate all'assistente", basis: "in " + C.months + " mesi" },
+      { figure: C.closed, label: "chiuse dall'assistente, senza passare dalla segretaria", basis: C.ilClosed + " delle chiamate" },
+      { figure: C.bookings, label: "appuntamenti presi", basis: "finiti in agenda" },
     ],
     split: {
-      title: "Dove sono finite le 1.268 chiamate",
+      title: "Dove sono finite le " + C.total + " chiamate",
       parts: [
-        { value: 729, label: "Chiuse dall'assistente", pct: "57%" },
-        { value: 339, label: "Passate alla segretaria", pct: "27%" },
-        { value: 200, label: "Riattaccate nei primi 10 secondi", pct: "16%" },
+        { value: C.raw.closed, label: "Chiuse dall'assistente", pct: C.pctClosed },
+        { value: C.raw.transferred, label: "Passate alla segretaria", pct: C.pctTransferred },
+        { value: C.raw.hung_up, label: "Riattaccate nei primi 10 secondi", pct: C.pctHungUp },
       ],
     },
     more: [
-      { figure: "219", label: "arrivate fuori orario o con un'altra chiamata in corso", basis: "il 17%" },
-      { figure: "533", label: "persone diverse con cui ha parlato" },
-      { figure: "1 min 35 s", label: "durata media di una conversazione" },
-      { figure: "28,2", label: "ore di telefono gestite" },
+      { figure: C.afterHours, label: "arrivate fuori orario o con un'altra chiamata in corso", basis: C.ilAfterHours },
+      { figure: C.people, label: "persone diverse con cui ha parlato" },
+      { figure: C.avgLen, label: "durata media di una conversazione" },
+      { figure: C.hours, label: "ore di telefono gestite" },
     ],
   },
 
@@ -173,7 +166,7 @@ export default {
       { n: "A", title: "Il primo posto libero", line: "L'assistente propone il primo posto libero." },
       { n: "B", title: "La segretaria", line: "Se la clinica è aperta, la chiamata passa a lei." },
     ],
-    note: "Promettere un posto subito a chi ha male è facile da programmare e impossibile da mantenere. È la differenza fra una demo e un sistema che lavora da nove mesi.",
+    note: "Promettere un posto subito a chi ha male è facile da programmare e impossibile da mantenere. È la differenza fra una demo e un sistema che lavora da " + C.months + " mesi.",
   },
 
   call: {
@@ -209,7 +202,7 @@ export default {
   handoff: {
     eyebrow: "4 · La segretaria",
     title: "Una chiamata su quattro passa alla segretaria",
-    lead: "339 su 1.268. L'assistente non passa la chiamata a chi la chiede: prima domanda il motivo, e se è una cosa che sa gestire prova a gestirla lui. La passa solo se la persona insiste.",
+    lead: C.transferred + " su " + C.total + ". L'assistente non passa la chiamata a chi la chiede: prima domanda il motivo, e se è una cosa che sa gestire prova a gestirla lui. La passa solo se la persona insiste.",
     table: {
       title: "Perché passa la chiamata (le prime 223 passate, fino al 9 settembre)",
       rows: [
@@ -282,7 +275,7 @@ export default {
     items: [
       {
         q: "Quante chiamate ha gestito l'assistente vocale?",
-        a: "Dal 1° febbraio al 10 novembre 2026 ha risposto a 1.268 chiamate: 729 si sono chiuse senza passare dalla segretaria, 339 sono passate a lei e 200 si sono chiuse nei primi 10 secondi. Gli appuntamenti presi sono 154.",
+        a: "Dal " + C.range + " ha risposto a " + C.total + " chiamate: " + C.closed + " si sono chiuse senza passare dalla segretaria, " + C.transferred + " sono passate a lei e " + C.hungUp + " si sono chiuse nei primi 10 secondi. Gli appuntamenti presi sono " + C.bookings + ".",
       },
       {
         q: "In quali lingue risponde?",
@@ -294,7 +287,7 @@ export default {
       },
       {
         q: "Quando passa la chiamata a una persona?",
-        a: "Quando chi chiama insiste per parlare con una persona dopo che l'assistente ha provato a gestire la richiesta, per la pulizia degli impianti, quando qualcuno non vuole che la chiamata venga registrata e per le urgenze. È successo con 339 chiamate su 1.268.",
+        a: "Quando chi chiama insiste per parlare con una persona dopo che l'assistente ha provato a gestire la richiesta, per la pulizia degli impianti, quando qualcuno non vuole che la chiamata venga registrata e per le urgenze. È successo con " + C.transferred + " chiamate su " + C.total + ".",
       },
       {
         q: "Da dove conviene partire con un assistente vocale?",

@@ -1,7 +1,11 @@
 /* Clínica Santa Maria dos Olivais case (EN). Same keys, same facts and same figures as use-case-clinica.it.js (the source of truth).
-   Data window: February 1 to November 10, 2026 (the November-January calls were Automis tests and are not counted).
+   Data window and figures: data/clinica-stats.json via lib/clinicaStats.js, refreshed on the 1st of each month (the November-January calls were Automis tests and are not counted).
    Metadata and JSON-LD (with the FAQ) come from components/use-cases/clinica/meta.js, locale "en"; the FAQ below is word for word
    the one in that schema. */
+import clinicaStats from "@/lib/clinicaStats";
+
+const C = clinicaStats("en");
+
 export default {
   ui: {
     read: "See the results",
@@ -13,9 +17,9 @@ export default {
 
   hero: {
     eyebrow: "Case study",
-    title: "0 calls sent to voicemail in nine months at a dental clinic",
+    title: `0 calls sent to voicemail in ${C.months} months at a dental clinic`,
     highlight: "0 calls sent to voicemail",
-    lead: "About €4,400 a month in estimated revenue and 154 appointments through November 10, with about 22 calls a month answered while the clinic was closed.",
+    lead: `About €4,400 a month in estimated revenue and ${C.bookings} appointments through ${C.endDate}, with about ${C.afterHoursPerMonth} calls a month answered while the clinic was closed.`,
     client: "Clínica Santa Maria dos Olivais",
     logo: "/assets/images/client-logos/clinica-santa-maria.png",
   },
@@ -42,24 +46,13 @@ export default {
     lead: "We didn't try to win her over with a presentation.",
     chart: {
       title: "Calls per month",
-      total: "1,268 in total",
-      ariaLabel: "Calls the assistant received each month of 2026: February 81, March 45, April 50, May 34, June 154, July 168, August 275, September 169, October 239, November 53 (through the 10th).",
-      months: [
-        { label: "Feb", value: 81 },
-        { label: "Mar", value: 45 },
-        { label: "Apr", value: 50 },
-        { label: "May", value: 34 },
-        { label: "Jun", value: 154 },
-        { label: "Jul", value: 168 },
-        { label: "Aug", value: 275 },
-        { label: "Sep", value: 169 },
-        { label: "Oct", value: 239 },
-        { label: "Nov", value: 53 },
-      ],
+      total: `${C.total} in total`,
+      ariaLabel: C.chart.ariaLabel,
+      months: C.chart.months,
       markAt: 4,
       mark: "June · Google Maps",
-      year: "2026",
-      note: "November through the 10th (partial).",
+      year: C.chart.year,
+      note: C.chart.note,
     },
     phases: [
       {
@@ -78,27 +71,27 @@ export default {
 
   numbers: {
     eyebrow: "By the numbers",
-    title: "February 1 to November 10, 2026",
+    title: C.range,
     lead: "Production data.",
     label: "The case in numbers",
     items: [
-      { figure: "1,268", label: "calls the assistant received", basis: "in nine months" },
-      { figure: "729", label: "closed by the assistant, without reaching the receptionist", basis: "57% of calls" },
-      { figure: "154", label: "appointments booked", basis: "all in the calendar" },
+      { figure: C.total, label: "calls the assistant received", basis: `in ${C.months} months` },
+      { figure: C.closed, label: "closed by the assistant, without reaching the receptionist", basis: `${C.pctClosed} of calls` },
+      { figure: C.bookings, label: "appointments booked", basis: "all in the calendar" },
     ],
     split: {
-      title: "Where the 1,268 calls went",
+      title: `Where the ${C.total} calls went`,
       parts: [
-        { value: 729, label: "Closed by the assistant", pct: "57%" },
-        { value: 339, label: "Passed to the receptionist", pct: "27%" },
-        { value: 200, label: "Hung up within 10 seconds", pct: "16%" },
+        { value: C.raw.closed, label: "Closed by the assistant", pct: C.pctClosed },
+        { value: C.raw.transferred, label: "Passed to the receptionist", pct: C.pctTransferred },
+        { value: C.raw.hung_up, label: "Hung up within 10 seconds", pct: C.pctHungUp },
       ],
     },
     more: [
-      { figure: "219", label: "came in after hours or while another call was in progress", basis: "17%" },
-      { figure: "533", label: "different people it spoke with" },
-      { figure: "1 min 35 s", label: "average length of a conversation" },
-      { figure: "28.2", label: "hours of phone time handled" },
+      { figure: C.afterHours, label: "came in after hours or while another call was in progress", basis: C.pctAfterHours },
+      { figure: C.people, label: "different people it spoke with" },
+      { figure: C.avgLen, label: "average length of a conversation" },
+      { figure: C.hours, label: "hours of phone time handled" },
     ],
   },
 
@@ -172,7 +165,7 @@ export default {
       { n: "A", title: "The first free slot", line: "The assistant offers the first free slot." },
       { n: "B", title: "The receptionist", line: "If the clinic is open, the call goes to her." },
     ],
-    note: "Promising a same-day slot to someone in pain is easy to program and impossible to keep. That's the difference between a demo and a system that has been running for nine months.",
+    note: `Promising a same-day slot to someone in pain is easy to program and impossible to keep. That's the difference between a demo and a system that has been running for ${C.months} months.`,
   },
 
   call: {
@@ -208,7 +201,7 @@ export default {
   handoff: {
     eyebrow: "4 · The receptionist",
     title: "One call in four goes to the receptionist",
-    lead: "339 out of 1,268. The assistant doesn't pass a call on just because the caller asks: it first asks why, and if it's something it can handle, it tries to handle it itself. It only transfers if the person insists.",
+    lead: `${C.transferred} out of ${C.total}. The assistant doesn't pass a call on just because the caller asks: it first asks why, and if it's something it can handle, it tries to handle it itself. It only transfers if the person insists.`,
     table: {
       title: "Why the call is passed on (the first 223 transfers, through September 9)",
       rows: [
@@ -281,7 +274,7 @@ export default {
     items: [
       {
         q: "How many calls did the AI voice receptionist handle?",
-        a: "From February 1 to November 10, 2026 it answered 1,268 calls: 729 were wrapped up without reaching the front desk, 339 were passed to the receptionist and 200 were hung up within the first 10 seconds. It booked 154 appointments.",
+        a: `From ${C.range} it answered ${C.total} calls: ${C.closed} were wrapped up without reaching the front desk, ${C.transferred} were passed to the receptionist and ${C.hungUp} were hung up within the first 10 seconds. It booked ${C.bookings} appointments.`,
       },
       {
         q: "Which languages does it speak?",
@@ -293,7 +286,7 @@ export default {
       },
       {
         q: "When does it hand the call to a person?",
-        a: "When the caller insists on a person after the assistant has tried to help, for implant cleanings, when someone doesn't want the call recorded, and for emergencies. That happened on 339 calls out of 1,268.",
+        a: `When the caller insists on a person after the assistant has tried to help, for implant cleanings, when someone doesn't want the call recorded, and for emergencies. That happened on ${C.transferred} calls out of ${C.total}.`,
       },
       {
         q: "Where should you start with an AI voice receptionist?",

@@ -3,6 +3,10 @@
    Scheda = { id, kicker, title, short, line, more, href, caseHref, price }.
    href = pagina propria della scheda (solo prodotti); caseHref = caso studio (badge «Caso reale →»).
    short è la riga visibile (al massimo ~9 parole); line (cosa fa) e more (il problema) si aprono a richiesta (Disclosure). Percorsi senza prefisso di lingua. */
+import clinicaStats from "@/lib/clinicaStats";
+
+const C = clinicaStats("it");
+
 export default {
   meta: {
     title: "Automazione IA per aziende: marketing e vendite | Automis",
@@ -444,7 +448,7 @@ export default {
         { card: "answers-247", glyph: "clock", label: "Risposta" },
         { card: "ecommerce-support", glyph: "cart", label: "Negozio" },
       ],
-      result: { value: "1.268", unit: "chiamate", src: "Clínica Santa Maria dos Olivais · dal 1/2 al 10/11/2026" },
+      result: { value: C.total, unit: "chiamate", src: "Clínica Santa Maria dos Olivais · dal " + C.rangeNum },
     },
     cards: [
       {
@@ -508,7 +512,7 @@ export default {
     case: {
       eyebrow: "Caso reale",
       title: "Clínica Santa Maria dos Olivais",
-      line: "Un assistente vocale sul telefono di una clinica dentale: 1.268 chiamate dal 1/2 al 10/11/2026, 729 chiuse dall'assistente e 154 appuntamenti presi.",
+      line: "Un assistente vocale sul telefono di una clinica dentale: " + C.total + " chiamate dal " + C.rangeNum + ", " + C.closed + " chiuse dall'assistente e " + C.bookings + " appuntamenti presi.",
       cta: "Guarda i risultati",
       href: "/use-cases/clinica-santa-maria",
     },
