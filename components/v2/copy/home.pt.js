@@ -6,6 +6,10 @@
    I percorsi dei link sono senza prefisso di lingua. */
 import clinicaStats from "@/lib/clinicaStats";
 
+import adifesaStats from "@/lib/adifesaStats";
+
+const A = adifesaStats("pt");
+
 const C = clinicaStats("pt");
 
 export default {
@@ -56,12 +60,12 @@ export default {
       },
       {
         key: "adifesa",
-        stat: "2.880",
-        statLabel: "conversas de 1/5 a 10/11/2026",
+        stat: A.total,
+        statLabel: "conversas de " + A.rangeNum,
         client: "ADifesa",
         meta: "Associação de tutela bancária e financeira · Lissone, IT",
         tag: "Automação Meta",
-        result: "Comentários e mensagens no Facebook e no Instagram, tratados e qualificados: 2.880 conversas de 1/5 a 10/11/2026.",
+        result: "Comentários e mensagens no Facebook e no Instagram, tratados e qualificados: " + A.total + " conversas de " + A.rangeNum + ".",
         href: "/use-cases/adifesa",
       },
       {

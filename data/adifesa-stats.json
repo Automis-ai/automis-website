@@ -1,0 +1,33 @@
+{
+  "_about": "ADifesa case-study numbers. Rewritten on the 1st of each month by ~/Automations/server/case-study-refresh (Hetzner box). Do not edit by hand: the job compares against this file.",
+  "start": "2026-05-01",
+  "end": "2026-11-10",
+  "partial_last_month": true,
+  "months": 6,
+  "conversations": 2880,
+  "people": 2188,
+  "qualified": 1234,
+  "complete": 622,
+  "handed": 123,
+  "dms": 3454,
+  "private_replies": 2043,
+  "public_replies": 1598,
+  "from_ads": 1375,
+  "from_posts": 276,
+  "from_dms": 1229,
+  "after_hours": 1614,
+  "after_hours_weekdays": 974,
+  "after_hours_weekend": 640,
+  "night": 351,
+  "posts_tracked": 432,
+  "posts_muted": 63,
+  "monthly": [
+    { "month": "2026-05", "conversations": 523, "ig_qualified": 6 },
+    { "month": "2026-06", "conversations": 469, "ig_qualified": 29 },
+    { "month": "2026-07", "conversations": 761, "ig_qualified": 117 },
+    { "month": "2026-08", "conversations": 354, "ig_qualified": 22 },
+    { "month": "2026-09", "conversations": 380, "ig_qualified": 14 },
+    { "month": "2026-10", "conversations": 319, "ig_qualified": 24 },
+    { "month": "2026-11", "conversations": 74, "ig_qualified": 8 }
+  ]
+}

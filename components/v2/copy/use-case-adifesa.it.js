@@ -4,12 +4,16 @@
    Finestra dei dati: dal 1° maggio al 10 novembre 2026. L'esito commerciale (3 schede su 10 diventano clienti) è un dato
    dell'associazione, non nostro. Nessun fatturato né rimborso: non sono dati nostri.
    Metadati e JSON-LD restano quelli di components/use-cases/adifesa/meta.js. EN e PT: use-case-adifesa.en.js / .pt.js, stesse chiavi. */
+import adifesaStats from "@/lib/adifesaStats";
+
+const A = adifesaStats("it");
+
 export default {
   ui: {
     read: "Guarda i risultati",
     book: "Prenota una call gratuita",
     openShot: "Apri la schermata intera",
-    hoursTitle: "1.614 messaggi privati fuori orario",
+    hoursTitle: A.afterHours + " messaggi privati fuori orario",
     sep: ".",
   },
 
@@ -17,7 +21,7 @@ export default {
     eyebrow: "Caso studio",
     title: "4 ore al giorno restituite al team, e nessun potenziale cliente senza risposta",
     highlight: "4 ore al giorno",
-    lead: "Commenti e DM su Facebook e Instagram, gestiti al posto loro. 622 persone hanno lasciato nome, telefono ed email, e circa 3 su 10 sono diventate clienti, secondo i dati dell'associazione.",
+    lead: "Commenti e DM su Facebook e Instagram, gestiti al posto loro. " + A.complete + " persone hanno lasciato nome, telefono ed email, e circa 3 su 10 sono diventate clienti, secondo i dati dell'associazione.",
     client: "Associazione ADifesa",
     logo: "/assets/images/client-logos/adifesa-mark.png",
   },
@@ -95,48 +99,40 @@ export default {
 
   numbers: {
     eyebrow: "In numeri",
-    title: "Dal 1° maggio al 10 novembre 2026",
+    title: "Dal " + A.range,
     lead: "Dati di produzione.",
     label: "I numeri del caso",
     funnel: [
-      { figure: "2.880", label: "conversazioni gestite fra commenti e messaggi privati" },
-      { figure: "1.234", label: "contatti qualificati" },
-      { figure: "622", label: "schede complete: nome, telefono, email, prodotto" },
+      { figure: A.total, label: "conversazioni gestite fra commenti e messaggi privati" },
+      { figure: A.qualified, label: "contatti qualificati" },
+      { figure: A.complete, label: "schede complete: nome, telefono, email, prodotto" },
       { figure: "3 su 10", label: "di quelle schede diventa cliente, con almeno una pratica", note: "dato dell'associazione" },
     ],
     funnelNote: "Dal commento alla pratica. L'ultimo passaggio è un dato dell'associazione, non nostro.",
-    focus: "Il numero che guardiamo per primo non è il totale: sono le 622 schede complete, cioè quello che serve a una consulente per alzare il telefono e sapere già di cosa si parla.",
+    focus: "Il numero che guardiamo per primo non è il totale: sono le " + A.complete + " schede complete, cioè quello che serve a una consulente per alzare il telefono e sapere già di cosa si parla.",
     chart: {
       title: "Conversazioni al mese",
-      total: "2.880 in totale",
-      ariaLabel: "Conversazioni gestite ogni mese del 2026: maggio 523, giugno 469, luglio 761, agosto 354, settembre 380, ottobre 319, novembre 74 (fino al 10).",
-      months: [
-        { label: "mag", value: 523 },
-        { label: "giu", value: 469 },
-        { label: "lug", value: 761 },
-        { label: "ago", value: 354 },
-        { label: "set", value: 380 },
-        { label: "ott", value: 319 },
-        { label: "nov", value: 74 },
-      ],
+      total: A.total + " in totale",
+      ariaLabel: A.chart.ariaLabel,
+      months: A.chart.months,
       markAt: 2,
       mark: "Luglio · Instagram",
-      year: "2026",
-      note: "Da luglio arrivano anche i messaggi diretti di Instagram. Il volume segue le campagne dell'associazione, ridotte da agosto. Novembre fino al 10 (dato parziale).",
+      year: A.chart.year,
+      note: "Da luglio arrivano anche i messaggi diretti di Instagram. Il volume segue le campagne dell'associazione, ridotte da agosto." + A.chart.partialSuffix,
     },
     rows: [
-      ["Persone diverse", "2.188"],
-      ["Passate a una persona", "123 (4,3%)"],
-      ["Messaggi privati ricevuti", "3.454"],
-      ["Risposte private scritte dall'automazione", "2.043"],
-      ["Risposte pubbliche sotto i commenti", "1.598"],
+      ["Persone diverse", A.people],
+      ["Passate a una persona", A.handed + " (" + A.handedPct + ")"],
+      ["Messaggi privati ricevuti", A.dms],
+      ["Risposte private scritte dall'automazione", A.privateReplies],
+      ["Risposte pubbliche sotto i commenti", A.publicReplies],
     ],
     origin: {
-      title: "Da dove nascono le 2.880 conversazioni",
+      title: "Da dove nascono le " + A.total + " conversazioni",
       parts: [
-        { value: 1375, label: "Da un commento sotto un'inserzione" },
-        { value: 276, label: "Da un commento sotto un post" },
-        { value: 1229, label: "Da un messaggio diretto" },
+        { value: A.raw.from_ads, label: "Da un commento sotto un'inserzione" },
+        { value: A.raw.from_posts, label: "Da un commento sotto un post" },
+        { value: A.raw.from_dms, label: "Da un messaggio diretto" },
       ],
     },
   },
@@ -144,14 +140,14 @@ export default {
   hours: {
     eyebrow: "4 · Fuori orario",
     title: "Metà delle persone scrive quando l'ufficio è chiuso",
-    lead: "Dei 3.454 messaggi privati arrivati, 1.614 sono fuori dall'orario di lavoro: il 46,7%.",
-    figure: "46,7%",
+    lead: "Dei " + A.dms + " messaggi privati arrivati, " + A.afterHours + " sono fuori dall'orario di lavoro: il " + A.afterHoursPct + ".",
+    figure: A.afterHoursPct,
     figureLabel: "dei messaggi privati arriva fuori orario",
     parts: [
-      { value: 974, label: "Nei giorni feriali", line: "prima delle nove o dopo le sei" },
-      { value: 640, label: "Nel fine settimana", line: "sabato e domenica" },
+      { value: A.raw.after_hours_weekdays, label: "Nei giorni feriali", line: "prima delle nove o dopo le sei" },
+      { value: A.raw.after_hours_weekend, label: "Nel fine settimana", line: "sabato e domenica" },
     ],
-    night: { value: 351, label: "fra le dieci di sera e le sette del mattino" },
+    night: { value: A.raw.night, label: "fra le dieci di sera e le sette del mattino" },
     line: "È il numero più facile da sottovalutare di tutto il progetto. Dice che quasi metà delle richieste arriva quando non c'è nessuno a leggerle. Sono le sere e le domeniche in cui uno si mette a guardare i conti, e proprio lì si decide a scrivere.",
   },
 
@@ -174,9 +170,9 @@ export default {
 
   handoff: {
     eyebrow: "5 · La persona",
-    title: "123 conversazioni su 2.880 sono passate a una persona",
+    title: A.handed + " conversazioni su " + A.total + " sono passate a una persona",
     lead: "Meno di una su venti. Tutto il resto lo ha chiuso l'automazione da sola.",
-    figure: "4,3%",
+    figure: A.handedPct,
     figureLabel: "passate a una persona",
     control: {
       tag: "Il controllo resta al cliente",
@@ -210,17 +206,9 @@ export default {
     },
     chart: {
       title: "Contatti qualificati da Instagram",
-      ariaLabel: "Contatti qualificati arrivati da Instagram: maggio 6, giugno 29, luglio 117, agosto 22, settembre 14, ottobre 24, novembre 8 (fino al 10).",
-      months: [
-        { label: "mag", value: 6 },
-        { label: "giu", value: 29 },
-        { label: "lug", value: 117 },
-        { label: "ago", value: 22 },
-        { label: "set", value: 14 },
-        { label: "ott", value: 24 },
-        { label: "nov", value: 8 },
-      ],
-      note: "Novembre fino al 10 (dato parziale).",
+      ariaLabel: A.igChart.ariaLabel,
+      months: A.igChart.months,
+      note: A.igChart.note,
     },
     shot: {
       src: "/assets/images/casi/adifesa-3-instagram-dm.png",
@@ -244,8 +232,8 @@ export default {
       line: "Ogni post tiene il conto dei commenti visti e di quanti sono risultati spam. Superata una soglia, quel singolo post viene messo in sordina e i commenti non arrivano più al modello.",
     },
     stats: [
-      { figure: "432", label: "post seguiti, nella finestra osservata" },
-      { figure: "63", label: "messi in sordina, nella finestra osservata" },
+      { figure: A.postsTracked, label: "post seguiti, nella finestra osservata" },
+      { figure: A.postsMuted, label: "messi in sordina, nella finestra osservata" },
     ],
     safe: {
       tag: "Non diventa cieco",
@@ -305,11 +293,11 @@ export default {
     items: [
       {
         q: "Quante conversazioni ha gestito l'automazione?",
-        a: "Dal 1° maggio al 10 novembre 2026 ha gestito 2.880 conversazioni fra commenti e messaggi privati su Facebook e Instagram, con 2.188 persone diverse. Ne sono usciti 1.234 contatti qualificati e 622 schede complete di nome, telefono ed email.",
+        a: "Dal " + A.range + " ha gestito " + A.total + " conversazioni fra commenti e messaggi privati su Facebook e Instagram, con " + A.people + " persone diverse. Ne sono usciti " + A.qualified + " contatti qualificati e " + A.complete + " schede complete di nome, telefono ed email.",
       },
       {
         q: "Risponde anche ai commenti pubblici o solo ai messaggi privati?",
-        a: "A entrambi. Sotto il commento pubblico risponde dopo un'attesa voluta di tre minuti, e in parallelo apre la conversazione privata. Nella finestra osservata ha scritto 1.598 risposte pubbliche e 2.043 messaggi privati.",
+        a: "A entrambi. Sotto il commento pubblico risponde dopo un'attesa voluta di tre minuti, e in parallelo apre la conversazione privata. Nella finestra osservata ha scritto " + A.publicReplies + " risposte pubbliche e " + A.privateReplies + " messaggi privati.",
       },
       {
         q: "Cosa succede se qualcuno scrive il suo numero di telefono in un commento?",
@@ -317,7 +305,7 @@ export default {
       },
       {
         q: "Quando interviene una persona?",
-        a: "Quando serve, e sempre per scelta del cliente: dal pannello di controllo l'automazione si spegne sulla singola conversazione e il team continua a mano. È successo con 123 conversazioni su 2.880, meno di una su venti.",
+        a: "Quando serve, e sempre per scelta del cliente: dal pannello di controllo l'automazione si spegne sulla singola conversazione e il team continua a mano. È successo con " + A.handed + " conversazioni su " + A.total + ", meno di una su venti.",
       },
       {
         q: "Quanti di quei contatti diventano clienti?",

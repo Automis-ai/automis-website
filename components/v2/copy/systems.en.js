@@ -5,6 +5,10 @@
    short è la riga visibile (al massimo ~9 parole); line (cosa fa) e more (il problema) si aprono a richiesta (Disclosure). Percorsi senza prefisso di lingua. */
 import clinicaStats from "@/lib/clinicaStats";
 
+import adifesaStats from "@/lib/adifesaStats";
+
+const A = adifesaStats("en");
+
 const C = clinicaStats("en");
 
 export default {
@@ -239,7 +243,7 @@ export default {
         { card: "lead-nurture", glyph: "repeat", label: "Follow-up" },
         { card: "custom-crm", glyph: "contact", label: "CRM" },
       ],
-      result: { value: "2,880", unit: "conversations handled", src: "ADifesa · 1 May to 10 Nov 2026" },
+      result: { value: A.total, unit: "conversations handled", src: "ADifesa · " + A.rangeShort },
     },
     // Illustrative examples for the visuals (no real data: made-up contacts, phone prefix of the page's country)
     dmDemo: {
@@ -354,7 +358,7 @@ export default {
     case: {
       eyebrow: "Real case",
       title: "ADifesa",
-      line: "Comments and DMs on Facebook and Instagram, answered and qualified: 2,880 conversations from 1 May to 10 November 2026 and 622 complete records. According to the association, 3 in 10 complete records become customers.",
+      line: "Comments and DMs on Facebook and Instagram, answered and qualified: " + A.total + " conversations from " + A.rangeDM + " and " + A.complete + " complete records. According to the association, 3 in 10 complete records become customers.",
       cta: "See the results",
       href: "/use-cases/adifesa",
     },

@@ -11,6 +11,12 @@ const CE = clinicaStats("en");
 const CI = clinicaStats("it");
 const CP = clinicaStats("pt");
 
+import adifesaStats from "@/lib/adifesaStats";
+
+const AE = adifesaStats("en");
+const AI = adifesaStats("it");
+const AP = adifesaStats("pt");
+
 const COPY = {
   en: {
     cases: [
@@ -26,13 +32,13 @@ const COPY = {
         meta: "Consumer-protection association · Lissone, IT",
         tag: "Meta automation",
         result:
-          "Comments and DMs on Facebook and Instagram, handled and qualified: 2,880 conversations in six months and 622 complete records, 3 in 10 of which become clients.",
+          "Comments and DMs on Facebook and Instagram, handled and qualified: " + AE.total + " conversations in " + AE.months + " months and " + AE.complete + " complete records, 3 in 10 of which become clients.",
       },
     ],
     stats: [
-      { value: "60%", label: "of the clinic's calls closed without reaching the front desk" },
+      { value: CE.pctClosed, label: "of the clinic's calls closed without reaching the front desk" },
       { value: "3 in 10", label: "of ADifesa's complete records become clients (their figure)" },
-      { value: "47%", label: "of those messages arrive when the office is closed" },
+      { value: AE.afterHoursPctRound, label: "of those messages arrive when the office is closed" },
       { value: "2-4 weeks", label: "to go live, depending on the system" },
     ],
     readCase: "Read the case study",
@@ -40,7 +46,7 @@ const COPY = {
     title: <>Real businesses. Real systems. Already running.</>,
     lead: "We're a founder-led team building for real businesses. The systems below are live right now.",
     disclaimer:
-      "The 60% and 47% are production data from Clínica Santa Maria and ADifesa; the 3 in 10 is reported by ADifesa from their own system. The launch time is a conservative estimate. Your results depend on volume, market, and setup.",
+      "The " + CE.pctClosed + " and " + AE.afterHoursPctRound + " are production data from Clínica Santa Maria and ADifesa; the 3 in 10 is reported by ADifesa from their own system. The launch time is a conservative estimate. Your results depend on volume, market, and setup.",
   },
   it: {
     cases: [
@@ -56,13 +62,13 @@ const COPY = {
         meta: "Associazione di tutela · Lissone, Italia",
         tag: "Automazione Meta",
         result:
-          "Commenti e messaggi su Facebook e Instagram, gestiti e qualificati: 2.880 conversazioni in sei mesi e 622 schede complete, di cui 3 su 10 diventano clienti.",
+          "Commenti e messaggi su Facebook e Instagram, gestiti e qualificati: " + AI.total + " conversazioni in " + AI.months + " mesi e " + AI.complete + " schede complete, di cui 3 su 10 diventano clienti.",
       },
     ],
     stats: [
-      { value: "60%", label: "delle chiamate alla clinica chiuse senza passare dalla segretaria" },
+      { value: CI.pctClosed, label: "delle chiamate alla clinica chiuse senza passare dalla segretaria" },
       { value: "3 su 10", label: "delle schede complete di ADifesa diventa cliente (dato loro)" },
-      { value: "47%", label: "di quei messaggi arriva quando l'ufficio è chiuso" },
+      { value: AI.afterHoursPctRound, label: "di quei messaggi arriva quando l'ufficio è chiuso" },
       { value: "2-4 settimane", label: "per andare online, a seconda del sistema" },
     ],
     readCase: "Leggi il caso studio",
@@ -70,7 +76,7 @@ const COPY = {
     title: <>Business veri. Sistemi veri. Già attivi.</>,
     lead: "Siamo un team guidato dai founder che costruisce per business reali. I sistemi qui sotto sono attivi in questo momento.",
     disclaimer:
-      "Il 60% e il 47% vengono dai dati di produzione della Clínica Santa Maria e di ADifesa; il 3 su 10 lo dichiara ADifesa, dal suo sistema. Il tempo di attivazione è una stima prudente. I tuoi risultati dipendono dal volume, dal mercato e dalla configurazione.",
+      "Il " + CI.pctClosed + " e il " + AI.afterHoursPctRound + " vengono dai dati di produzione della Clínica Santa Maria e di ADifesa; il 3 su 10 lo dichiara ADifesa, dal suo sistema. Il tempo di attivazione è una stima prudente. I tuoi risultati dipendono dal volume, dal mercato e dalla configurazione.",
   },
   pt: {
     cases: [
@@ -86,13 +92,13 @@ const COPY = {
         meta: "Associação de defesa do consumidor · Lissone, IT",
         tag: "Automação Meta",
         result:
-          "Comentários e mensagens no Facebook e no Instagram, tratados e qualificados: 2.880 conversas em seis meses e 622 fichas completas, das quais 3 em cada 10 se tornam clientes.",
+          "Comentários e mensagens no Facebook e no Instagram, tratados e qualificados: " + AP.total + " conversas em " + AP.months + " meses e " + AP.complete + " fichas completas, das quais 3 em cada 10 se tornam clientes.",
       },
     ],
     stats: [
-      { value: "60%", label: "das chamadas da clínica resolvidas sem passar pela receção" },
+      { value: CP.pctClosed, label: "das chamadas da clínica resolvidas sem passar pela receção" },
       { value: "3 em 10", label: "das fichas completas da ADifesa torna-se cliente (dado deles)" },
-      { value: "47%", label: "dessas mensagens chega com o escritório fechado" },
+      { value: AP.afterHoursPctRound, label: "dessas mensagens chega com o escritório fechado" },
       { value: "2-4 semanas", label: "para entrar em funcionamento, consoante o sistema" },
     ],
     readCase: "Ler o caso de estudo",
@@ -100,7 +106,7 @@ const COPY = {
     title: <>Negócios reais. Sistemas reais. Já a funcionar.</>,
     lead: "Somos uma equipa liderada pelos founders a construir para negócios reais. Os sistemas abaixo estão ativos neste momento.",
     disclaimer:
-      "Os 60% e os 47% vêm dos dados de produção da Clínica Santa Maria e da ADifesa; os 3 em 10 são declarados pela ADifesa, a partir do sistema deles. O tempo de ativação é uma estimativa prudente. Os seus resultados dependem do volume, do mercado e da configuração.",
+      "Os " + CP.pctClosed + " e os " + AP.afterHoursPctRound + " vêm dos dados de produção da Clínica Santa Maria e da ADifesa; os 3 em 10 são declarados pela ADifesa, a partir do sistema deles. O tempo de ativação é uma estimativa prudente. Os seus resultados dependem do volume, do mercado e da configuração.",
   },
 };
 

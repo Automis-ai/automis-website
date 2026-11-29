@@ -6,6 +6,10 @@
    Scritta dagli intenti, non tradotta dall'inglese. */
 import clinicaStats from "@/lib/clinicaStats";
 
+import adifesaStats from "@/lib/adifesaStats";
+
+const A = adifesaStats("pt");
+
 const C = clinicaStats("pt");
 
 export default {
@@ -240,7 +244,7 @@ export default {
         { card: "lead-nurture", glyph: "repeat", label: "Seguimento" },
         { card: "custom-crm", glyph: "contact", label: "CRM" },
       ],
-      result: { value: "2.880", unit: "conversas tratadas", src: "ADifesa · de 1/5 a 10/11/2026" },
+      result: { value: A.total, unit: "conversas tratadas", src: "ADifesa · de " + A.rangeNum },
     },
     // Exemplos ilustrativos das vinhetas (nenhum dado real: contactos inventados, indicativo do país da página)
     dmDemo: {
@@ -355,7 +359,7 @@ export default {
     case: {
       eyebrow: "Caso real",
       title: "ADifesa",
-      line: "Comentários e DMs no Facebook e no Instagram, tratados e qualificados: 2.880 conversas de 1 de maio a 10 de novembro de 2026 e 622 fichas completas. Segundo a associação, 3 em cada 10 fichas completas tornam-se clientes.",
+      line: "Comentários e DMs no Facebook e no Instagram, tratados e qualificados: " + A.total + " conversas de " + A.range + " e " + A.complete + " fichas completas. Segundo a associação, 3 em cada 10 fichas completas tornam-se clientes.",
       cta: "Ver os resultados",
       href: "/use-cases/adifesa",
     },

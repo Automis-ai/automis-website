@@ -3,12 +3,16 @@
    not ours. No revenue and no refunds: they are not our data.
    Metadata and JSON-LD (with the FAQ) come from components/use-cases/adifesa/meta.js, locale "en"; the FAQ below is word for word
    the one in that schema. */
+import adifesaStats from "@/lib/adifesaStats";
+
+const A = adifesaStats("en");
+
 export default {
   ui: {
     read: "See the results",
     book: "Book a free 30-minute call",
     openShot: "Open the full screenshot",
-    hoursTitle: "1,614 private messages after hours",
+    hoursTitle: A.afterHours + " private messages after hours",
     sep: ",",
   },
 
@@ -16,7 +20,7 @@ export default {
     eyebrow: "Case study",
     title: "4 hours a day back, and no potential client without a reply",
     highlight: "4 hours a day back",
-    lead: "Comments and DMs on Facebook and Instagram, answered for them. 622 people left their name, phone and email, and about 3 in 10 became clients, the association's own figure.",
+    lead: "Comments and DMs on Facebook and Instagram, answered for them. " + A.complete + " people left their name, phone and email, and about 3 in 10 became clients, the association's own figure.",
     client: "ADifesa association",
     logo: "/assets/images/client-logos/adifesa-mark.png",
   },
@@ -94,48 +98,40 @@ export default {
 
   numbers: {
     eyebrow: "By the numbers",
-    title: "May 1 to November 10, 2026",
+    title: A.range,
     lead: "Production data.",
     label: "The case in numbers",
     funnel: [
-      { figure: "2,880", label: "conversations handled across comments and private messages" },
-      { figure: "1,234", label: "qualified contacts" },
-      { figure: "622", label: "complete records: name, phone, email, product" },
+      { figure: A.total, label: "conversations handled across comments and private messages" },
+      { figure: A.qualified, label: "qualified contacts" },
+      { figure: A.complete, label: "complete records: name, phone, email, product" },
       { figure: "3 in 10", label: "of those records become a client, with at least one case", note: "the association's figure" },
     ],
     funnelNote: "From comment to case. The last step is the association's figure, not ours.",
-    focus: "The first number we look at isn't the total. It's the 622 complete records, which is what an adviser needs to pick up the phone already knowing what the call is about.",
+    focus: "The first number we look at isn't the total. It's the " + A.complete + " complete records, which is what an adviser needs to pick up the phone already knowing what the call is about.",
     chart: {
       title: "Conversations per month",
-      total: "2,880 in total",
-      ariaLabel: "Conversations handled each month of 2026: May 523, June 469, July 761, August 354, September 380, October 319, November 74 (through the 10th).",
-      months: [
-        { label: "May", value: 523 },
-        { label: "Jun", value: 469 },
-        { label: "Jul", value: 761 },
-        { label: "Aug", value: 354 },
-        { label: "Sep", value: 380 },
-        { label: "Oct", value: 319 },
-        { label: "Nov", value: 74 },
-      ],
+      total: A.total + " in total",
+      ariaLabel: A.chart.ariaLabel,
+      months: A.chart.months,
       markAt: 2,
       mark: "July · Instagram",
-      year: "2026",
-      note: "From July, Instagram direct messages come in too. Volume follows the association's campaigns, which were scaled back from August. November through the 10th (partial).",
+      year: A.chart.year,
+      note: "From July, Instagram direct messages come in too. Volume follows the association's campaigns, which were scaled back from August." + A.chart.partialSuffix,
     },
     rows: [
-      ["Different people", "2,188"],
-      ["Handed to a person", "123 (4.3%)"],
-      ["Private messages received", "3,454"],
-      ["Private replies written by the automation", "2,043"],
-      ["Public replies under comments", "1,598"],
+      ["Different people", A.people],
+      ["Handed to a person", A.handed + " (" + A.handedPct + ")"],
+      ["Private messages received", A.dms],
+      ["Private replies written by the automation", A.privateReplies],
+      ["Public replies under comments", A.publicReplies],
     ],
     origin: {
-      title: "Where the 2,880 conversations came from",
+      title: "Where the " + A.total + " conversations came from",
       parts: [
-        { value: 1375, label: "From a comment under an ad" },
-        { value: 276, label: "From a comment under a post" },
-        { value: 1229, label: "From a direct message" },
+        { value: A.raw.from_ads, label: "From a comment under an ad" },
+        { value: A.raw.from_posts, label: "From a comment under a post" },
+        { value: A.raw.from_dms, label: "From a direct message" },
       ],
     },
   },
@@ -143,14 +139,14 @@ export default {
   hours: {
     eyebrow: "4 · After hours",
     title: "Half of these people write when the office is closed",
-    lead: "Of the 3,454 private messages received, 1,614 came in outside working hours: 46.7%.",
-    figure: "46.7%",
+    lead: "Of the " + A.dms + " private messages received, " + A.afterHours + " came in outside working hours: " + A.afterHoursPct + ".",
+    figure: A.afterHoursPct,
     figureLabel: "of private messages arrive after hours",
     parts: [
-      { value: 974, label: "On weekdays", line: "before nine or after six" },
-      { value: 640, label: "At the weekend", line: "Saturday and Sunday" },
+      { value: A.raw.after_hours_weekdays, label: "On weekdays", line: "before nine or after six" },
+      { value: A.raw.after_hours_weekend, label: "At the weekend", line: "Saturday and Sunday" },
     ],
-    night: { value: 351, label: "between ten at night and seven in the morning" },
+    night: { value: A.raw.night, label: "between ten at night and seven in the morning" },
     line: "It's the easiest number in the project to underrate. It says almost half of these requests arrive when there is nobody there to read them. They come on the evenings and Sundays when someone sits down with their statements, and that is exactly when they decide to write.",
   },
 
@@ -173,9 +169,9 @@ export default {
 
   handoff: {
     eyebrow: "5 · The person",
-    title: "123 conversations out of 2,880 were handed to a person",
+    title: A.handed + " conversations out of " + A.total + " were handed to a person",
     lead: "Fewer than one in twenty. The automation closed everything else on its own.",
-    figure: "4.3%",
+    figure: A.handedPct,
     figureLabel: "handed to a person",
     control: {
       tag: "Control stays with the client",
@@ -209,17 +205,9 @@ export default {
     },
     chart: {
       title: "Qualified contacts from Instagram",
-      ariaLabel: "Qualified contacts coming from Instagram: May 6, June 29, July 117, August 22, September 14, October 24, November 8 (through the 10th).",
-      months: [
-        { label: "May", value: 6 },
-        { label: "Jun", value: 29 },
-        { label: "Jul", value: 117 },
-        { label: "Aug", value: 22 },
-        { label: "Sep", value: 14 },
-        { label: "Oct", value: 24 },
-        { label: "Nov", value: 8 },
-      ],
-      note: "November through the 10th (partial).",
+      ariaLabel: A.igChart.ariaLabel,
+      months: A.igChart.months,
+      note: A.igChart.note,
     },
     shot: {
       src: "/assets/images/casi/adifesa-3-instagram-dm.png",
@@ -243,8 +231,8 @@ export default {
       line: "Every post keeps a tally of the comments seen and how many turned out to be spam. Past a threshold, that single post is muted and its comments stop reaching the model.",
     },
     stats: [
-      { figure: "432", label: "posts tracked, in the window observed" },
-      { figure: "63", label: "muted, in the window observed" },
+      { figure: A.postsTracked, label: "posts tracked, in the window observed" },
+      { figure: A.postsMuted, label: "muted, in the window observed" },
     ],
     safe: {
       tag: "It doesn't go blind",
@@ -304,11 +292,11 @@ export default {
     items: [
       {
         q: "How many conversations did the automation handle?",
-        a: "From May 1 to November 10, 2026 it handled 2,880 conversations across comments and private messages on Facebook and Instagram, with 2,188 different people. They produced 1,234 qualified contacts and 622 records complete with name, phone and email.",
+        a: "From " + A.range + " it handled " + A.total + " conversations across comments and private messages on Facebook and Instagram, with " + A.people + " different people. They produced " + A.qualified + " qualified contacts and " + A.complete + " records complete with name, phone and email.",
       },
       {
         q: "Does it answer public comments too, or only private messages?",
-        a: "Both. Under a public comment it replies after a deliberate three-minute wait, and opens the private conversation in parallel. In the window observed it wrote 1,598 public replies and 2,043 private messages.",
+        a: "Both. Under a public comment it replies after a deliberate three-minute wait, and opens the private conversation in parallel. In the window observed it wrote " + A.publicReplies + " public replies and " + A.privateReplies + " private messages.",
       },
       {
         q: "What happens if someone posts their phone number in a comment?",
@@ -316,7 +304,7 @@ export default {
       },
       {
         q: "When does a person step in?",
-        a: "Whenever the client decides: from the control panel the automation is switched off on that single conversation and the team carries on by hand. It happened on 123 conversations out of 2,880, fewer than one in twenty.",
+        a: "Whenever the client decides: from the control panel the automation is switched off on that single conversation and the team carries on by hand. It happened on " + A.handed + " conversations out of " + A.total + ", fewer than one in twenty.",
       },
       {
         q: "How many of those contacts become clients?",

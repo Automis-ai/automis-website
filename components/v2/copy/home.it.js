@@ -5,6 +5,10 @@
    Qui stanno hero, categorie e casi. I percorsi dei link sono senza prefisso di lingua. */
 import clinicaStats from "@/lib/clinicaStats";
 
+import adifesaStats from "@/lib/adifesaStats";
+
+const A = adifesaStats("it");
+
 const C = clinicaStats("it");
 
 export default {
@@ -56,12 +60,12 @@ export default {
       },
       {
         key: "adifesa",
-        stat: "2.880",
-        statLabel: "conversazioni dal 1/5 al 10/11/2026",
+        stat: A.total,
+        statLabel: "conversazioni dal " + A.rangeNum,
         client: "ADifesa",
         meta: "Associazione di tutela bancaria e finanziaria · Lissone, Italia",
         tag: "Automazione Meta",
-        result: "Commenti e messaggi su Facebook e Instagram, gestiti e qualificati: 2.880 conversazioni dal 1/5 al 10/11/2026.",
+        result: "Commenti e messaggi su Facebook e Instagram, gestiti e qualificati: " + A.total + " conversazioni dal " + A.rangeNum + ".",
         href: "/use-cases/adifesa",
       },
       {
