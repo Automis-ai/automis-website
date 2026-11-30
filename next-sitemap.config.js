@@ -98,6 +98,7 @@ const STATIC_PATHS = [
   "/blog/patient-reactivation-software-dental-practices",
   "/blog/whatsapp-automation-for-medspas",
   "/blog/cheapest-phone-answering-service-small-business-ai-alternative",
+  "/blog/after-hours-answering-service-for-property-management",
   "/playbook",
   "/manychat-alternative", // EN guide (twin of /it/alternativa-a-manychat)
   "/contact",
