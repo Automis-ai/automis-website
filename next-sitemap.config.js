@@ -207,6 +207,7 @@ const STATIC_PATHS = [
   "/it/blog/recupero-chiamate-perse-agenzia-immobiliare",
   "/it/blog/migliori-software-recensioni-google-studi-medici",
   "/it/blog/migliori-strumenti-automazione-dm-instagram",
+  "/it/blog/software-riattivazione-pazienti-studio-dentistico",
   // Portuguese tools
   "/pt/tools",
   "/pt/tools/calculadora-chamadas-perdidas",
