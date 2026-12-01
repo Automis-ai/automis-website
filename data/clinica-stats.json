@@ -1,29 +1,69 @@
 {
   "_about": "Clinica Santa Maria case-study numbers. Rewritten on the 1st of each month by ~/Automations/server/case-study-refresh (Hetzner box). Do not edit by hand: the job compares against this file.",
   "start": "2026-02-01",
-  "end": "2026-11-10",
-  "partial_last_month": true,
-  "months": 9,
-  "total": 1268,
-  "closed": 729,
-  "transferred": 339,
-  "hung_up": 200,
-  "bookings": 154,
-  "after_hours_or_overlap": 219,
-  "after_hours_per_month": 22,
-  "people": 533,
+  "end": "2026-11-30",
+  "partial_last_month": false,
+  "months": 10,
+  "total": 1405,
+  "closed": 796,
+  "transferred": 386,
+  "hung_up": 223,
+  "bookings": 165,
+  "after_hours_or_overlap": 248,
+  "after_hours_per_month": 23,
+  "people": 577,
   "avg_seconds": 95,
-  "hours": 28.2,
+  "hours": 31.0,
   "monthly": [
-    { "month": "2026-02", "calls": 81 },
-    { "month": "2026-03", "calls": 45 },
-    { "month": "2026-04", "calls": 50 },
-    { "month": "2026-05", "calls": 34 },
-    { "month": "2026-06", "calls": 154 },
-    { "month": "2026-07", "calls": 168 },
-    { "month": "2026-08", "calls": 275 },
-    { "month": "2026-09", "calls": 169 },
-    { "month": "2026-10", "calls": 239 },
-    { "month": "2026-11", "calls": 53 }
+    {
+      "month": "2026-02",
+      "calls": 81,
+      "bookings": 12
+    },
+    {
+      "month": "2026-03",
+      "calls": 45,
+      "bookings": 8
+    },
+    {
+      "month": "2026-04",
+      "calls": 50,
+      "bookings": 2
+    },
+    {
+      "month": "2026-05",
+      "calls": 34,
+      "bookings": 7
+    },
+    {
+      "month": "2026-06",
+      "calls": 154,
+      "bookings": 19
+    },
+    {
+      "month": "2026-07",
+      "calls": 168,
+      "bookings": 19
+    },
+    {
+      "month": "2026-08",
+      "calls": 275,
+      "bookings": 34
+    },
+    {
+      "month": "2026-09",
+      "calls": 169,
+      "bookings": 26
+    },
+    {
+      "month": "2026-10",
+      "calls": 239,
+      "bookings": 21
+    },
+    {
+      "month": "2026-11",
+      "calls": 190,
+      "bookings": 17
+    }
   ]
 }
