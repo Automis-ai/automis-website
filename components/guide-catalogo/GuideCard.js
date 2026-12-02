@@ -29,7 +29,7 @@ export default function GuideCard({ g, source, rif = "", via = "", target = "" }
     <article className="card" id={`g-${g.code}`}>
       <header className={`band porta-${g.porta}`}>
         <span className="door">{DOOR[g.porta]}</span>
-        {g.minuti ? <span className="pages">{g.minuti} min di lettura</span> : null}
+        {g.minuti && via !== VIA_MAIL ? <span className="pages">{g.minuti} min di lettura</span> : null}
         <h3>{g.titolo}</h3>
       </header>
       <div className="body">

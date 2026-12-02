@@ -94,7 +94,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
         ) : null}
       </div>
       <p className="ef-note">
-        La guida si apre subito e ti arriva anche per email. <a href="/it/privacy-policy">Informativa privacy</a>
+        La guida si apre subito e ti arriva anche per email. <a href="/it/privacy-policy#email-guide">Informativa privacy</a>
       </p>
     </form>
   );

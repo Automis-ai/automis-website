@@ -78,7 +78,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
           <>
             <div className="pickrow">
             <section className="pick" aria-labelledby="gd-pick">
-              <p className="who">{DOOR[featured.porta]} · per {featured.per_chi}{featured.minuti ? ` · ${featured.minuti} min di lettura` : ""}</p>
+              <p className="who">{DOOR[featured.porta]} · per {featured.per_chi}{featured.minuti && !mail ? ` · ${featured.minuti} min di lettura` : ""}</p>
               <h1 id="gd-pick">{featured.titolo}</h1>
               <p className="lead">{featured.promessa}</p>
               <div className="act">
@@ -120,7 +120,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
           <div className="hero-act">
             <a className="btn gold" href={`#${sections[0]?.porta || "ruolo"}`}>Scegli la tua guida</a>
             <p className="proof">
-              <b>{pronte.length}</b> guide pronte{mins.length ? <>, da <b>{min}</b> a <b>{max}</b> minuti di lettura</> : null}{edizione ? `, edizione di ${edizione}` : ""}.
+              <b>{pronte.length}</b> guide pronte{mins.length && !mail ? <>, da <b>{min}</b> a <b>{max}</b> minuti di lettura</> : null}{edizione ? `, edizione di ${edizione}` : ""}.
             </p>
           </div>
         </section>
