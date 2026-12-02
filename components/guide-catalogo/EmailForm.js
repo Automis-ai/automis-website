@@ -1,0 +1,101 @@
+"use client";
+
+import { useRouter } from "next/navigation";
+import { useId, useState } from "react";
+import "./emailform.css";
+import { pushEvent } from "@/lib/analytics";
+import { waLink } from "@/lib/guideWa";
+import { CONSENSO_TESTO, VIA_MAIL } from "@/lib/guideEmailTesti";
+
+const ERR = {
+  invalid: "Controlla l'email, sembra incompleta.",
+  many: "Troppi tentativi, riprova tra qualche minuto.",
+};
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+// Variante ?via=mail: al posto del pulsante WhatsApp, solo l'email. La guida si apre subito (cookie del lettore messo dal server)
+// e il contatto entra in GHL. Nell'analytics non va mai l'email: solo codice guida e se la spunta c'era.
+export default function EmailForm({ guida, source = "", rif = "", target = "", heading = "Leggi la guida adesso" }) {
+  const uid = useId();
+  const router = useRouter();
+  const [state, setState] = useState({ busy: false, error: "" });
+
+  async function onSubmit(e) {
+    e.preventDefault();
+    const f = new FormData(e.currentTarget);
+    const email = String(f.get("email") || "").trim();
+    if (!EMAIL_RE.test(email) || email.length > 254) {
+      setState({ busy: false, error: "invalid" });
+      return;
+    }
+    const consenso = f.get("consenso") === "on";
+    setState({ busy: true, error: "" });
+    try {
+      const res = await fetch("/api/guide-email", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          email,
+          code: guida.code,
+          slug: guida.slug,
+          consenso,
+          fonte: source,
+          target,
+          rif,
+          pagina: typeof location !== "undefined" ? location.pathname : "",
+          company: f.get("company"),
+        }),
+      });
+      const data = await res.json().catch(() => ({}));
+      if (res.ok && data.ok && data.slug) {
+        pushEvent("guide_email_open", { guide_code: guida.code, guide_consenso: consenso ? "si" : "no" });
+        router.push(`/it/guide/leggi/${encodeURIComponent(data.slug)}?via=${VIA_MAIL}`);
+        return; // resta «busy» fino al cambio pagina
+      }
+      setState({ busy: false, error: res.status === 400 && data.error === "invalid_email" ? "invalid" : res.status === 429 ? "many" : "fail" });
+    } catch {
+      setState({ busy: false, error: "fail" });
+    }
+  }
+
+  const { busy, error } = state;
+  return (
+    <form className="ef" onSubmit={onSubmit} noValidate aria-labelledby={`${uid}-t`}>
+      <div className="ef-t" id={`${uid}-t`}>{heading}</div>
+      <input
+        id={`${uid}-e`}
+        className="ef-in"
+        name="email"
+        type="email"
+        inputMode="email"
+        autoComplete="email"
+        autoCapitalize="none"
+        spellCheck={false}
+        placeholder="La tua email"
+        aria-label="La tua email"
+        aria-invalid={error === "invalid" ? "true" : undefined}
+        maxLength={254}
+        required
+      />
+      <label className="ef-ck">
+        <input type="checkbox" name="consenso" />
+        <span>{CONSENSO_TESTO}</span>
+      </label>
+      <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="ef-trap" />
+      <button type="submit" className="btn gold" disabled={busy}>{busy ? "Apro…" : "Apri la guida"}</button>
+      <div aria-live="polite">
+        {error === "invalid" ? <p className="ef-err" role="alert">{ERR.invalid}</p> : null}
+        {error === "many" ? <p className="ef-err" role="alert">{ERR.many}</p> : null}
+        {error === "fail" ? (
+          <p className="ef-err" role="alert">
+            Qualcosa non è andato. Riprova, oppure{" "}
+            <a href={waLink({ kind: "vorrei", titolo: guida.titolo, source, rif })} target="_blank" rel="noopener noreferrer">scrivimi su WhatsApp</a>.
+          </p>
+        ) : null}
+      </div>
+      <p className="ef-note">
+        La guida si apre subito e ti arriva anche per email. <a href="/it/privacy-policy">Informativa privacy</a>
+      </p>
+    </form>
+  );
+}

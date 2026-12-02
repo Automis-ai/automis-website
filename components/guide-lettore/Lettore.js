@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { waLink } from "@/lib/guideWa";
 import WaButton from "@/components/guide-catalogo/WaButton";
+import EmailForm from "@/components/guide-catalogo/EmailForm";
 
 const BATCH = 8; // pagine per richiesta di link firmati (il server ne dà al massimo 12)
 const AHEAD = "1400px"; // si chiedono i link quando la pagina è a questa distanza dallo schermo
@@ -10,7 +11,7 @@ const AHEAD = "1400px"; // si chiedono i link quando la pagina è a questa dista
 // Pagine come immagini, senza PDF e senza tasto di download. Caricamento progressivo: i link firmati
 // (10 minuti) si chiedono a gruppi man mano che si scorre, così non scadono mentre si legge.
 // Menu del tasto destro e trascinamento disattivati sulle immagini: è solo attrito, non una protezione.
-export default function Lettore({ guida, next, manifest, initial }) {
+export default function Lettore({ guida, next, manifest, initial, via = "" }) {
   const { pagine, larghezza, altezza } = manifest;
   const [urls, setUrls] = useState(() => {
     const a = new Array(pagine).fill(null);
@@ -115,7 +116,7 @@ export default function Lettore({ guida, next, manifest, initial }) {
           </p>
         </div>
         {next ? (
-          <WaButton guida={next} kind={next.pronta ? "vorrei" : "avvisami"} />
+          via === "mail" && next.pronta && next.slug ? <EmailForm guida={next} /> : <WaButton guida={next} kind={next.pronta ? "vorrei" : "avvisami"} />
         ) : (
           <a className="btn soft" href={question} target="_blank" rel="noopener noreferrer">Scrivimi su WhatsApp</a>
         )}

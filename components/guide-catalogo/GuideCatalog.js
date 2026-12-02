@@ -4,9 +4,11 @@ import { useEffect, useState } from "react";
 import "./catalogo.css";
 import GuideCard, { DOOR } from "./GuideCard";
 import WaButton from "./WaButton";
+import EmailForm from "./EmailForm";
 import HeroAnimation from "./HeroAnimation";
 import VisitaBeacon from "./VisitaBeacon";
 import ClickVideo from "@/components/ui/ClickVideo";
+import { VIA_MAIL, withVia } from "@/lib/guideEmailTesti";
 
 const FINDER = "/it#opportunity-finder";
 
@@ -18,7 +20,8 @@ const SECTIONS = [
 ];
 
 // landing: pagina senza uscite (pagine per ruolo /it/guide/cfo, /ceo, /studi): niente blocco Finder che porta alla home
-export default function GuideCatalog({ guide, source = "", rif = "", focusCode = "", related = [], video = null, landing = false }) {
+export default function GuideCatalog({ guide, source = "", rif = "", focusCode = "", related = [], video = null, landing = false, via = "", target = "" }) {
+  const mail = via === VIA_MAIL; // variante A/B: email al posto di WhatsApp (?via=mail)
   const pronte = guide.filter((g) => g.pronta);
   // guida pronta in ?g=: va in evidenza in alto (le «in arrivo» restano nel catalogo con la scheda evidenziata)
   const featured = focusCode ? pronte.find((g) => g.code === focusCode) : null;
@@ -69,7 +72,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
 
   return (
     <div id="gd">
-      <VisitaBeacon rif={rif} guida={focusCode} />
+      <VisitaBeacon rif={rif} guida={focusCode} via={via} />
       <div className="wrap">
         {featured ? (
           <>
@@ -79,11 +82,15 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
               <h1 id="gd-pick">{featured.titolo}</h1>
               <p className="lead">{featured.promessa}</p>
               <div className="act">
-                <WaButton guida={featured} source={source} rif={rif} kind="vorrei" />
+                {mail ? (
+                  <EmailForm guida={featured} source={source} rif={rif} target={target} />
+                ) : (
+                  <WaButton guida={featured} source={source} rif={rif} kind="vorrei" />
+                )}
               </div>
-              <p className="proof">Gratis, su WhatsApp.</p>
+              {mail ? null : <p className="proof">Gratis, su WhatsApp.</p>}
             </section>
-            <HeroAnimation />
+            {mail ? null : <HeroAnimation />}
             </div>
             {video ? (
               <section className="sec vid" aria-labelledby="gd-vid">
@@ -96,20 +103,20 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
               <section className="sec" aria-labelledby="gd-rel">
                 <h2 id="gd-rel">Ti può servire anche</h2>
                 <div className="grid">
-                  {related.map((g) => <GuideCard key={g.code} g={g} source={source} rif={rif} />)}
+                  {related.map((g) => <GuideCard key={g.code} g={g} source={source} rif={rif} via={via} target={target} />)}
                 </div>
               </section>
             ) : null}
-            {!landing ? <p className="all"><a href="/it/guide">Vedi tutte le guide</a></p> : null}
+            {!landing ? <p className="all"><a href={withVia("/it/guide", via)}>Vedi tutte le guide</a></p> : null}
           </>
         ) : (
         <>
         <section className="hero" aria-labelledby="gd-h1">
           <div className="hero-head">
             <h1 id="gd-h1">Le guide pratiche per portare l’IA in azienda.</h1>
-            <p className="lead">Gratis, su WhatsApp. Ognuna con i conti da fare e i passi da seguire.</p>
+            <p className="lead">{`${mail ? "Gratis, con la tua email." : "Gratis, su WhatsApp."} Ognuna con i conti da fare e i passi da seguire.`}</p>
           </div>
-          <HeroAnimation />
+          {mail ? null : <HeroAnimation />}
           <div className="hero-act">
             <a className="btn gold" href={`#${sections[0]?.porta || "ruolo"}`}>Scegli la tua guida</a>
             <p className="proof">
@@ -129,7 +136,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
             <h2 id={`gd-${s.porta}`}>{s.title}</h2>
             <p className="sub">{s.sub}</p>
             <div className="grid">
-              {s.items.map((g) => <GuideCard key={g.code} g={g} source={source} rif={rif} />)}
+              {s.items.map((g) => <GuideCard key={g.code} g={g} source={source} rif={rif} via={via} target={target} />)}
             </div>
           </section>
         ))}
@@ -164,10 +171,12 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
           </section>
         ) : null}
 
+        {mail && (featured || !soon.length) ? null : (
         <p className="note">
           Su WhatsApp ti risponde l’assistente IA di Luca, che passa la mano a lui quando serve. Usiamo il tuo numero e i tuoi messaggi solo per mandarti la guida e risponderti.{" "}
           <a href="/it/privacy-policy#whatsapp">Come usiamo i tuoi dati: informativa privacy</a>.
         </p>
+        )}
       </div>
     </div>
   );

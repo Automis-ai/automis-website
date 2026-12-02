@@ -21,8 +21,9 @@ function scriviScelta(scelta, rif) {
   } catch { /* senza cookie la scelta non si ricorda: si richiede alla prossima visita */ }
 }
 
-function invia(rif, guida) {
-  const body = JSON.stringify({ rif, guida: guida || "", consenso_v: CONSENSO_VERSIONE });
+function invia(rif, guida, via) {
+  // `via` solo per la variante email (?via=mail): senza, il corpo resta quello di sempre (= WhatsApp)
+  const body = JSON.stringify({ rif, guida: guida || "", consenso_v: CONSENSO_VERSIONE, ...(via === "mail" ? { via } : {}) });
   try {
     if (navigator.sendBeacon?.("/api/guide-visita", new Blob([body], { type: "application/json" }))) return;
   } catch { /* si prova con fetch */ }
@@ -34,7 +35,7 @@ function interno() {
   return isInternalTraffic();
 }
 
-export default function VisitaBeacon({ rif = "", guida = "" }) {
+export default function VisitaBeacon({ rif = "", guida = "", via = "" }) {
   // nascosto (server e primo render) | chiedi | si | ritirato | errore
   const [stato, setStato] = useState("nascosto");
   const [occupato, setOccupato] = useState(false);
@@ -48,7 +49,7 @@ export default function VisitaBeacon({ rif = "", guida = "" }) {
   const accetta = () => {
     scriviScelta("si", rif);
     setStato("si");
-    if (deveInviare({ rif, consenso: true, interno })) invia(rif, guida);
+    if (deveInviare({ rif, consenso: true, interno })) invia(rif, guida, via);
   };
   const rifiuta = () => { scriviScelta("no", rif); setStato("nascosto"); };
   const ritira = async () => {

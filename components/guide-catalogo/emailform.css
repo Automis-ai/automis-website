@@ -1,0 +1,24 @@
+/* Modulo email delle guide (?via=mail). Vale dentro #gd (catalogo) e #gl (lettore): :is() porta la specificità dell'id, così batte i reset di #gd. */
+:is(#gd,#gl) .ef{display:grid;gap:12px;width:100%;max-width:440px;padding:16px;border:1px solid var(--line,rgba(180,194,255,.16));border-radius:16px;background:var(--surf,#06182A);text-align:left}
+:is(#gd,#gl) .ef-t{font-family:var(--head,system-ui);font-weight:600;font-size:20px;line-height:1.15;color:var(--ink,#fff)}
+:is(#gd,#gl) .ef-in{width:100%;height:52px;padding:0 14px;border-radius:12px;border:1px solid var(--line,rgba(180,194,255,.3));background:#020B14;color:var(--ink,#fff);font:500 16px var(--text,system-ui)}
+:is(#gd,#gl) .ef-in::placeholder{color:var(--faint,rgba(180,194,255,.68))}
+:is(#gd,#gl) .ef-in:focus-visible{outline:2px solid #fff;outline-offset:2px}
+:is(#gd,#gl) .ef-in[aria-invalid=true]{border-color:#ff9b9b}
+:is(#gd,#gl) .ef-ck{display:flex;align-items:flex-start;gap:12px;min-height:44px;padding:2px 0;font-size:14px;line-height:1.45;color:var(--mute,rgba(214,222,255,.82));cursor:pointer}
+:is(#gd,#gl) .ef-ck input{flex:none;appearance:none;-webkit-appearance:none;width:24px;height:24px;min-width:24px;min-height:24px;margin:1px 0 0;padding:0;border:1.5px solid var(--soft,#B4C2FF);border-radius:6px;background:#020B14;display:grid;place-content:center;cursor:pointer}
+:is(#gd,#gl) .ef-ck input::after{content:"";width:12px;height:7px;border:solid var(--ongold,#1A1200);border-width:0 0 2.5px 2.5px;transform:rotate(-45deg) translate(1px,-1px);opacity:0}
+:is(#gd,#gl) .ef-ck input:checked{background:var(--gold,#FEC458);border-color:var(--gold,#FEC458)}
+:is(#gd,#gl) .ef-ck input:checked::after{opacity:1}
+:is(#gd,#gl) .ef-ck input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+:is(#gd,#gl) .ef-trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+:is(#gd,#gl) .ef .btn{width:100%;min-height:52px}
+:is(#gd,#gl) .ef .btn:disabled{opacity:.7;cursor:default}
+:is(#gd,#gl) .ef-err{margin:0;font-size:14px;color:#ff9b9b}
+:is(#gd,#gl) .ef-err a{color:#fff;text-underline-offset:3px}
+:is(#gd,#gl) .ef-note{margin:0;font-size:12.5px;line-height:1.45;color:var(--faint,rgba(180,194,255,.68))}
+:is(#gd,#gl) .ef-note a{color:var(--soft,#B4C2FF);text-underline-offset:3px}
+/* dentro una scheda del catalogo: niente cornice doppia */
+:is(#gd,#gl) .card .ef{padding:0;border:0;background:none;max-width:none}
+:is(#gd,#gl) .card .ef-t{font-size:17px}
+#gl .ef-wrap{margin-top:24px}
