@@ -21,7 +21,8 @@ const ALL_FIELDS = [
 ];
 
 // GHL finto con stato: contatti per email, campi, tag, note.
-function makeGhl({ fields = ALL_FIELDS, seed = {}, failNote = false } = {}) {
+function makeGhl({ fields = ALL_FIELDS, seed = {}, failNote = false, failDelete = false } = {}) {
+  const opts = { failNote, failDelete }; // modificabili a metà test (ritentativi)
   const log = [];
   const contacts = new Map(); // email -> { id, tags:Set, customFields:{id:value}, notes:[] }
   let n = 0;
@@ -43,12 +44,13 @@ function makeGhl({ fields = ALL_FIELDS, seed = {}, failNote = false } = {}) {
     if (m && method === "GET") { const c = byId(m[1]); return json({ contact: { id: c.id, tags: [...c.tags], customFields: Object.entries(c.customFields).map(([id, value]) => ({ id, value })) } }); }
     if (m && method === "PUT") { const c = byId(m[1]); for (const x of body.customFields) c.customFields[x.id] = x.field_value; return json({ ok: true }); }
     m = u.match(/\/contacts\/(c\d+)\/tags$/);
+    if (m && method === "DELETE" && opts.failDelete) return json({ error: "x" }, 500);
     if (m) { const c = byId(m[1]); for (const t of body.tags) method === "POST" ? c.tags.add(t) : c.tags.delete(t); return json({ tags: [...c.tags] }); }
     m = u.match(/\/contacts\/(c\d+)\/notes$/);
-    if (m) { if (failNote) return json({ error: "x" }, 500); byId(m[1]).notes.push(body.body); return json({ note: { id: "n1" } }); }
+    if (m) { if (opts.failNote) return json({ error: "x" }, 500); byId(m[1]).notes.push(body.body); return json({ note: { id: "n1" } }); }
     return json({ error: "inatteso" }, 500);
   };
-  return { log, contacts, fetchImpl, writes: () => log.filter((l) => l.method !== "GET" && !l.url.endsWith("/contacts/upsert")) }; // l'upsert c'è sempre: qui contano le altre scritture
+  return { log, contacts, fetchImpl, opts, writes: () => log.filter((l) => l.method !== "GET" && !l.url.endsWith("/contacts/upsert")) }; // l'upsert c'è sempre: qui contano le altre scritture
 }
 
 const post = (payload, { ip = "1.2.3.4", cookie, referer } = {}) =>
@@ -333,4 +335,33 @@ test("parseVia e withVia", () => {
   assert.equal(withVia("/it/guide?g=R1", "mail"), "/it/guide?g=R1&via=mail");
   assert.equal(withVia("/it/guide#x", "mail"), "/it/guide?via=mail#x");
   assert.equal(withVia("/it/guide", ""), "/it/guide", "senza via nulla cambia");
+});
+
+test("errore a metà (nota) e ritentativo: non è un rientro, tag e trigger si rifanno, guide_ricevute scritto per ultimo", async () => {
+  const ghl = makeGhl({ failNote: true });
+  const r1 = await run(ghl, base({ consenso: true }));
+  assert.equal(r1.status, 502);
+  const c = ghl.contacts.get("mario.rossi@example.it");
+  assert.equal(c.customFields[F.received], undefined, "guide_ricevute non scritto se un passo fallisce");
+  assert.ok(!c.tags.has("guida_email_richiesta"));
+  ghl.opts.failNote = false;
+  const r2 = await run(ghl, base({ consenso: true }));
+  assert.equal(r2.status, 200);
+  assert.ok(c.tags.has("guida_email_richiesta"), "il trigger parte al ritentativo");
+  assert.ok(c.tags.has("via-email") && c.tags.has("guida-r2") && c.tags.has("consenso-email"));
+  assert.equal(c.customFields[F.received], "R2");
+  const ultima = ghl.writes().at(-1);
+  assert.equal(ultima.method, "PUT", "l'ultima scrittura è guide_ricevute");
+  assert.deepEqual(ultima.body.customFields.map((x) => x.id), [F.received]);
+});
+
+test("DELETE del trigger fallito: 502 se il tag c'era (il workflow non ripartirebbe), ok se non c'era", async () => {
+  const ghl = makeGhl({ failDelete: true, seed: { "a@b.it": { tags: ["guida_email_richiesta"], customFields: { [F.received]: "R2" } } } });
+  const r = await run(ghl, { email: "a@b.it", code: "R1" });
+  assert.equal(r.status, 502);
+  assert.equal(ghl.contacts.get("a@b.it").customFields[F.received], "R2", "guide_ricevute invariato: il ritentativo rifà tutto");
+  const nuovo = makeGhl({ failDelete: true });
+  const r2 = await run(nuovo, { email: "c@d.it", code: "R1" });
+  assert.equal(r2.status, 200);
+  assert.ok(nuovo.contacts.get("c@d.it").tags.has("guida_email_richiesta"));
 });
