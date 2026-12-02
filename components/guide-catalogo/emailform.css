@@ -22,3 +22,9 @@
 :is(#gd,#gl) .card .ef{padding:0;border:0;background:none;max-width:none}
 :is(#gd,#gl) .card .ef-t{font-size:17px}
 #gl .ef-wrap{margin-top:24px}
+/* variante email: senza l'animazione di fianco il blocco della guida promessa sta al centro, su mobile e su desktop
+   (.pickrow.solo vince sulla griglia a due colonne di #gd .pickrow nel media query) */
+#gd .pickrow.solo{grid-template-columns:minmax(0,1fr)}
+#gd .pickrow.solo .pick{margin-inline:auto;justify-items:center;text-align:center}
+#gd .pickrow.solo .pick .lead{margin-inline:auto}
+#gd .pickrow.solo .pick .act{align-items:center}

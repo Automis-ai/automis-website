@@ -76,7 +76,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
       <div className="wrap">
         {featured ? (
           <>
-            <div className="pickrow">
+            <div className={mail ? "pickrow solo" : "pickrow"}>
             <section className="pick" aria-labelledby="gd-pick">
               <p className="who">{DOOR[featured.porta]} · per {featured.per_chi}{featured.minuti && !mail ? ` · ${featured.minuti} min di lettura` : ""}</p>
               <h1 id="gd-pick">{featured.titolo}</h1>
