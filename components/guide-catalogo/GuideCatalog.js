@@ -72,7 +72,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
 
   return (
     <div id="gd">
-      <VisitaBeacon rif={rif} guida={focusCode} via={via} />
+      <VisitaBeacon rif={rif} guida={focusCode} />
       <div className="wrap">
         {featured ? (
           <>

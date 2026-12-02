@@ -176,7 +176,7 @@ test("riquadro: il beacon parte solo dal gesto «Sì, va bene»; revoca cancella
   // invia() si chiama una sola volta e solo dentro accetta()
   assert.equal((comp.replace("function invia", "").match(/\binvia\(rif/g) || []).length, 1);
   const accetta = comp.slice(comp.indexOf("const accetta"), comp.indexOf("const rifiuta"));
-  assert.equal(/invia\(rif, guida(, via)?\)/.test(accetta) && /deveInviare\(\{ rif, consenso: true, interno \}\)/.test(accetta), true, "invio dentro il gesto, con deveInviare");
+  assert.equal(/invia\(rif, guida\)/.test(accetta) && /deveInviare\(\{ rif, consenso: true, interno \}\)/.test(accetta), true, "invio dentro il gesto, con deveInviare");
   const effetti = comp.slice(comp.indexOf("useEffect(()"), comp.indexOf("const accetta"));
   assert.equal(/invia\(/.test(effetti), false, "nessun invio al caricamento della pagina");
   // rifiuto: nessuna chiamata di rete

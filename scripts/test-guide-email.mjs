@@ -7,7 +7,6 @@ import { handleGuideEmail, _resetForTests, ruoloPer, fontePer } from "../lib/gui
 import { handleLeggiPagine, handleLeggiWeb, readerSession, _resetForTests as resetLeggi } from "../lib/guideLeggi.js";
 import { hashEmail, hashPhone, READER_COOKIE } from "../lib/guideGate.js";
 import { CONSENSO_TESTO, parseVia, withVia } from "../lib/guideEmailTesti.js";
-import { parseVisita } from "../lib/guideVisita.js";
 
 const catalog = JSON.parse(fs.readFileSync(new URL("../data/guide-catalogo.json", import.meta.url), "utf8"));
 const g = (code) => catalog.find((x) => x.code === code);
@@ -334,10 +333,4 @@ test("parseVia e withVia", () => {
   assert.equal(withVia("/it/guide?g=R1", "mail"), "/it/guide?g=R1&via=mail");
   assert.equal(withVia("/it/guide#x", "mail"), "/it/guide?via=mail#x");
   assert.equal(withVia("/it/guide", ""), "/it/guide", "senza via nulla cambia");
-});
-
-test("visite: via=mail passa, il resto no; senza via lo schema è quello di prima", () => {
-  assert.deepEqual(parseVisita({ rif: "k7x2mn", guida: "R1", consenso_v: "la1" }), { codice: "k7x2mn", guida: "R1", consenso_v: "la1" });
-  assert.deepEqual(parseVisita({ rif: "k7x2mn", guida: "R1", consenso_v: "la1", via: "mail" }), { codice: "k7x2mn", guida: "R1", consenso_v: "la1", via: "mail" });
-  assert.deepEqual(parseVisita({ rif: "k7x2mn", guida: "R1", consenso_v: "la1", via: "<x>" }), { codice: "k7x2mn", guida: "R1", consenso_v: "la1" });
 });
