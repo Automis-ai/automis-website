@@ -385,4 +385,9 @@ test("nome: si scrive solo se il contatto non lo ha; spazzatura scartata; senza 
   assert.deepEqual(nomePulito("D'Angelo"), { first: "D'Angelo", last: "" });
   assert.deepEqual(nomePulito("niccolò"), { first: "Niccolò", last: "" });
   assert.deepEqual(nomePulito(7), { first: "", last: "" });
+  for (const junk of ["www.sito.it", "mario.rossi", "...", "--", "'", "\u200b", "  "]) assert.equal(nomePulito(junk).first, "", JSON.stringify(junk));
+  assert.deepEqual(nomePulito("JOSÉ María"), { first: "José", last: "María" });
+  assert.deepEqual(nomePulito("jean-luc"), { first: "Jean-Luc", last: "" });
+  assert.deepEqual(nomePulito("Dr. Bianchi"), { first: "Dr.", last: "Bianchi" });
+  assert.deepEqual(nomePulito("McDonald"), { first: "McDonald", last: "" });
 });
