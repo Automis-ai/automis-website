@@ -1,6 +1,8 @@
 "use client";
 
 import WaButton from "./WaButton";
+import MailAction from "./MailAction";
+import { VIA_MAIL } from "@/lib/guideEmailTesti";
 
 export const DOOR = { ruolo: "Ruolo", settore: "Settore", strumento: "Strumento", servizio: "Marketing", mini: "Mini-guida" };
 
@@ -22,18 +24,22 @@ export function shortPromise(text, max = 92) {
 
 // Scheda compatta: fascia colorata per porta col titolo, una riga di promessa, minuti di lettura, WhatsApp.
 // La guida si riceve prima su WhatsApp; il lettore online si apre solo da lì.
-export default function GuideCard({ g, source, rif = "" }) {
+export default function GuideCard({ g, source, rif = "", via = "", target = "" }) {
   return (
     <article className="card" id={`g-${g.code}`}>
       <header className={`band porta-${g.porta}`}>
         <span className="door">{DOOR[g.porta]}</span>
-        {g.minuti ? <span className="pages">{g.minuti} min di lettura</span> : null}
+        {g.minuti && via !== VIA_MAIL ? <span className="pages">{g.minuti} min di lettura</span> : null}
         <h3>{g.titolo}</h3>
       </header>
       <div className="body">
         <p className="promise">{shortPromise(g.promessa)}</p>
         <div className="act">
-          <WaButton guida={g} source={source} rif={rif} kind="vorrei" />
+          {via === VIA_MAIL ? (
+            <MailAction guida={g} source={source} rif={rif} target={target} />
+          ) : (
+            <WaButton guida={g} source={source} rif={rif} kind="vorrei" />
+          )}
         </div>
       </div>
     </article>

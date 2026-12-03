@@ -9,6 +9,7 @@ import WaButton from "@/components/guide-catalogo/WaButton";
 import { getCatalogo } from "@/lib/guideCatalogo";
 import { guideOg } from "@/lib/guideOg";
 import { READER_COOKIE } from "@/lib/guideGate";
+import { parseVia, withVia } from "@/lib/guideEmailTesti";
 import { readManifest, readerSession, signPages } from "@/lib/guideLeggi";
 
 // Lettore online: la guida si legge qui, senza download. Sempre dinamico (cookie) e fuori da Google.
@@ -25,7 +26,8 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default async function LeggiPage({ params }) {
+export default async function LeggiPage({ params, searchParams }) {
+  const via = parseVia(searchParams?.via); // ?via=mail: variante con l'email al posto del numero
   const catalogo = await getCatalogo();
   const guida = catalogo.find((g) => g.slug === params.slug);
   if (!guida) notFound();
@@ -47,7 +49,7 @@ export default async function LeggiPage({ params }) {
       body = (
         <>
           <p className="lead">{guida.promessa}</p>
-          <LeggiAccesso guida={{ code: guida.code, slug: guida.slug, titolo: guida.titolo }} />
+          <LeggiAccesso guida={{ code: guida.code, slug: guida.slug, titolo: guida.titolo }} via={via} />
         </>
       );
     } else {
@@ -71,9 +73,10 @@ export default async function LeggiPage({ params }) {
       ) : data ? (
         <Lettore
           guida={{ code: guida.code, slug: guida.slug, titolo: guida.titolo }}
-          next={next ? { code: next.code, titolo: next.titolo, pronta: next.pronta } : null}
+          next={next ? { code: next.code, slug: next.slug, titolo: next.titolo, pronta: next.pronta } : null}
           manifest={data.manifest}
           initial={data.initial}
+          via={via}
         />
       ) : (
         <>
@@ -91,7 +94,7 @@ export default async function LeggiPage({ params }) {
     <AutomisItShell hideStickyCta>
       <div id="gl" className={reading ? "reading" : undefined}>
         <div className="wrap">
-          <a className="back" href="/it/guide">← Tutte le guide</a>
+          <a className="back" href={withVia("/it/guide", via)}>← Tutte le guide</a>
           <div><span className="eyebrow"><i aria-hidden="true" />Leggi online</span></div>
           <h1>{guida.titolo}</h1>
           {body}

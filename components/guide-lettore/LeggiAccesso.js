@@ -5,6 +5,8 @@ import { useId, useState } from "react";
 import { pushEvent } from "@/lib/analytics";
 import { normalizePhone } from "@/lib/guidePhone";
 import WaButton from "@/components/guide-catalogo/WaButton";
+import EmailForm from "@/components/guide-catalogo/EmailForm";
+import { VIA_MAIL } from "@/lib/guideEmailTesti";
 
 const ERR = {
   invalid: "Controlla il numero: non sembra valido.",
@@ -14,7 +16,7 @@ const ERR = {
 
 // Chiede il numero (prefisso +39 di default) -> /api/guide-leggi-accesso. Se il numero ha ricevuto la guida
 // il server mette il cookie e la pagina si ricarica già col lettore. Il numero non va mai nell'analytics.
-export default function LeggiAccesso({ guida }) {
+export default function LeggiAccesso({ guida, via = "" }) {
   const uid = useId();
   const router = useRouter();
   const [state, setState] = useState({ busy: false, error: "", notFound: false });
@@ -53,6 +55,8 @@ export default function LeggiAccesso({ guida }) {
   }
 
   const { busy, error, notFound } = state;
+  // ?via=mail: al posto del numero, il modulo email (la guida si apre subito)
+  if (via === VIA_MAIL) return <div className="ef-wrap"><EmailForm guida={guida} /></div>;
   return (
     <>
     <form className="gate" onSubmit={onSubmit} noValidate aria-labelledby={`${uid}-h`}>

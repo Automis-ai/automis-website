@@ -4,6 +4,7 @@ import { getCatalogo } from "@/lib/guideCatalogo";
 import { parseCode, parseSource } from "@/lib/guideWa";
 import { relatedFor } from "@/lib/guideCorrelate";
 import { guideOg } from "@/lib/guideOg";
+import { parseVia } from "@/lib/guideEmailTesti";
 
 const TITLE = "Guide pratiche sull'IA per le aziende | Luca Casillo, Automis";
 const DESC = `Guide pratiche sull'IA per ruolo, settore e strumento, con conti e passi pratici. Le ricevi su WhatsApp, le leggi online e, se ti blocchi, risponde Luca.`;
@@ -32,9 +33,10 @@ export default async function GuidePage({ searchParams }) {
   const code = parseCode(searchParams?.g);
   const focusCode = catalogo.some((g) => g.code === code) ? code : "";
   const source = parseSource(searchParams?.da);
+  const via = parseVia(searchParams?.via); // ?via=mail: variante con l'email al posto di WhatsApp
   return (
     <AutomisItShell hideStickyCta>
-      <GuideCatalog guide={catalogo} source={source} focusCode={focusCode} related={focusCode ? relatedFor(focusCode, catalogo) : []} />
+      <GuideCatalog guide={catalogo} source={source} via={via} focusCode={focusCode} related={focusCode ? relatedFor(focusCode, catalogo) : []} />
     </AutomisItShell>
   );
 }
