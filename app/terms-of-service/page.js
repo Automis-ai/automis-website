@@ -151,7 +151,7 @@ const TermsOfService = () => {
               <div>
                 <h2 className="text-2xl font-bold text-white mb-6">6. Data Protection and DPA</h2>
                 <div className="space-y-4">
-                  <p className="body-text text-white/80">Automis processes End User data on behalf of the Client as a <span className="font-bold">Data Processor</span> under Article 28 GDPR. The relationship is governed by a <span className="font-bold">  Data Processing Agreement (DPA) </span> signed between Automis and the Client, which specifies: categories of data processed, purposes of processing, security measures, sub-processors, deletion obligations, and data breach procedures.</p>
+                  <p className="body-text text-white/80">Automis processes End User data on behalf of the Client as a <span className="font-bold">Data Processor</span> under Article 28 GDPR. The relationship is governed by the <Link href="/dpa" className="text-blue-middle hover:underline">Data Processing Agreement (DPA)</Link>, accepted online together with these Terms or signed between Automis and the Client, which specifies: categories of data processed, purposes of processing, security measures, sub-processors, deletion obligations, and data breach procedures.</p>
                   <p className="body-text text-white/80">For full details on data processing, see our <Link href="https://automis.ai/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-blue-middle hover:underline">Privacy Policy</Link>.</p>
                 </div>
               </div>

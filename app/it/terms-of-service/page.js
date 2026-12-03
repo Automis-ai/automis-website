@@ -151,7 +151,7 @@ const TermsOfServiceIT = () => {
               <div>
                 <h2 className="text-2xl font-bold text-white mb-6">6. Protezione dei dati e DPA</h2>
                 <div className="space-y-4">
-                  <p className="body-text text-white/80">Automis tratta i dati degli Utenti Finali del Cliente in qualità di <span className="font-bold">Responsabile del trattamento</span> ai sensi dell’Art. 28 GDPR. Il rapporto è regolato da un <span className="font-bold">Data Processing Agreement (DPA)</span> sottoscritto tra Automis e il Cliente, che specifica: categorie di dati trattati, finalità del trattamento, misure di sicurezza, sub-responsabili, obblighi di cancellazione e procedure per la gestione di data breach.</p>
+                  <p className="body-text text-white/80">Automis tratta i dati degli Utenti Finali del Cliente in qualità di <span className="font-bold">Responsabile del trattamento</span> ai sensi dell’Art. 28 GDPR. Il rapporto è regolato dall&apos;<Link href="/it/dpa" className="text-blue-middle hover:underline">Accordo sul trattamento dei dati (DPA)</Link>, accettato online insieme ai presenti Termini o sottoscritto tra Automis e il Cliente, che specifica: categorie di dati trattati, finalità del trattamento, misure di sicurezza, sub-responsabili, obblighi di cancellazione e procedure per la gestione di data breach.</p>
                   <p className="body-text text-white/80">Per i dettagli completi sul trattamento dei dati, consultare la nostra <Link href="/it/privacy-policy" className="text-blue-middle hover:underline">Privacy Policy</Link>.</p>
                 </div>
               </div>

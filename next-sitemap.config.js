@@ -291,6 +291,8 @@ module.exports = {
     "/it/luca-ig", // Instagram bio lander (traffic comes from IG, not search)
     "/alternativa-a-manychat", // 308 -> /it/alternativa-a-manychat
     "/demo/*", // private prospect demos, noindex
+    "/dpa", "/it/dpa", // DPA legal page, noindex
+    "/it/avvio", // private client onboarding form, noindex
   ],
   // Attach the real lastmod (or none) instead of next-sitemap's build-time default.
   transform: async (config, loc) => ({
