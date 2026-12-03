@@ -375,6 +375,10 @@ test("nome: si scrive solo se il contatto non lo ha; spazzatura scartata; senza 
   assert.equal(ghl.contacts.get("noto@x.it").firstName, "Giuseppe", "nome esistente non sovrascritto");
   assert.equal((await run(ghl, base({ email: "senza@x.it" }))).status, 200, "senza nome (pagina vecchia in cache) passa");
   assert.equal(ghl.contacts.get("senza@x.it").firstName, undefined);
+  const junk = await run(ghl, base({ email: "junk@x.it", nome: "asd123" }));
+  assert.equal(junk.status, 400);
+  assert.equal(junk.body.error, "invalid_name");
+  assert.ok(!ghl.contacts.has("junk@x.it"), "nome scartato: nessuna scrittura");
   assert.deepEqual(nomePulito("asd123"), { first: "", last: "" });
   assert.deepEqual(nomePulito("http://x.it"), { first: "", last: "" });
   assert.deepEqual(nomePulito("ANNA MARIA"), { first: "Anna", last: "Maria" });

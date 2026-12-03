@@ -8,7 +8,7 @@ import { waLink } from "@/lib/guideWa";
 import { CONSENSO_TESTO, VIA_MAIL } from "@/lib/guideEmailTesti";
 
 const ERR = {
-  nome: "Scrivi il tuo nome.",
+  nome: "Scrivi il tuo nome (solo lettere).",
   invalid: "Controlla l'email, sembra incompleta.",
   many: "Troppi tentativi, riprova tra qualche minuto.",
 };
@@ -59,7 +59,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
         router.push(`/it/guide/leggi/${encodeURIComponent(data.slug)}?via=${VIA_MAIL}`);
         return; // resta «busy» fino al cambio pagina
       }
-      setState({ busy: false, error: res.status === 400 && data.error === "invalid_email" ? "invalid" : res.status === 429 ? "many" : "fail" });
+      setState({ busy: false, error: res.status === 400 && data.error === "invalid_email" ? "invalid" : res.status === 400 && data.error === "invalid_name" ? "nome" : res.status === 429 ? "many" : "fail" });
     } catch {
       setState({ busy: false, error: "fail" });
     }
