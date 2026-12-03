@@ -3,7 +3,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { handleGuideEmail, _resetForTests, ruoloPer, fontePer } from "../lib/guideEmail.js";
+import { handleGuideEmail, _resetForTests, ruoloPer, fontePer, nomePulito } from "../lib/guideEmail.js";
 import { handleLeggiPagine, handleLeggiWeb, readerSession, _resetForTests as resetLeggi } from "../lib/guideLeggi.js";
 import { hashEmail, hashPhone, READER_COOKIE } from "../lib/guideGate.js";
 import { CONSENSO_TESTO, parseVia, withVia } from "../lib/guideEmailTesti.js";
@@ -26,7 +26,7 @@ function makeGhl({ fields = ALL_FIELDS, seed = {}, failNote = false, failDelete 
   const log = [];
   const contacts = new Map(); // email -> { id, tags:Set, customFields:{id:value}, notes:[] }
   let n = 0;
-  for (const [email, c] of Object.entries(seed)) contacts.set(email, { id: `c${++n}`, tags: new Set(c.tags || []), customFields: { ...(c.customFields || {}) }, notes: [] });
+  for (const [email, c] of Object.entries(seed)) contacts.set(email, { id: `c${++n}`, tags: new Set(c.tags || []), customFields: { ...(c.customFields || {}) }, notes: [], firstName: c.firstName, lastName: c.lastName });
   const byId = (id) => [...contacts.values()].find((c) => c.id === id);
   const json = (o, status = 200) => new Response(JSON.stringify(o), { status, headers: { "Content-Type": "application/json" } });
   const fetchImpl = async (url, init = {}) => {
@@ -41,8 +41,8 @@ function makeGhl({ fields = ALL_FIELDS, seed = {}, failNote = false, failDelete 
       return json({ contact: { id: c.id }, new: true });
     }
     let m = u.match(/\/contacts\/(c\d+)$/);
-    if (m && method === "GET") { const c = byId(m[1]); return json({ contact: { id: c.id, tags: [...c.tags], customFields: Object.entries(c.customFields).map(([id, value]) => ({ id, value })) } }); }
-    if (m && method === "PUT") { const c = byId(m[1]); for (const x of body.customFields) c.customFields[x.id] = x.field_value; return json({ ok: true }); }
+    if (m && method === "GET") { const c = byId(m[1]); return json({ contact: { id: c.id, firstName: c.firstName, lastName: c.lastName, tags: [...c.tags], customFields: Object.entries(c.customFields).map(([id, value]) => ({ id, value })) } }); }
+    if (m && method === "PUT") { const c = byId(m[1]); for (const x of body.customFields || []) c.customFields[x.id] = x.field_value; if (body.firstName) c.firstName = body.firstName; if (body.lastName) c.lastName = body.lastName; return json({ ok: true }); }
     m = u.match(/\/contacts\/(c\d+)\/tags$/);
     if (m && method === "DELETE" && opts.failDelete) return json({ error: "x" }, 500);
     if (m) { const c = byId(m[1]); for (const t of body.tags) method === "POST" ? c.tags.add(t) : c.tags.delete(t); return json({ tags: [...c.tags] }); }
@@ -364,4 +364,21 @@ test("DELETE del trigger fallito: 502 se il tag c'era (il workflow non ripartire
   const r2 = await run(nuovo, { email: "c@d.it", code: "R1" });
   assert.equal(r2.status, 200);
   assert.ok(nuovo.contacts.get("c@d.it").tags.has("guida_email_richiesta"));
+});
+
+test("nome: si scrive solo se il contatto non lo ha; spazzatura scartata; senza nome si va avanti", async () => {
+  const ghl = makeGhl({ seed: { "noto@x.it": { firstName: "Giuseppe", lastName: "Verdi" } } });
+  assert.equal((await run(ghl, base({ email: "nuovo@x.it", nome: "  mario   rossi " }))).status, 200);
+  assert.equal(ghl.contacts.get("nuovo@x.it").firstName, "Mario");
+  assert.equal(ghl.contacts.get("nuovo@x.it").lastName, "Rossi");
+  assert.equal((await run(ghl, base({ email: "noto@x.it", nome: "Peppe" }))).status, 200);
+  assert.equal(ghl.contacts.get("noto@x.it").firstName, "Giuseppe", "nome esistente non sovrascritto");
+  assert.equal((await run(ghl, base({ email: "senza@x.it" }))).status, 200, "senza nome (pagina vecchia in cache) passa");
+  assert.equal(ghl.contacts.get("senza@x.it").firstName, undefined);
+  assert.deepEqual(nomePulito("asd123"), { first: "", last: "" });
+  assert.deepEqual(nomePulito("http://x.it"), { first: "", last: "" });
+  assert.deepEqual(nomePulito("ANNA MARIA"), { first: "Anna", last: "Maria" });
+  assert.deepEqual(nomePulito("D'Angelo"), { first: "D'Angelo", last: "" });
+  assert.deepEqual(nomePulito("niccolò"), { first: "Niccolò", last: "" });
+  assert.deepEqual(nomePulito(7), { first: "", last: "" });
 });

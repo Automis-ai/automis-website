@@ -8,6 +8,7 @@ import { waLink } from "@/lib/guideWa";
 import { CONSENSO_TESTO, VIA_MAIL } from "@/lib/guideEmailTesti";
 
 const ERR = {
+  nome: "Scrivi il tuo nome.",
   invalid: "Controlla l'email, sembra incompleta.",
   many: "Troppi tentativi, riprova tra qualche minuto.",
 };
@@ -23,7 +24,12 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
   async function onSubmit(e) {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
+    const nome = String(f.get("nome") || "").trim();
     const email = String(f.get("email") || "").trim();
+    if (!nome) {
+      setState({ busy: false, error: "nome" });
+      return;
+    }
     if (!EMAIL_RE.test(email) || email.length > 254) {
       setState({ busy: false, error: "invalid" });
       return;
@@ -35,6 +41,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
+          nome,
           email,
           code: guida.code,
           slug: guida.slug,
@@ -63,6 +70,19 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
     <form className="ef" onSubmit={onSubmit} noValidate aria-labelledby={`${uid}-t`}>
       <div className="ef-t" id={`${uid}-t`}>{heading}</div>
       <input
+        id={`${uid}-n`}
+        className="ef-in"
+        name="nome"
+        type="text"
+        autoComplete="given-name"
+        autoCapitalize="words"
+        placeholder="Il tuo nome"
+        aria-label="Il tuo nome"
+        aria-invalid={error === "nome" ? "true" : undefined}
+        maxLength={60}
+        required
+      />
+      <input
         id={`${uid}-e`}
         className="ef-in"
         name="email"
@@ -84,6 +104,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
       <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="ef-trap" />
       <button type="submit" className="btn gold" disabled={busy}>{busy ? "Apro…" : "Apri la guida"}</button>
       <div aria-live="polite">
+        {error === "nome" ? <p className="ef-err" role="alert">{ERR.nome}</p> : null}
         {error === "invalid" ? <p className="ef-err" role="alert">{ERR.invalid}</p> : null}
         {error === "many" ? <p className="ef-err" role="alert">{ERR.many}</p> : null}
         {error === "fail" ? (
