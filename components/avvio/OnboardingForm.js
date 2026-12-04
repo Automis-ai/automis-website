@@ -126,7 +126,7 @@ export default function OnboardingForm({ company: companyFromUrl = "" }) {
             <h1 className={s.h1}>Come deve lavorare il vostro assistente</h1>
             <p className={s.intro}>
               Abbiamo già scelto per voi le impostazioni che funzionano meglio, quelle che avete visto nella demo, segnate come <b>consigliato</b>. Cambiate solo quello
-              che non vi torna. Ci vogliono circa 20 minuti, anche a più mani, e potete chiudere e riprendere quando volete: le risposte restano salvate su questo browser.
+              che non vi torna, e lasciate pure in bianco quello che non vi è chiaro: potete inviare in qualsiasi momento. Ci vogliono circa 20 minuti, anche a più mani, e potete chiudere e riprendere quando volete: le risposte restano salvate su questo browser.
             </p>
 
             <nav className={s.toc} aria-label="Sezioni">
@@ -163,6 +163,10 @@ export default function OnboardingForm({ company: companyFromUrl = "" }) {
             ))}
 
             <div className={s.submitRow}>
+              <p className={s.partial}>
+                Non serve rispondere a tutto: potete inviare anche se qualcosa manca, non vi è chiaro o non vi riguarda. Lo completiamo insieme nella call
+                di avvio. Gli unici campi obbligatori sono azienda, nome ed email.
+              </p>
               <button type="submit" className={s.btn} disabled={status === "sending"}>
                 {status === "sending" ? "Invio in corso…" : "Invia le risposte"}
               </button>

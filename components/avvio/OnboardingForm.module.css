@@ -216,6 +216,12 @@
 .submitRow {
   margin-top: 24px;
 }
+.partial {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 14px;
+}
 .btn {
   font: inherit;
   font-weight: 600;
