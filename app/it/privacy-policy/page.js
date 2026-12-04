@@ -29,7 +29,7 @@ const PrivacyPolicy = () => {
                 Automis — AI & Marketing Agency
               </p>
               <p className="body-text text-white/70">
-                Ultimo aggiornamento: 2 dicembre 2026
+                Ultimo aggiornamento: 4 dicembre 2026
               </p>
             </div>
 
@@ -523,12 +523,12 @@ const PrivacyPolicy = () => {
                     <p className="body-text text-white/90 mb-4">Su alcune pagine delle guide puoi lasciare nome ed email al posto del numero WhatsApp. La guida si apre subito e ti mandiamo una mail con il link.</p>
                     <ul className="body-text text-white/90 space-y-2">
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Quali dati:</span> il tuo nome (lo usiamo per salutarti nelle mail), la tua email, le guide che chiedi, la pagina da cui arrivi, quando apri una guida online e, per le mail che ti mandiamo, quali apri e su quali link clicchi. Se ci dai il consenso, registriamo anche data, ora e testo che hai accettato.</span></li>
-                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">La mail con la guida:</span> te la mandiamo perché l’hai chiesta (misure precontrattuali, Art. 6.1.b GDPR). Senza consenso ricevi solo questa.</span></li>
-                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Altre guide e novità:</span> solo con il tuo consenso (Art. 6.1.a GDPR), dato con la spunta sotto il campo email o con il pulsante nella mail della guida. Nelle prime due settimane ti mandiamo qualche mail con guide, esempi e casi reali, poi al massimo una a settimana. Scegliamo la versione della mail in base alla guida che hai chiesto (per esempio per CFO o per studi professionali): non prendiamo decisioni automatizzate che producano effetti su di te.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">La mail con la guida:</span> te la mandiamo perché l’hai chiesta (misure precontrattuali, Art. 6.1.b GDPR).</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Altre guide e novità:</span> per ricevere la guida con questo modulo serve la spunta sotto il campo email, con cui ti iscrivi anche alle mail successive (consenso, Art. 6.1.a GDPR). Nelle prime due settimane ti mandiamo qualche mail con guide, esempi e casi reali, poi al massimo una a settimana. Scegliamo la versione della mail in base alla guida che hai chiesto (per esempio per CFO o per studi professionali): non prendiamo decisioni automatizzate che producano effetti su di te. Puoi ritirare il consenso quando vuoi.</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Come smettere:</span> con il link per disiscriverti in fondo a ogni mail, o scrivendoci (Sezione 17). Smettiamo di scriverti subito.</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Lettore online:</span> usiamo un cookie tecnico per riconoscerti, valido 30 giorni. Contiene un codice ricavato dalla tua email, non l’email. Non lo usiamo per la pubblicità.</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Fornitori coinvolti:</span> GoHighLevel / LeadConnector (CRM e invio delle email), oltre a quelli della Sezione 5. Per i trasferimenti fuori dallo Spazio economico europeo vedi la Sezione 6.</span></li>
-                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Per quanto tempo:</span> con il consenso, finché non lo ritiri. Se per 60 giorni non clicchi su nessuna mail ti chiediamo se vuoi continuare, e se non rispondi smettiamo di scriverti. Senza consenso, come in 16.1.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Per quanto tempo:</span> con il consenso, finché non lo ritiri. Se per 60 giorni non clicchi su nessuna mail ti chiediamo se vuoi continuare, e se non rispondi smettiamo di scriverti. Dopo che ritiri il consenso, come in 16.1.</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">I tuoi diritti:</span> accesso, rettifica, cancellazione, limitazione, portabilità e opposizione, come nella Sezione 8. Puoi anche presentare reclamo al Garante per la protezione dei dati personali.</span></li>
                     </ul>
                   </div>

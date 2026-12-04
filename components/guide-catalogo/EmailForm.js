@@ -11,11 +11,12 @@ const ERR = {
   nome: "Scrivi il tuo nome (solo lettere).",
   invalid: "Controlla l'email, sembra incompleta.",
   many: "Troppi tentativi, riprova tra qualche minuto.",
+  consenso: "Per aprire la guida serve la spunta qui sopra.",
 };
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 // Variante ?via=mail: al posto del pulsante WhatsApp, solo l'email. La guida si apre subito (cookie del lettore messo dal server)
-// e il contatto entra in GHL. Nell'analytics non va mai l'email: solo codice guida e se la spunta c'era.
+// e il contatto entra in GHL. La spunta è obbligatoria (deciso da Luca il 04/12). Nell'analytics non va mai l'email.
 export default function EmailForm({ guida, source = "", rif = "", target = "", heading = "Leggi la guida adesso" }) {
   const uid = useId();
   const router = useRouter();
@@ -35,6 +36,10 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
       return;
     }
     const consenso = f.get("consenso") === "on";
+    if (!consenso) {
+      setState({ busy: false, error: "consenso" });
+      return;
+    }
     setState({ busy: true, error: "" });
     try {
       const res = await fetch("/api/guide-email", {
@@ -55,11 +60,11 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
       });
       const data = await res.json().catch(() => ({}));
       if (res.ok && data.ok && data.slug) {
-        pushEvent("guide_email_open", { guide_code: guida.code, guide_consenso: consenso ? "si" : "no" });
+        pushEvent("guide_email_open", { guide_code: guida.code, guide_consenso: "si" });
         router.push(`/it/guide/leggi/${encodeURIComponent(data.slug)}?via=${VIA_MAIL}`);
         return; // resta «busy» fino al cambio pagina
       }
-      setState({ busy: false, error: res.status === 400 && data.error === "invalid_email" ? "invalid" : res.status === 400 && data.error === "invalid_name" ? "nome" : res.status === 429 ? "many" : "fail" });
+      setState({ busy: false, error: res.status === 400 && data.error === "invalid_email" ? "invalid" : res.status === 400 && data.error === "invalid_name" ? "nome" : res.status === 400 && data.error === "consent_required" ? "consenso" : res.status === 429 ? "many" : "fail" });
     } catch {
       setState({ busy: false, error: "fail" });
     }
@@ -98,7 +103,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
         required
       />
       <label className="ef-ck">
-        <input type="checkbox" name="consenso" />
+        <input type="checkbox" name="consenso" required aria-invalid={error === "consenso" ? "true" : undefined} />
         <span>{CONSENSO_TESTO}</span>
       </label>
       <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="ef-trap" />
@@ -106,6 +111,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
       <div aria-live="polite">
         {error === "nome" ? <p className="ef-err" role="alert">{ERR.nome}</p> : null}
         {error === "invalid" ? <p className="ef-err" role="alert">{ERR.invalid}</p> : null}
+        {error === "consenso" ? <p className="ef-err" role="alert">{ERR.consenso}</p> : null}
         {error === "many" ? <p className="ef-err" role="alert">{ERR.many}</p> : null}
         {error === "fail" ? (
           <p className="ef-err" role="alert">
