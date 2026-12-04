@@ -70,6 +70,11 @@ export function middleware(req) {
     return res;
   };
 
+  // Browser segnato dal blocco del lettore (lib/guideBlocco.js): le pagine delle guide non esistono.
+  if (pathname.startsWith("/it/guide") && req.cookies.get("ga_no")?.value === "1") {
+    return NextResponse.rewrite(new URL("/pagina-non-trovata", req.url));
+  }
+
   // ✅ LOGICA PER SOTTODOMINIO VOICE (voice.automis.ai)
   if (isVoiceHost) {
     // Se root ("/") -> reindirizza a /ita (che è la lander Voice AI in italiano)
