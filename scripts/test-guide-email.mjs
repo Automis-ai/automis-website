@@ -63,11 +63,11 @@ const run = (ghl, payload, opts = {}, env = ENV, now = () => Date.parse("2026-12
   handleGuideEmail(post(payload, opts), { fetchImpl: ghl.fetchImpl, catalog, env, now }).then(async (r) => ({ status: r.status, body: await r.json(), headers: r.headers }));
 const cookieOf = (r) => r.headers.get("set-cookie").split(";")[0].split("=").slice(1).join("=");
 const R2 = g("R2");
-const base = (extra = {}) => ({ email: "Mario.Rossi@Example.it", code: "R2", consenso: false, fonte: "", ...extra });
+const base = (extra = {}) => ({ email: "Mario.Rossi@Example.it", code: "R2", consenso: true, fonte: "", ...extra });
 
 test.beforeEach(() => { _resetForTests(); resetLeggi(); });
 
-test("email nuova, senza spunta: contatto, campi, tag, trigger, cookie; nessun tag consenso e nessuna nota", async () => {
+test("email nuova: contatto, campi, tag (con consenso), trigger, cookie, una nota", async () => {
   const ghl = makeGhl();
   const r = await run(ghl, base());
   assert.equal(r.status, 200);
@@ -80,13 +80,23 @@ test("email nuova, senza spunta: contatto, campi, tag, trigger, cookie; nessun t
   assert.equal(c.customFields[F.source], "WEB");
   assert.equal(c.customFields[F.link], `https://automis.ai/it/guide/leggi/${R2.slug}?via=mail`);
   for (const t of ["via-email", "guida-r2", "ruolo-ceo", "letto-R2", "guida_email_richiesta"]) assert.ok(c.tags.has(t), t);
-  assert.ok(!c.tags.has("consenso-email"));
+  assert.ok(c.tags.has("consenso-email"));
   assert.ok(!c.tags.has("guide-2piu") && !c.tags.has("interesse-alto"));
-  assert.equal(c.notes.length, 0);
-  assert.ok(!ghl.log.some((l) => l.url.includes("/notes")));
+  assert.equal(c.notes.length, 1);
   const sc = r.headers.get("set-cookie");
   assert.match(sc, /^ga_lettore=.*HttpOnly.*SameSite=Lax/);
   assert.match(sc, /Max-Age=2592000/);
+});
+
+test("senza spunta: 400 consent_required, nessuna chiamata a GHL e nessun cookie", async () => {
+  for (const consenso of [false, undefined, "on", "true"]) {
+    const ghl = makeGhl();
+    const r = await run(ghl, base({ consenso }));
+    assert.equal(r.status, 400, String(consenso));
+    assert.deepEqual(r.body, { error: "consent_required" });
+    assert.equal(ghl.log.length, 0);
+    assert.equal(r.headers.get("set-cookie"), null);
+  }
 });
 
 test("il trigger è tolto e rimesso (DELETE poi POST), e viene dopo i campi", async () => {
@@ -110,7 +120,7 @@ test("con la spunta: tag consenso-email + nota con data, testo esatto, pagina e 
   assert.ok(c.notes[0].includes(CONSENSO_TESTO));
   assert.ok(c.notes[0].includes("Pagina: /it/guide/ceo\n"), "pagina senza query: " + c.notes[0]);
   assert.match(c.notes[0], /Guida: R2/);
-  assert.equal(CONSENSO_TESTO, "Mandami anche le prossime guide e cosa cambia con l'IA nel mio lavoro. Poche mail, solo cose utili. Ti cancelli con un clic.");
+  assert.equal(CONSENSO_TESTO, "Mi iscrivo e ricevo la guida, più le prossime sull'IA nel mio lavoro. Poche mail, mi cancello con un clic.");
 });
 
 test("la pagina della nota si ricava dal Referer se il body non la porta", async () => {
@@ -129,7 +139,7 @@ test("consenso non scritto se la nota fallisce: 502 e niente tag consenso", asyn
 
 test("seconda guida: guide_ricevute unito senza doppioni, guida_codice = ultima, guide-2piu, trigger rimesso", async () => {
   const ghl = makeGhl({ seed: { "a@b.it": { tags: ["via-email", "guida_email_richiesta"], customFields: { [F.received]: "r1, S4" } } } });
-  const r = await run(ghl, { email: "a@b.it", code: "R2" });
+  const r = await run(ghl, { consenso: true, email: "a@b.it", code: "R2" });
   assert.equal(r.status, 200);
   const c = ghl.contacts.get("a@b.it");
   assert.deepEqual(c.customFields[F.received].split(", ").sort(), ["R1", "R2", "S4"]);
@@ -140,21 +150,21 @@ test("seconda guida: guide_ricevute unito senza doppioni, guida_codice = ultima,
 
 test("soglie: 1 guida nessun tag, 2 guide-2piu, 3 anche interesse-alto", async () => {
   const one = makeGhl();
-  await run(one, { email: "x@y.it", code: "R2" });
+  await run(one, { consenso: true, email: "x@y.it", code: "R2" });
   assert.ok(![...one.contacts.get("x@y.it").tags].some((t) => t === "guide-2piu" || t === "interesse-alto"));
   const two = makeGhl({ seed: { "x@y.it": { customFields: { [F.received]: "R1" } } } });
-  await run(two, { email: "x@y.it", code: "R2" });
+  await run(two, { consenso: true, email: "x@y.it", code: "R2" });
   const t2 = two.contacts.get("x@y.it").tags;
   assert.ok(t2.has("guide-2piu") && !t2.has("interesse-alto"));
   const three = makeGhl({ seed: { "x@y.it": { customFields: { [F.received]: "R1 S4" } } } });
-  await run(three, { email: "x@y.it", code: "R2" });
+  await run(three, { consenso: true, email: "x@y.it", code: "R2" });
   const t3 = three.contacts.get("x@y.it").tags;
   assert.ok(t3.has("guide-2piu") && t3.has("interesse-alto"));
 });
 
 test("rientro (codice già in guide_ricevute): niente trigger, niente campi, solo cookie; la guida si apre", async () => {
-  const ghl = makeGhl({ seed: { "a@b.it": { tags: ["via-email", "letto-R2"], customFields: { [F.received]: "R2" } } } });
-  const r = await run(ghl, { email: "a@b.it", code: "R2" });
+  const ghl = makeGhl({ seed: { "a@b.it": { tags: ["via-email", "letto-R2", "consenso-email"], customFields: { [F.received]: "R2" } } } });
+  const r = await run(ghl, { consenso: true, email: "a@b.it", code: "R2" });
   assert.equal(r.status, 200);
   assert.deepEqual(r.body, { ok: true, slug: R2.slug });
   assert.ok(r.headers.get("set-cookie"));
@@ -191,19 +201,19 @@ test("honeypot: finto ok, nessuna chiamata a GHL, nessun cookie", async () => {
 
 test("freno per IP (6 in 10 minuti) e per email (4)", async () => {
   const a = makeGhl();
-  for (let i = 0; i < 6; i++) assert.equal((await run(a, { email: `p${i}@x.it`, code: "R2" }, { ip: "9.9.9.9" })).status, 200);
-  assert.equal((await run(a, { email: "p7@x.it", code: "R2" }, { ip: "9.9.9.9" })).status, 429);
-  assert.equal((await run(a, { email: "p8@x.it", code: "R2" }, { ip: "8.8.8.8" })).status, 200, "altro IP passa");
+  for (let i = 0; i < 6; i++) assert.equal((await run(a, { consenso: true, email: `p${i}@x.it`, code: "R2" }, { ip: "9.9.9.9" })).status, 200);
+  assert.equal((await run(a, { consenso: true, email: "p7@x.it", code: "R2" }, { ip: "9.9.9.9" })).status, 429);
+  assert.equal((await run(a, { consenso: true, email: "p8@x.it", code: "R2" }, { ip: "8.8.8.8" })).status, 200, "altro IP passa");
   _resetForTests();
   const b = makeGhl();
-  for (let i = 0; i < 4; i++) assert.equal((await run(b, { email: "stessa@x.it", code: "R2" }, { ip: `7.7.7.${i}` })).status, 200);
-  assert.equal((await run(b, { email: "stessa@x.it", code: "R2" }, { ip: "7.7.7.9" })).status, 429);
+  for (let i = 0; i < 4; i++) assert.equal((await run(b, { consenso: true, email: "stessa@x.it", code: "R2" }, { ip: `7.7.7.${i}` })).status, 200);
+  assert.equal((await run(b, { consenso: true, email: "stessa@x.it", code: "R2" }, { ip: "7.7.7.9" })).status, 429);
 });
 
 test("email non valida: 400 invalid_email, nessuna chiamata a GHL", async () => {
   for (const email of ["", "mario", "mario@", "a@b", "a b@c.it", "x".repeat(260) + "@a.it", 5]) {
     const ghl = makeGhl();
-    const r = await run(ghl, { email, code: "R2" });
+    const r = await run(ghl, { consenso: true, email, code: "R2" });
     assert.equal(r.status, 400, String(email));
     assert.equal(r.body.error, "invalid_email");
     assert.equal(ghl.log.length, 0);
@@ -213,7 +223,7 @@ test("email non valida: 400 invalid_email, nessuna chiamata a GHL", async () => 
 test("guida inesistente o non pubblica: 400 invalid_guide, nessuna chiamata", async () => {
   for (const payload of [{ code: "Z99" }, { slug: "non-esiste" }, { code: "M1" }, { slug: g("M1").slug }, {}, { code: "<x>" }]) {
     const ghl = makeGhl();
-    const r = await run(ghl, { email: "a@b.it", ...payload });
+    const r = await run(ghl, { email: "a@b.it", consenso: true, ...payload });
     assert.equal(r.status, 400, JSON.stringify(payload));
     assert.equal(r.body.error, "invalid_guide");
     assert.equal(ghl.log.length, 0);
@@ -222,7 +232,7 @@ test("guida inesistente o non pubblica: 400 invalid_guide, nessuna chiamata", as
 
 test("la guida si può indicare anche con lo slug", async () => {
   const ghl = makeGhl();
-  const r = await run(ghl, { email: "a@b.it", slug: R2.slug });
+  const r = await run(ghl, { consenso: true, email: "a@b.it", slug: R2.slug });
   assert.equal(r.status, 200);
   assert.equal(ghl.contacts.get("a@b.it").customFields[F.received], "R2");
 });
@@ -273,12 +283,12 @@ test("ruolo e fonte", () => {
 
 test("tag ruolo e fonte nei campi, dalla pagina breve", async () => {
   const ghl = makeGhl();
-  await run(ghl, { email: "a@b.it", code: "A1", target: "cfo", fonte: "LO" });
+  await run(ghl, { consenso: true, email: "a@b.it", code: "A1", target: "cfo", fonte: "LO" });
   const c = ghl.contacts.get("a@b.it");
   assert.ok(c.tags.has("ruolo-cfo") && c.tags.has("guida-a1"));
   assert.equal(c.customFields[F.source], "LO");
   const g2 = makeGhl();
-  await run(g2, { email: "a@b.it", code: "A1", fonte: "IG" });
+  await run(g2, { consenso: true, email: "a@b.it", code: "A1", fonte: "IG" });
   assert.equal(g2.contacts.get("a@b.it").customFields[F.source], "IG");
   assert.ok(g2.contacts.get("a@b.it").tags.has("ruolo-altro"));
 });
@@ -320,7 +330,7 @@ test("seconda guida con lo stesso cookie (stessa email): i codici si sommano; al
   const t1 = cookieOf(first);
   const second = await run(ghl, base({ code: "R1" }), { cookie: `${READER_COOKIE}=${t1}` });
   assert.deepEqual(readerSession(cookieOf(second), ENV).c, ["R1", "R2"]);
-  const other = await run(ghl, { email: "altra@x.it", code: "S4" }, { cookie: `${READER_COOKIE}=${t1}` });
+  const other = await run(ghl, { consenso: true, email: "altra@x.it", code: "S4" }, { cookie: `${READER_COOKIE}=${t1}` });
   assert.deepEqual(readerSession(cookieOf(other), ENV).c, ["S4"]);
 });
 
@@ -357,11 +367,11 @@ test("errore a metà (nota) e ritentativo: non è un rientro, tag e trigger si r
 
 test("DELETE del trigger fallito: 502 se il tag c'era (il workflow non ripartirebbe), ok se non c'era", async () => {
   const ghl = makeGhl({ failDelete: true, seed: { "a@b.it": { tags: ["guida_email_richiesta"], customFields: { [F.received]: "R2" } } } });
-  const r = await run(ghl, { email: "a@b.it", code: "R1" });
+  const r = await run(ghl, { consenso: true, email: "a@b.it", code: "R1" });
   assert.equal(r.status, 502);
   assert.equal(ghl.contacts.get("a@b.it").customFields[F.received], "R2", "guide_ricevute invariato: il ritentativo rifà tutto");
   const nuovo = makeGhl({ failDelete: true });
-  const r2 = await run(nuovo, { email: "c@d.it", code: "R1" });
+  const r2 = await run(nuovo, { consenso: true, email: "c@d.it", code: "R1" });
   assert.equal(r2.status, 200);
   assert.ok(nuovo.contacts.get("c@d.it").tags.has("guida_email_richiesta"));
 });

@@ -27,9 +27,9 @@ assert.equal(r.status, 401);
 assert.match(r.headers.get("set-cookie"), /^ga_no=1/);
 r = await handleLeggiPagine(post({ slug: "cfo" }, token("+393330000001")), deps);
 assert.equal(r.status, 401);
-r = await handleGuideEmail(post({ email: "NO@example.com", slug: "cfo" }), deps);
+r = await handleGuideEmail(post({ email: "NO@example.com", slug: "cfo", consenso: true }), deps);
 assert.equal(r.status, 502);
-r = await handleGuideEmail(post({ email: "altra@example.com", slug: "cfo" }, token("+393330000001")), deps);
+r = await handleGuideEmail(post({ email: "altra@example.com", slug: "cfo", consenso: true }, token("+393330000001")), deps);
 assert.match(r.headers.get("set-cookie"), /^ga_no=1/);
 // Cookie del numero bloccato + un altro numero, senza ancora `ga_no`
 r = await handleLeggiAccesso(post({ phone: "3330000002", slug: "cfo" }, token("+393330000001")), deps);
