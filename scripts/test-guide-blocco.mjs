@@ -2,6 +2,7 @@
 import assert from "node:assert/strict";
 import { handleLeggiAccesso, handleLeggiPagine, handleLeggiWeb, readerSession } from "../lib/guideLeggi.js";
 import { handleGuideEmail } from "../lib/guideEmail.js";
+import { handleVisita } from "../lib/guideVisita.js";
 import { hashPhone, makeReaderToken, READER_COOKIE } from "../lib/guideGate.js";
 
 const env = { GUIDE_GATE_SECRET: "x".repeat(32), GHL_API_KEY: "k", GHL_LOCATION_ID: "l", GUIDE_BLOCCATI: "+39 333 000 0001, no@example.com" };
@@ -30,5 +31,12 @@ r = await handleGuideEmail(post({ email: "NO@example.com", slug: "cfo" }), deps)
 assert.equal(r.status, 502);
 r = await handleGuideEmail(post({ email: "altra@example.com", slug: "cfo" }, token("+393330000001")), deps);
 assert.match(r.headers.get("set-cookie"), /^ga_no=1/);
+// Cookie del numero bloccato + un altro numero, senza ancora `ga_no`
+r = await handleLeggiAccesso(post({ phone: "3330000002", slug: "cfo" }, token("+393330000001")), deps);
+assert.deepEqual(await r.json(), { ok: true, found: false });
+assert.match(r.headers.get("set-cookie"), /^ga_no=1/);
+r = await handleLeggiPagine(post({ slug: "cfo" }, token("+393330000001")), deps);
+assert.match(r.headers.get("set-cookie"), /^ga_no=1/);
+await handleVisita(new Request("https://x/api", { method: "POST", headers: { cookie: "ga_no=1" }, body: "{}" }), { env, fetchImpl });
 assert.equal(calls, 0, "un bloccato non arriva mai a GHL o Supabase");
 console.log("blocco lettore: OK");
