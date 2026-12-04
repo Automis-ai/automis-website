@@ -37,6 +37,15 @@ assert.deepEqual(await r.json(), { ok: true, found: false });
 assert.match(r.headers.get("set-cookie"), /^ga_no=1/);
 r = await handleLeggiPagine(post({ slug: "cfo" }, token("+393330000001")), deps);
 assert.match(r.headers.get("set-cookie"), /^ga_no=1/);
-await handleVisita(new Request("https://x/api", { method: "POST", headers: { cookie: "ga_no=1" }, body: "{}" }), { env, fetchImpl });
+// Beacon delle visite: la stessa richiesta valida parte senza `ga_no` e non parte con `ga_no`
+let beacon = 0;
+const visita = (cookie) => handleVisita(
+  new Request("https://automis.ai/api/guide-visita", { method: "POST", headers: { cookie, "user-agent": "Mozilla/5.0 (Macintosh) AppleWebKit/537.36 Chrome/130 Safari/537.36", host: "automis.ai", origin: "https://automis.ai" }, body: JSON.stringify({ rif: "k7x2mn", consenso_v: "la1" }) }),
+  { env: { LINK_APERTO_URL: "https://x/l", LINK_APERTO_SECRET: "s" }, fetchImpl: async () => { beacon++; return new Response("{}"); } },
+);
+await visita("");
+assert.equal(beacon, 1);
+await visita("ga_no=1");
+assert.equal(beacon, 1);
 assert.equal(calls, 0, "un bloccato non arriva mai a GHL o Supabase");
 console.log("blocco lettore: OK");
