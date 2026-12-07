@@ -59,7 +59,7 @@ I looked for products a UK practice can actually buy and judged them on four thi
 - A price you can find. Most vendors here hide it, so I mark them "price on request" and tell you what to ask.
 - Handover to a human, for emergencies, upset patients and clinical questions.
 
-I left out Boxly AI Front Desk and On Hold Comms. Boxly's page was a waitlist when I read it and lists web, email, social and WhatsApp rather than phone calls, and On Hold Comms' Dentally page does not say an AI answers calls. I also left out Dentalflo AI because its listing sits on Dentally's Australian page and I could not confirm UK availability. I left out US-built dental tools that quote US practice software and US support hours. A tool that only knows Dentrix will not help a practice on R4.
+I left out Boxly AI Front Desk and On Hold Comms. Boxly has announced a dental AI receptionist for the UK, but its product page showed a waitlist when I checked in December 2026, so there was nothing to compare yet. On Hold Comms' Dentally page describes AI call routing and summaries, not an AI that answers calls. I left out US-built dental tools that quote US practice software and US support hours. A tool that only knows Dentrix will not help a practice on R4.
 
 ## 1. Automis
 
@@ -114,7 +114,7 @@ Focus AI, part of Focus Group, sells Aila, an AI receptionist. Per its [site](ht
 
 ## 6. Moneypenny
 
-Moneypenny is the one human option here. Trained PAs answer in your practice name, and per its [telephone answering page](https://www.moneypenny.com/uk/telephone-answering/) they can book appointments into your diary during the call. It also offers an AI receptionist that routes calls and answers FAQs alongside the humans.
+Moneypenny is the one human option here. Trained PAs answer in your practice name, and per its [telephone answering page](https://www.moneypenny.com/uk/telephone-answering/) they can book appointments directly into your diary. It also offers an AI receptionist that routes calls and answers FAQs alongside the humans.
 
 The page does not mention dental practices, so you are buying a general service you brief for dentistry. For anxious or upset patients, a person is a real advantage.
 

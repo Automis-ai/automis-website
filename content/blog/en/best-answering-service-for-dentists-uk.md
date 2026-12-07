@@ -73,7 +73,7 @@ At the front desk it answers every call, offers real free slots, books or resche
 
 ## 2. Moneypenny
 
-Moneypenny is the best-known human option in the UK. Trained PAs answer in your practice name, and per its [telephone answering page](https://www.moneypenny.com/uk/telephone-answering/) they can book appointments into your diary during the call. It also sells an AI receptionist that routes calls and answers FAQs alongside the people, which makes it the nearest thing to a hybrid on this list. I compare it with the AI route in [Moneypenny vs an AI receptionist](/blog/moneypenny-vs-ai-receptionist).
+Moneypenny is the best-known human option in the UK. Trained PAs answer in your practice name, and per its [telephone answering page](https://www.moneypenny.com/uk/telephone-answering/) they can book appointments directly into your diary. It also sells an AI receptionist that routes calls and answers FAQs alongside the people, which makes it the nearest thing to a hybrid on this list. I compare it with the AI route in [Moneypenny vs an AI receptionist](/blog/moneypenny-vs-ai-receptionist).
 
 The page does not mention dental practices, so you are buying a general service that you brief for dentistry.
 
