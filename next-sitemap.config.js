@@ -37,7 +37,7 @@ function blogPosts() {
     for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".md"))) {
       const slug = file.replace(/\.md$/, "");
       const { data } = matter(fs.readFileSync(path.join(dir, file), "utf8"));
-      posts.push({ loc: `${base}/${slug}`, date: toIsoDay(data.date), lang });
+      posts.push({ loc: `${base}/${slug}`, date: toIsoDay(data.updated || data.date), lang });
     }
   }
   return posts;
@@ -251,7 +251,7 @@ const POSTS = blogPosts();
  * that all ~76 pages had just changed. That is a signal Google learns to distrust,
  * and it buried the one page that genuinely was new. Now only pages whose real
  * modification date we actually know carry a lastmod:
- *   - articles      -> the `date` in their frontmatter
+ *   - articles      -> `updated` in their frontmatter when a real refresh set it, else `date`
  *   - blog indexes  -> the newest article date in that language
  *   - everything else -> no lastmod at all, which is honest and permitted.
  * Never reintroduce a build-time fallback here; an absent lastmod beats a fake one.
