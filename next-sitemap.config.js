@@ -100,6 +100,7 @@ const STATIC_PATHS = [
   "/blog/cheapest-phone-answering-service-small-business-ai-alternative",
   "/blog/after-hours-answering-service-for-property-management",
   "/blog/best-crm-for-small-estate-agents-property-matching",
+  "/blog/estimate-follow-up-software-for-contractors",
   "/playbook",
   "/manychat-alternative", // EN guide (twin of /it/alternativa-a-manychat)
   "/contact",
