@@ -129,4 +129,4 @@ Moneypenny details are from its own [telephone answering page](https://www.money
 
 ## Where Automis sits
 
-We are the AI side of this comparison, and we are done for you: we build the receptionist, connect it to your calendar, WhatsApp or CRM, and run it, from 297 EUR a month. It suits appointment businesses where the phone is the main way new clients arrive. It is not the right buy if your calls are mostly sensitive conversations. If you are unsure, ask Moneypenny for a quote and ask us for one, then put both next to your real call volume.
+We are the AI side of this comparison, and we are done for you: we build the receptionist, connect it to your calendar, WhatsApp or CRM, and run it, from 297 EUR a month. It suits appointment businesses where the phone is the main way new clients arrive. It is not the right buy if your calls are mostly sensitive conversations. If you are unsure, ask Moneypenny for a quote and ask us for one, then put both next to your real call volume. If you are a UK dental practice, the [best answering services for dentists](/blog/best-answering-service-for-dentists-uk) puts Moneypenny next to AI and cheaper human options.

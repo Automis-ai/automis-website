@@ -51,7 +51,7 @@ At this price you are not renting a voicemail with a friendlier voice. You are g
 
 ## What drives the price of an AI receptionist?
 
-The price is driven by call volume and by how much work the agent does on each call, not by hidden usage meters. On the two Automis tiers, the difference between EUR 297 and EUR 497 per month comes down to the scale of the phone line and the depth of the workflow behind it.
+The price is driven by call volume and by how much work the agent does on each call, not by hidden usage meters. On the two Automis tiers, the difference between EUR 297 and EUR 497 per month comes down to the scale of the phone line and the depth of the workflow behind it. For UK dental practices specifically, we listed published prices in our guide to the [best AI receptionists for UK dental practices](/blog/best-ai-receptionist-for-uk-dental-practices).
 
 ### Call volume and concurrency
 

@@ -125,7 +125,7 @@ export default function ArticleLayout({
     headline: post.title,
     description: post.metaDescription || post.description,
     ...(post.image ? { image: [post.image] } : {}),
-    ...(post.date ? { datePublished: post.date, dateModified: post.date } : {}),
+    ...(post.date ? { datePublished: post.date, dateModified: post.updated || post.date } : {}),
     author: {
       "@type": "Person",
       name: author.name,

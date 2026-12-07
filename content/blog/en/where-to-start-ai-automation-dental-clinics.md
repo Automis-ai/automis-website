@@ -133,6 +133,6 @@ If at the end of the month the first two numbers have not moved, do not buy more
 
 ## So where do you actually begin?
 
-Begin by measuring last month's missed calls and no-shows, then fix the bigger of the two. That takes an afternoon and costs nothing, and it tells you whether the first project is a text back or a reminder system.
+Begin by measuring last month's missed calls and no-shows, then fix the bigger of the two. That takes an afternoon and costs nothing, and it tells you whether the first project is a text back or a reminder system. If the answer is missed calls, our comparison of the [best AI dental receptionists for UK practices](/blog/best-ai-receptionist-for-uk-dental-practices) is the shortlist to start from.
 
 If you want a second pair of eyes on it, our [Jumpstart Audit](/jumpstart-audit) looks at your calls, diary and follow-up and gives you a ranked list of what to do first. Either way, start small, measure, and only then go bigger.

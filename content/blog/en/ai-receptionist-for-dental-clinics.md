@@ -60,7 +60,7 @@ Put a rough number on it. Say your average appointment is worth EUR 120 and you 
 
 ## AI receptionist vs a human front desk vs a dental answering service
 
-An AI receptionist wins on predictable cost and round-the-clock coverage, a human front desk wins on in-person warmth, and a traditional answering service usually stops at taking a message. The table below lays out the trade-off for a dental practice. Salary and answering-service figures are illustrative ranges that vary widely by country and vendor.
+An AI receptionist wins on predictable cost and round-the-clock coverage, a human front desk wins on in-person warmth, and a traditional answering service usually stops at taking a message. The table below lays out the trade-off for a dental practice. Salary and answering-service figures are illustrative ranges that vary widely by country and vendor. If you are choosing a UK supplier, we compared the [dental answering services available to UK practices](/blog/best-answering-service-for-dentists-uk) and the [AI dental receptionists a UK practice can buy](/blog/best-ai-receptionist-for-uk-dental-practices) on published prices.
 
 | What you compare | AI receptionist (Automis Voice AI) | Full-time front-desk hire | Traditional dental answering service |
 |---|---|---|---|
