@@ -114,7 +114,7 @@ For a wider view of the front-desk role, see our guide to an [AI receptionist fo
 
 ## How do you get started without overhauling everything?
 
-Start with the part that costs you most and is easiest to measure. I would follow this order.
+Start with the part that costs you most and is easiest to measure. I would follow this order. If missed calls are the bigger leak, start with a [dental answering service that books during the call](/blog/best-answering-service-for-dentists-uk) and add reminders second.
 
 1. Run the [no-show cost calculator](/tools/no-show-cost-calculator) with your last three months of diary data.
 2. Pick the appointment types that hurt most when missed: long procedures, new patient exams, hygienist slots.

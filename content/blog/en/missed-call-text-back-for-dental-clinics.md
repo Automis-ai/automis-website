@@ -80,7 +80,7 @@ You can do this without a spreadsheet. Put your call volume and average patient 
 
 ## How does missed call text-back compare with the alternatives?
 
-Text-back wins on speed and on giving the caller a next step, while voicemail wins nothing and extra staff only help when they are free. The table shows how the common options stack up for a small practice. Figures for Automis are our published starting price, and everything else is described in general terms, not quoted.
+Text-back wins on speed and on giving the caller a next step, while voicemail wins nothing and extra staff only help when they are free. The table shows how the common options stack up for a small practice. Figures for Automis are our published starting price, and everything else is described in general terms, not quoted. If you would rather have the call answered than followed up, see the [AI dental receptionists UK practices can buy](/blog/best-ai-receptionist-for-uk-dental-practices).
 
 | What you compare | AI receptionist with text-back | Voicemail | Extra reception hours | Call-answering service |
 |---|---|---|---|---|

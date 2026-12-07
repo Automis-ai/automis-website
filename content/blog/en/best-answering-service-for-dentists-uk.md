@@ -1,30 +1,30 @@
 ---
-title: "6 Best Answering Services for Dentists in the UK (2026)"
-htmlTitle: "6 Best Answering Services for<br/>Dentists in the UK (2026)"
-description: "Six dentist answering service options for UK practices in 2026: live human, hybrid and AI, compared on price, diary booking and after-hours cover."
+title: "7 Best Dental Answering Services in the UK (2026)"
+htmlTitle: "7 Best Dental Answering<br/>Services in the UK (2026)"
+description: "Seven dental answering service options for UK practices in 2026: live, hybrid and AI, compared on price, diary booking and after-hours cover."
 slug: "best-answering-service-for-dentists-uk"
 date: "2026-11-16"
+updated: "2026-12-07"
 author: "arcangelo"
 lang: "en"
 category: "Voice AI"
 image: "/assets/images/blog/best-answering-service-for-dentists-uk-hero.webp"
-metaTitle: "Dentist Answering Service UK: 6 Best Options (2026)"
-metaDescription: "Compare six dentist answering services for UK practices: live, hybrid and AI, with prices and diary booking. See what missed calls cost you."
+metaTitle: "Dental Answering Service UK: 7 Best Options (2026)"
+metaDescription: "Compare seven dental answering services for UK practices: live, hybrid and AI, with prices and diary booking. See what missed calls cost you."
 cluster: "Voice AI"
 persona: "UK dental practice owner or practice manager choosing a dentist answering service"
 funnel: "BOFU"
-keyword_primary: "dentist answering service"
+keyword_primary: "dental answering service"
 secondary_keywords:
-  - "dental answering service UK"
-  - "answering service for dental practices"
-  - "after hours answering service dentist"
-  - "virtual receptionist for dentists"
-  - "AI answering service dental practice"
+  - "dentist answering service"
+  - "answering service for dentists"
+  - "dental office answering service"
+  - "dental callback system"
 faqs:
-  - question: "What is the best answering service for a UK dentist?"
+  - question: "What is the best dental answering service for a UK practice?"
     answer: "If most calls are bookings, an AI service that writes into your diary wins. If callers are anxious and want a person, a live human service wins. Many practices do best with a hybrid: AI for routine calls, humans for the rest. Test any shortlist with a live booking."
   - question: "How much does a dentist answering service cost in the UK?"
-    answer: "It varies by model. Published figures here: TTNC at 12.66 GBP a month plus 1.20 GBP a minute, The VoIP Shop AI from 30 GBP a month, Softomate from 99 GBP a month plus setup, Automis from 297 EUR a month. Moneypenny and Answer4u quote on request."
+    answer: "It varies by model. Published figures here: TTNC at 12.66 GBP a month plus 1.20 GBP a minute, The VoIP Shop AI from 30 GBP a month, Softomate from 99 GBP a month plus setup, Automis from 297 EUR a month, ReceptionPro from 197 USD a month. Moneypenny and Answer4u quote on request."
   - question: "Can an answering service book dental appointments?"
     answer: "Some can. AI services connected to your diary can book during the call. Human services usually take a message, though some will book from a script you provide. Ask which system they write to and request a live test booking before you sign."
   - question: "Do I need 24/7 cover for a dental practice?"
@@ -33,7 +33,7 @@ faqs:
     answer: "It can be, but your practice remains the data controller. Ask where recordings and transcripts are stored, who processes them, how long they are kept, and get a data processing agreement signed before the first patient call is answered."
 ---
 
-For most UK practices I would pick an AI answering service that books straight into your diary and hands emergencies to a person. A live human service is the better buy if your callers are anxious or your calls are mostly conversations, and a hybrid covers both.
+For most UK practices I would pick a dental answering service that books straight into your diary and hands emergencies to a person, which today means an AI service. A live human dentist answering service is the better buy if your callers are anxious or your calls are mostly conversations, and a hybrid covers both.
 
 I co-founded Automis, and we are on this list, so grade our entry the way you would grade anyone marking their own homework. If you want to see what we build, our [AI voice receptionist](/voice-ai) is done for you: we set it up, connect it to your diary and run it.
 
@@ -45,8 +45,9 @@ I co-founded Automis, and we are on this list, so grade our entry the way you wo
 | 4. TTNC | Small practices with low call volume | 12.66 GBP a month plus 1.20 GBP a minute | Human, UK team, 24/7, monthly rolling |
 | 5. The VoIP Shop | Dentally and Aerona practices wanting cheap AI | From 30 GBP a month | AI, 100 minutes included, rolling monthly |
 | 6. Softomate Solutions | Practices happy to scope a custom build | From 99 GBP a month plus setup from 2,000 GBP | AI, dental call flows, human handover |
+| 7. ReceptionPro | Practices wanting AI cover with free setup | From 197 USD a month | AI voice agent, 200 minutes on the entry plan, cancel anytime |
 
-Prices checked in November 2026 on each vendor's own site. Moneypenny and Softomate details were read in October 2026 and carried over.
+Prices checked in December 2026 on each vendor's own site.
 
 ## How did I pick these?
 
@@ -63,7 +64,7 @@ I left out services I could not read a page for, and anything whose limits I wou
 
 We build an AI voice assistant for your practice, connect it to your diary, WhatsApp or CRM, and then run it. You configure nothing. Clinica Santa Maria, a dental clinic, is our proof point: the problems were missed calls, booking and no-shows, and the assistant was built around those three.
 
-At the front desk it answers every call, offers real free slots, books or reschedules, answers the usual questions about opening hours and treatments, and sends reminders to cut no-shows. The longer version is in our guide to an [AI receptionist for dental clinics](/blog/ai-receptionist-for-dental-clinics).
+At the front desk it answers every call, offers real free slots, books or reschedules, answers the usual questions about opening hours and treatments, and sends reminders to cut no-shows. The longer version is in our guide to an [AI receptionist for dental clinics](/blog/ai-receptionist-for-dental-clinics). If you only want the AI options compared in depth, see the [best AI dental receptionists for UK practices](/blog/best-ai-receptionist-for-uk-dental-practices).
 
 - Best for: practices that want calls turned into diary entries without a project on their side.
 - Price: from 297 EUR a month.
@@ -79,18 +80,18 @@ The page does not mention dental practices, so you are buying a general service 
 - Best for: practices where callers want a voice and volume is too uneven to hire for.
 - Price: price on request, tailored to call volume and hours.
 - Why it stands out: people who can use judgement with a nervous patient, plus AI alongside them if you want it.
-- Worth knowing: standard cover is 8.30am to 6.00pm with voicemail outside it, evening, weekend and 24/7 are separate options, and schemes of 150 minutes or fewer carry a three month minimum.
+- Worth knowing: standard cover is 8.30am to 6.00pm with voicemail outside it, evening, weekend and 24/7 are separate options, and schemes of 150 inclusive minutes or fewer carry a three month minimum, and larger schemes commit you for six or twelve months.
 
 ## 3. Answer4u
 
-Answer4u is a UK call centre. Its [website](https://www.answer-4u.com) says it runs "day and night, 365 days a year, at no extra cost", and it offers a Diary Management Service that books and manages appointments in real time. It has Dental and Medical sector pages, though the page I read gave no detail on what changes for dentists.
+Answer4u is a UK call centre. Its [website](https://www.answer-4u.com) says the live team answers around the clock, covering evenings, weekends and bank holidays, and it lists a Diary Management Service that books and manages appointments in real time. It lists dental among its sectors, staffed by UK agents, though the page I read gave no detail on what changes for dentists. The team works from a Nottingham call centre, and it also sells an AI receptionist billed by the minute.
 
-Pricing is customised: a fixed cost per call on pay as you go, or billing per agent per hour for dedicated teams.
+Pricing is customised: per call or monthly bundles on pay as you go, and a quote for dedicated teams. Eligible new clients can try the virtual receptionist free for up to 30 days or 20 calls.
 
 - Best for: practices that mainly need out-of-hours message cover and may want diary management later.
 - Price: price on request.
-- Why it stands out: round the clock cover included as standard, and a pay as you go plan with no long term contract.
-- Worth knowing: no figures are published, and the terms of the plans other than pay as you go are not stated, so get them in writing.
+- Why it stands out: round the clock cover including bank holidays, a pay as you go plan with no long term contract, and a free trial for eligible new clients.
+- Worth knowing: no figures are published, the diary service is listed without detail, and the terms of the other plans are not stated, so get them in writing.
 
 ## 4. TTNC
 
@@ -105,7 +106,7 @@ It is a general service, not a dental one. The only testimonial on the page is f
 
 ## 5. The VoIP Shop
 
-The VoIP Shop sells an AI receptionist aimed squarely at dentists. Its [dental page](https://www.thevoipshop.co.uk/ai-receptionist-for-dental) lists a Premium plan at 30 GBP a month with 100 minutes and an Ultimate plan at 120 GBP a month with 450 minutes, extra minutes at 0.30 GBP, excluding VAT. It names Dentally, Aerona Dental and Pearl Dental for AI booking, answers around the clock including bank holidays, and escalates emergencies to your on-call number.
+The VoIP Shop sells an AI receptionist aimed squarely at dentists. Its [dental page](https://www.thevoipshop.co.uk/ai-receptionist-for-dental) lists a Premium plan at 30 GBP a month with 100 minutes and an Ultimate plan at 120 GBP a month with 450 minutes, extra minutes at 0.30 GBP, excluding VAT. It names Dentally, Aerona Dental and Pearl Dental for AI booking, answers around the clock including bank holidays, and, per the page, recognises emergency wording such as severe pain or swelling and transfers the call live to your on-call number.
 
 That is the cheapest credible way I found into AI cover. Whether the voice and booking logic hold up on your real calls is something only a trial will tell you.
 
@@ -122,6 +123,21 @@ Softomate builds AI voice agents for UK businesses and has pre-built dental call
 - Price: from 99 GBP a month plus setup from 2,000 GBP, excluding VAT.
 - Why it stands out: published pricing and configurable human handover.
 - Worth knowing: calls, numbers and AI usage are charged separately, extra language packs cost 800 to 1,500 GBP, and the listed integrations do not name Dentally, Exact or R4.
+
+## 7. ReceptionPro
+
+ReceptionPro sells AI voice agents to service businesses and has a dental clinics page that claims 50 or more dental clinic customers. Per its [site](https://www.receptionpro.co.uk), the agent answers every call around the clock, books appointments, sends SMS confirmations and transfers urgent calls to the right person. Setup is free on all plans, and prices are in US dollars: Starter at 197 USD a month for 200 minutes, Professional at 297 USD for 500 minutes and Premium at 497 USD with unlimited minutes. Extra minutes cost 0.20 USD.
+
+It is a UK-facing .co.uk site, but it does not say where the company is based, and it names calendar sync (Google Calendar, Cal.com) rather than a dental practice system.
+
+- Best for: practices that want AI cover with no setup fee and a monthly cancel.
+- Price: from 197 USD a month for 200 minutes.
+- Why it stands out: free setup, a dental page with UK testimonials and a clear minutes ladder.
+- Worth knowing: billing is in dollars, it says it can book into "your PMS" without naming one, and I could not see an answer on keeping your existing number.
+
+## What is a dental callback system, and when is it enough?
+
+A dental callback system captures the caller's number and reason when nobody answers and queues a return call, so it is the cheapest first layer of cover. A missed call text back does the same by SMS or WhatsApp, and our free [missed call text back generator](/tools/missed-call-text-back-generator) writes the message for you. It is enough if your misses are occasional. It is not enough if a new patient has already tried the next practice by the time you ring, which is why the services above that book during the call earn their price. Our guide to a [missed call text back for dental clinics](/blog/missed-call-text-back-for-dental-clinics) covers the setup.
 
 ## Live, hybrid or AI: what is the real trade-off?
 
@@ -141,6 +157,17 @@ Each unanswered call from a new patient is a booking that may go to the practice
 
 When we built the assistant for Clinica Santa Maria, missed calls were one of three problems, alongside booking and no-shows. The no-show piece matters too, and our guide to [reducing no-shows for dental clinics](/blog/reduce-no-shows-for-dental-clinics) covers it.
 
+## What should I ask a dental answering service before signing?
+
+Ask for answers in writing, because most UK suppliers do not publish rates and the contract terms differ more than the prices. This is my checklist, built from the vendor pages above.
+
+- What is the minimum term and the notice period? They range from monthly rolling (TTNC, The VoIP Shop, ReceptionPro) to three, six or twelve months (Moneypenny).
+- Can you keep your existing practice number, or do you get a new one, and how long does the switch take?
+- What happens to a 9pm call about a swollen face, step by step, and who gets the alert?
+- What does the service write to: a message, your diary, or your practice software?
+- What is billed on top: per-minute overage, SMS, transferred calls, setup, VAT?
+- Where are recordings and transcripts stored, for how long, and what is the lawful basis for recording patients?
+
 ## How do I choose?
 
 Choose by what your callers want and when they ring, then test the shortlist with a real booking.
@@ -151,5 +178,6 @@ Choose by what your callers want and when they ring, then test the shortlist wit
 - Choose TTNC if your call volume is low and you want a published price and no contract.
 - Choose The VoIP Shop if you run Dentally or Aerona and want to try AI cover cheaply.
 - Choose Softomate if you want a custom build with published pricing and you will scope the integrations yourself.
+- Choose ReceptionPro if you want AI cover with free setup and can live with dollar billing.
 
 Whatever you pick, run three tests. Ask for a live booking in your own diary. Say "I have a swollen face" and watch where the call goes. Ask for the data processing agreement, because as the data controller the practice stays responsible under UK GDPR.
