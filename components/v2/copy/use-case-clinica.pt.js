@@ -24,6 +24,34 @@ export default {
     logo: "/assets/images/client-logos/clinica-santa-maria.png",
   },
 
+  // Antes / depois arrastável por baixo da abertura (09/12/2026). Só factos que já estão nesta página; os números vêm de clinicaStats.
+  compare: {
+    eyebrow: "Em resumo",
+    title: "A mesma linha, antes e depois",
+    lead: "Arraste a linha para comparar.",
+    beforeTag: "Antes da Automis",
+    afterTag: "Com a Automis",
+    hint: "Arraste a linha, ou use as setas, para comparar antes e depois",
+    dragLabel: "Arraste para ver o antes",
+    rows: [
+      {
+        label: "Chamadas perdidas",
+        before: { figure: "Uma dezena por dia", note: "A estimativa da clínica: antes ninguém as contava" },
+        after: { figure: "0 no voicemail", note: "Em " + C.months + " meses" },
+      },
+      {
+        label: "Quem atende",
+        before: { figure: "1 rececionista", note: "Sozinha, para seis dentistas" },
+        after: { figure: "Todas as chamadas atendidas", note: C.pctClosed + " resolvidas sem passar pela rececionista" },
+      },
+      {
+        label: "Com a clínica fechada",
+        before: { figure: "Muitas vezes sem resposta", note: "Quem não é atendido muitas vezes tenta o dentista seguinte" },
+        after: { figure: "Cerca de " + C.afterHoursPerMonth + " por mês", note: "Chamadas atendidas com a clínica fechada" },
+      },
+    ],
+  },
+
   start: {
     eyebrow: "1 · O ponto de partida",
     title: "Numa clínica dentária, o telefone é tudo",

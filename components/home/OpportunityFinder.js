@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { usePathname } from "next/navigation";
 import { Section, SectionHeading, Reveal, GRAD } from "./_ui";
+import ReactiveGrid from "./ReactiveGrid";
 import CTAButton from "@/components/CTAButton";
 import { Sparkles, ArrowRight, ArrowLeft, Check, Clock, TrendingUp, Loader2, Download, Lock } from "lucide-react";
 import { FINDER_COPY, hoursLabel } from "./finderCopy";
@@ -179,7 +180,8 @@ export default function OpportunityFinder() {
   const roadmap = isRoadmap ? computeRoadmap() : null;
 
   return (
-    <Section id="opportunity-finder" className="bg-deep-blue">
+    <Section id="opportunity-finder" className="bg-deep-blue isolate">
+      <ReactiveGrid />
       <SectionHeading
         eyebrow={t.eyebrow}
         title={<>{t.title}</>}
@@ -187,7 +189,7 @@ export default function OpportunityFinder() {
       />
 
       <Reveal delay={80}>
-        <div className="mx-auto mt-12 max-w-2xl overflow-hidden rounded-3xl border border-white/[0.1] bg-[#04101c]/70 backdrop-blur-md">
+        <div data-grid-avoid className="mx-auto mt-12 max-w-2xl overflow-hidden rounded-3xl border border-white/[0.1] bg-[#04101c]/70 backdrop-blur-md">
           {/* progress */}
           {!isRoadmap && (
             <div className="border-b border-white/[0.06] px-6 py-4 sm:px-8">

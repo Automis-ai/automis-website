@@ -24,6 +24,34 @@ export default {
     logo: "/assets/images/client-logos/clinica-santa-maria.png",
   },
 
+  // Anteprima 09/12/2026: prima / dopo trascinabile sotto l'apertura. Solo fatti già nella pagina; i numeri vengono da clinicaStats.
+  compare: {
+    eyebrow: "At a glance",
+    title: "The same phone line, before and after",
+    lead: "Drag the line to compare.",
+    beforeTag: "Before Automis",
+    afterTag: "With Automis",
+    hint: "Drag the line, or use the arrow keys, to compare before and after",
+    dragLabel: "Drag to see before",
+    rows: [
+      {
+        label: "Missed calls",
+        before: { figure: "About ten a day", note: "The clinic's own estimate: nobody counted them" },
+        after: { figure: "0 to voicemail", note: `In ${C.months} months` },
+      },
+      {
+        label: "Who picks up",
+        before: { figure: "1 receptionist", note: "On her own, for six dentists" },
+        after: { figure: "Every call answered", note: `${C.pctClosed} closed without reaching the receptionist` },
+      },
+      {
+        label: "When the clinic is closed",
+        before: { figure: "Often no answer", note: "Callers who get no answer often try the next dentist" },
+        after: { figure: `About ${C.afterHoursPerMonth} a month`, note: "Calls answered while the clinic was closed" },
+      },
+    ],
+  },
+
   start: {
     eyebrow: "1 · Where we started",
     title: "For a dental practice, the phone is everything",

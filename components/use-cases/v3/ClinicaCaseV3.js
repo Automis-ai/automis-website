@@ -10,6 +10,7 @@ import it from "@/components/v2/copy/use-case-clinica.it";
 import en from "@/components/v2/copy/use-case-clinica.en";
 import pt from "@/components/v2/copy/use-case-clinica.pt";
 import { CASO } from "@/components/use-cases/clinica/meta";
+import BeforeAfter from "./BeforeAfter";
 import { Bars, Card, Chips, Detail, Faq, LinkRow, Fixes, BarRows, Plain, Quote, Scene, Split, Stats, Steps, Strip } from "./CasoKit";
 import "@/components/v2/use-cases/use-cases.css";
 
@@ -150,11 +151,21 @@ export default function ClinicaCaseV3({ locale = "it" }) {
           eyebrowLogo={{ src: t.hero.logo, alt: t.hero.client, name: t.hero.client }}
         />
         <div className="v2-caso">
+          {/* ---------- Prima / dopo (anteprima 09/12/2026, per ora solo EN) ---------- */}
+          {t.compare ? (
+            <Section fx={false} tone="light" className="v2c-edge" id="prima-dopo">
+              <Head s={t.compare} />
+              <Scene>
+                <BeforeAfter data={t.compare} />
+              </Scene>
+            </Section>
+          ) : null}
+
           {/* ---------- 1 · Il punto di partenza ---------- */}
-          <Section fx={false} tone="light" className="v2c-edge" id="partenza">
+          <Section fx={false} tone="light" className={t.compare ? "v2c-sec" : "v2c-edge"} id="partenza">
             <Head s={t.start} />
             <Scene>
-              <Strip items={t.start.cards} />
+              {t.compare ? null : <Strip items={t.start.cards} />}
               <Quote tag={t.start.trust.tag} title={t.start.trust.title} line={t.start.trust.lines[0]} />
             </Scene>
           </Section>

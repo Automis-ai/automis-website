@@ -10,6 +10,7 @@ import { pageClass } from "@/components/v2/ui/toneClass";
 import { getCopy } from "@/components/v2/copy/getCopy";
 import Rail, { RailCell } from "@/components/v2/wow/fx/Rail";
 import SystemTile from "@/components/v2/systems/SystemTile";
+import BeforeAfter from "@/components/use-cases/v3/BeforeAfter";
 import FaqSection from "@/components/v2/systems/FaqSection";
 import { heroTitle } from "@/components/v2/systems/heroTitle";
 import copy, { UI, BOOKING_URL, VIDEO_ID, SHOTS, US_PRICING } from "./copy";
@@ -74,6 +75,12 @@ export default function VoicePage({ locale = "en", tono }) {
       <div className="hv3 hv3-tone hv3-v2band">
         <Section tone="light" className="v2vo-sec" aria-labelledby="vo-problem">
           <SectionHeader id="vo-problem" eyebrow={t.problem.eyebrow} title={t.problem.title} lead={t.problem.lead} />
+          {/* Anteprima 09/12/2026 (solo EN): le tre schede del problema diventano un prima / dopo trascinabile */}
+          {t.compare ? (
+            <div className="hv3" style={{ marginTop: 36 }}>
+              <BeforeAfter data={t.compare} size="text" />
+            </div>
+          ) : (
           <CardGrid cols={3} className="v2sx-grid">
             {t.problem.pains.map((pain, i) => {
               const { line, rest } = firstSentence(pain.body);
@@ -89,6 +96,7 @@ export default function VoicePage({ locale = "en", tono }) {
               );
             })}
           </CardGrid>
+          )}
         </Section>
 
         {/* Un sistema, due agenti */}

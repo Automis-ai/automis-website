@@ -26,6 +26,34 @@ export default {
     logo: "/assets/images/client-logos/adifesa-mark.png",
   },
 
+  // Prima / dopo trascinabile sotto l'apertura (09/12/2026). Solo fatti già in questa pagina; i numeri vengono da adifesaStats.
+  compare: {
+    eyebrow: "In sintesi",
+    title: "La stessa casella, prima e dopo",
+    lead: "Trascina la linea per confrontare.",
+    beforeTag: "Prima di Automis",
+    afterTag: "Con Automis",
+    hint: "Trascina la linea, o usa le frecce, per confrontare prima e dopo",
+    dragLabel: "Trascina per vedere il prima",
+    rows: [
+      {
+        label: "Commenti e messaggi",
+        before: { figure: "Una coda sotto ogni inserzione", note: "I commenti si accumulano e le richieste arrivano nella casella dei messaggi" },
+        after: { figure: A.total + " conversazioni", note: "Gestite fra commenti e messaggi privati" },
+      },
+      {
+        label: "A ufficio chiuso",
+        before: { figure: "Nessuno a leggerle", note: "Quasi metà dei messaggi privati arriva fuori dall'orario di lavoro" },
+        after: { figure: "Nessun potenziale cliente senza risposta", note: "Il " + A.afterHoursPct + " dei messaggi privati arriva fuori dall'orario di lavoro" },
+      },
+      {
+        label: "Per la consulente",
+        before: { figure: "Dati lasciati in pubblico", note: "Le persone raccontano sotto un post pubblico quanto devono a una banca" },
+        after: { figure: A.complete + " schede complete", note: "Nome, telefono, email e prodotto, pronte per una chiamata" },
+      },
+    ],
+  },
+
   start: {
     eyebrow: "1 · Il punto di partenza",
     title: "Sotto ogni inserzione c'è una coda di persone che chiedono",

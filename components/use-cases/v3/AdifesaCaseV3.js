@@ -1,3 +1,4 @@
+import BeforeAfter from "./BeforeAfter";
 import AutomisEnShell from "@/components/site/AutomisEnShell";
 import PageHeroV3 from "@/components/home-v3/PageHeroV3";
 import Section from "@/components/v2/ui/Section";
@@ -109,8 +110,18 @@ export default function AdifesaCaseV3({ locale = "it" }) {
           eyebrowLogo={{ src: t.hero.logo, alt: t.hero.client }}
         />
         <div className="v2-caso">
+          {/* ---------- Prima / dopo (anteprima 09/12/2026, per ora solo EN) ---------- */}
+          {t.compare ? (
+            <Section fx={false} tone="light" className="v2c-edge" id="prima-dopo">
+              <Head s={t.compare} />
+              <Scene>
+                <BeforeAfter data={t.compare} />
+              </Scene>
+            </Section>
+          ) : null}
+
           {/* ---------- 1 · Il punto di partenza ---------- */}
-          <Section fx={false} tone="light" className="v2c-edge" id="partenza">
+          <Section fx={false} tone="light" className={t.compare ? "v2c-sec" : "v2c-edge"} id="partenza">
             <Head s={t.start} />
             <Scene>
               <Plain items={t.start.cards} />

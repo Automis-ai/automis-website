@@ -33,6 +33,29 @@ export default {
         }
       ]
     },
+    "compare": {
+      "beforeTag": "Without the AI receptionist",
+      "afterTag": "With Automis Voice AI",
+      "hint": "Drag the line, or use the arrow keys, to compare before and after",
+      "dragLabel": "Drag to see before",
+      "rows": [
+        {
+          "label": "Missed calls",
+          "before": { "figure": "Missed calls are lost customers", "note": "Every unanswered call is a prospect who dials the next business on the list." },
+          "after": { "figure": "Every call answered", "note": "In a natural voice, day or night, so no caller hits voicemail or dials a competitor." }
+        },
+        {
+          "label": "After hours",
+          "before": { "figure": "Nobody answers after hours", "note": "Most inquiries land outside 9-to-5, on nights and weekends." },
+          "after": { "figure": "Picked up at night and on weekends too", "note": "Every call gets picked up, and the appointment lands in your calendar." }
+        },
+        {
+          "label": "Follow-up",
+          "before": { "figure": "Slow follow-up kills the deal", "note": "Leads go cold in minutes." },
+          "after": { "figure": "New leads called in seconds", "note": "The outbound agent calls the leads you already paid for, and revives the cold ones." }
+        }
+      ]
+    },
     "modes": {
       "eyebrow": "Inbound and outbound",
       "title": "One system, two specialized agents.",
@@ -333,6 +356,29 @@ export default {
         }
       ]
     },
+    "compare": {
+      "beforeTag": "Senza assistente vocale",
+      "afterTag": "Con l'assistente vocale Automis",
+      "hint": "Trascina la linea, o usa le frecce, per confrontare prima e dopo",
+      "dragLabel": "Trascina per vedere il prima",
+      "rows": [
+        {
+          "label": "Chiamate perse",
+          "before": { "figure": "Una chiamata persa è un cliente perso", "note": "Ogni chiamata senza risposta è un potenziale cliente che chiama subito il prossimo nome della lista." },
+          "after": { "figure": "Risposta a ogni chiamata", "note": "Con una voce naturale, giorno e notte, così nessuno finisce in segreteria o chiama un concorrente." }
+        },
+        {
+          "label": "Fuori orario",
+          "before": { "figure": "Fuori orario non risponde nessuno", "note": "La maggior parte delle richieste arriva fuori dal 9-18, di sera e nei weekend." },
+          "after": { "figure": "Risposta anche di sera e nel weekend", "note": "Ogni chiamata trova risposta, e l'appuntamento finisce nella tua agenda." }
+        },
+        {
+          "label": "Follow-up",
+          "before": { "figure": "Un follow-up lento fa saltare la trattativa", "note": "I contatti si raffreddano in pochi minuti." },
+          "after": { "figure": "I nuovi contatti chiamati in pochi secondi", "note": "L'agente in uscita chiama i contatti che hai già pagato e riattiva quelli freddi." }
+        }
+      ]
+    },
     "modes": {
       "eyebrow": "Inbound e outbound",
       "title": "Un sistema, due agenti specializzati.",
@@ -630,6 +676,29 @@ export default {
         {
           "title": "Um follow-up lento faz perder o negócio",
           "body": "Os contactos arrefecem em poucos minutos. Quando demora horas a ligar de volta, o interesse já desapareceu e a consulta fica para quem atendeu primeiro."
+        }
+      ]
+    },
+    "compare": {
+      "beforeTag": "Sem assistente de voz",
+      "afterTag": "Com o assistente de voz da Automis",
+      "hint": "Arraste a linha, ou use as setas, para comparar antes e depois",
+      "dragLabel": "Arraste para ver o antes",
+      "rows": [
+        {
+          "label": "Chamadas perdidas",
+          "before": { "figure": "Uma chamada perdida é um cliente perdido", "note": "Cada chamada sem resposta é um potencial cliente que liga logo para o próximo nome da lista." },
+          "after": { "figure": "Todas as chamadas atendidas", "note": "Com uma voz natural, de dia ou de noite, para que ninguém caia no atendedor nem ligue a um concorrente." }
+        },
+        {
+          "label": "Fora de horário",
+          "before": { "figure": "Fora de horário não atende ninguém", "note": "A maioria dos pedidos chega fora do 9-18, à noite e aos fins de semana." },
+          "after": { "figure": "Atendidas também à noite e ao fim de semana", "note": "Todas as chamadas são atendidas, e a marcação fica na sua agenda." }
+        },
+        {
+          "label": "Follow-up",
+          "before": { "figure": "Um follow-up lento faz perder o negócio", "note": "Os contactos arrefecem em poucos minutos." },
+          "after": { "figure": "Chamada aos novos contactos em segundos", "note": "O agente de saída liga aos contactos que já pagou e reativa os que arrefeceram." }
         }
       ]
     },

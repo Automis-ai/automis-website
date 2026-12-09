@@ -25,6 +25,34 @@ export default {
     logo: "/assets/images/client-logos/clinica-santa-maria.png",
   },
 
+  // Prima / dopo trascinabile sotto l'apertura (09/12/2026). Solo fatti già in questa pagina; i numeri vengono da clinicaStats.
+  compare: {
+    eyebrow: "In sintesi",
+    title: "La stessa linea, prima e dopo",
+    lead: "Trascina la linea per confrontare.",
+    beforeTag: "Prima di Automis",
+    afterTag: "Con Automis",
+    hint: "Trascina la linea, o usa le frecce, per confrontare prima e dopo",
+    dragLabel: "Trascina per vedere il prima",
+    rows: [
+      {
+        label: "Chiamate perse",
+        before: { figure: "Una decina al giorno", note: "La stima della clinica: prima nessuno le contava" },
+        after: { figure: "0 in segreteria", note: "In " + C.months + " mesi" },
+      },
+      {
+        label: "Chi risponde",
+        before: { figure: "1 segretaria", note: "Da sola, per sei dentisti" },
+        after: { figure: "Ogni chiamata con risposta", note: C.pctClosed + " chiuse senza passare dalla segretaria" },
+      },
+      {
+        label: "A clinica chiusa",
+        before: { figure: "Spesso nessuna risposta", note: "Chi non trova risposta spesso prova dal dentista successivo" },
+        after: { figure: "Circa " + C.afterHoursPerMonth + " al mese", note: "Chiamate con risposta a clinica chiusa" },
+      },
+    ],
+  },
+
   start: {
     eyebrow: "1 · Il punto di partenza",
     title: "Per uno studio dentistico il telefono è tutto",

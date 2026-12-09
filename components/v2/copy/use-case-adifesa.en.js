@@ -25,6 +25,34 @@ export default {
     logo: "/assets/images/client-logos/adifesa-mark.png",
   },
 
+  // Anteprima 09/12/2026: prima / dopo trascinabile sotto l'apertura. Solo fatti già in questa pagina; i numeri vengono da adifesaStats.
+  compare: {
+    eyebrow: "At a glance",
+    title: "The same inbox, before and after",
+    lead: "Drag the line to compare.",
+    beforeTag: "Before Automis",
+    afterTag: "With Automis",
+    hint: "Drag the line, or use the arrow keys, to compare before and after",
+    dragLabel: "Drag to see before",
+    rows: [
+      {
+        label: "Comments and messages",
+        before: { figure: "A queue under every ad", note: "Comments pile up, and requests land in the message inbox" },
+        after: { figure: A.total + " conversations", note: "Handled across comments and private messages" },
+      },
+      {
+        label: "When the office is closed",
+        before: { figure: "Nobody there to read them", note: "Almost half of the private messages arrive outside working hours" },
+        after: { figure: "No potential client without a reply", note: A.afterHoursPct + " of private messages arrive outside working hours" },
+      },
+      {
+        label: "For the advisers",
+        before: { figure: "Details left in public", note: "People describe what they owe a bank under a public post" },
+        after: { figure: A.complete + " complete records", note: "Name, phone, email and product, ready for a call" },
+      },
+    ],
+  },
+
   start: {
     eyebrow: "1 · Where we started",
     title: "Under every ad there's a queue of people asking",

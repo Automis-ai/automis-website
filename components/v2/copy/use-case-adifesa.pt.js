@@ -25,6 +25,34 @@ export default {
     logo: "/assets/images/client-logos/adifesa-mark.png",
   },
 
+  // Antes / depois arrastável por baixo da abertura (09/12/2026). Só factos que já estão nesta página; os números vêm de adifesaStats.
+  compare: {
+    eyebrow: "Em resumo",
+    title: "A mesma caixa de mensagens, antes e depois",
+    lead: "Arraste a linha para comparar.",
+    beforeTag: "Antes da Automis",
+    afterTag: "Com a Automis",
+    hint: "Arraste a linha, ou use as setas, para comparar antes e depois",
+    dragLabel: "Arraste para ver o antes",
+    rows: [
+      {
+        label: "Comentários e mensagens",
+        before: { figure: "Uma fila por baixo de cada anúncio", note: "Os comentários acumulam-se e os pedidos chegam à caixa de mensagens" },
+        after: { figure: A.total + " conversas", note: "Tratadas entre comentários e mensagens privadas" },
+      },
+      {
+        label: "Com o escritório fechado",
+        before: { figure: "Ninguém para as ler", note: "Quase metade das mensagens privadas chega fora do horário de trabalho" },
+        after: { figure: "Nenhum potencial cliente sem resposta", note: A.afterHoursPct + " das mensagens privadas chegam fora do horário de trabalho" },
+      },
+      {
+        label: "Para a equipa",
+        before: { figure: "Dados deixados em público", note: "As pessoas contam num post público quanto devem a um banco" },
+        after: { figure: A.complete + " fichas completas", note: "Nome, telefone, email e produto, prontas para uma chamada" },
+      },
+    ],
+  },
+
   start: {
     eyebrow: "1 · O ponto de partida",
     title: "Por baixo de cada anúncio há uma fila de pessoas a perguntar",

@@ -1,0 +1,262 @@
+/* Prima / dopo trascinabile (BeforeAfter.js). La posizione della linea arriva in --ba-pos (0% = tutto «dopo», 100% = tutto «prima»). */
+.ba {
+  --ba-ease: cubic-bezier(0.65, 0, 0.35, 1);
+  max-width: 1040px;
+  margin: 0 auto;
+}
+.ba__switch {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 0 auto 18px;
+  padding: 4px;
+  width: max-content;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.03);
+}
+.ba__switch button {
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.6);
+  transition: background 0.25s, color 0.25s;
+}
+.ba__switch button.is-on {
+  color: #000a14;
+  background: linear-gradient(120deg, #3c91e6, #57c7e3);
+}
+.ba__stage {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  touch-action: pan-y;
+  user-select: none;
+  cursor: ew-resize;
+}
+.ba__panel {
+  padding: 30px 76px 34px;
+}
+.ba__panel--before {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, #0b131c, #080e15);
+}
+.ba__panel--after {
+  position: relative;
+  background:
+    radial-gradient(70% 120% at 80% 0%, rgba(60, 145, 230, 0.22), transparent 70%),
+    linear-gradient(180deg, #071a2e, #05121f);
+}
+.ba__clip {
+  position: absolute;
+  inset: 0;
+  clip-path: inset(0 calc(100% - var(--ba-pos)) 0 0);
+}
+.ba--glide .ba__clip {
+  transition: clip-path 1.7s var(--ba-ease);
+}
+.ba__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.ba__tag i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+.ba__panel--before .ba__tag {
+  color: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+.ba__panel--before .ba__tag i {
+  background: rgba(255, 255, 255, 0.35);
+}
+.ba__panel--after .ba__tag {
+  color: #bfe9ff;
+  border: 1px solid rgba(87, 199, 227, 0.35);
+  background: rgba(60, 145, 230, 0.12);
+}
+.ba__panel--after .ba__tag i {
+  background: #57c7e3;
+  box-shadow: 0 0 10px rgba(87, 199, 227, 0.9);
+}
+.ba__cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin-top: 26px;
+}
+.ba__col {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 4px 24px 4px 0;
+}
+.ba__col + .ba__col {
+  padding-left: 24px;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+.ba__label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+}
+.ba__fig {
+  font-size: clamp(24px, 2.6vw, 34px);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.ba__panel--before .ba__fig {
+  color: rgba(255, 255, 255, 0.5);
+}
+.ba__panel--after .ba__fig {
+  background: linear-gradient(120deg, #3c91e6, #57c7e3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.ba--text .ba__fig {
+  font-family: inherit;
+  font-size: clamp(17px, 1.45vw, 20px);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0;
+}
+.ba--text .ba__panel--before .ba__fig {
+  color: rgba(255, 255, 255, 0.55);
+}
+.ba--text .ba__panel--after .ba__fig {
+  background: none;
+  color: #fff;
+}
+.ba--text .ba__panel--after .ba__label {
+  color: #57c7e3;
+}
+.ba__note {
+  font-size: 14px;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.55);
+}
+.ba__panel--after .ba__note {
+  color: rgba(255, 255, 255, 0.72);
+}
+.ba__line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: clamp(24px, var(--ba-pos), calc(100% - 24px));
+  width: 2px;
+  margin-left: -1px;
+  background: linear-gradient(180deg, transparent, rgba(191, 233, 255, 0.95) 18%, rgba(191, 233, 255, 0.95) 82%, transparent);
+  box-shadow: 0 0 16px rgba(87, 199, 227, 0.7);
+  pointer-events: none;
+}
+.ba--glide .ba__line {
+  transition: left 1.7s var(--ba-ease);
+}
+.ba--nudge .ba__clip {
+  transition: clip-path 0.95s cubic-bezier(0.45, 0, 0.25, 1);
+}
+.ba--nudge .ba__line {
+  transition: left 0.95s cubic-bezier(0.45, 0, 0.25, 1);
+}
+/* finché nessuno l'ha toccata: un anello che pulsa sulla maniglia e l'etichetta «Drag» */
+.ba:not(.is-touched) .ba__handle::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 2px solid rgba(87, 199, 227, 0.7);
+  animation: baPulse 1.8s ease-out infinite;
+}
+@keyframes baPulse {
+  from {
+    transform: scale(0.95);
+    opacity: 0.9;
+  }
+  to {
+    transform: scale(1.7);
+    opacity: 0;
+  }
+}
+.ba__drag {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-size: 12px;
+  font-weight: 600;
+  color: #fff;
+  background: rgba(0, 10, 20, 0.85);
+  border: 1px solid rgba(87, 199, 227, 0.45);
+  pointer-events: none;
+}
+.ba__handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #000a14;
+  background: linear-gradient(120deg, #3c91e6, #57c7e3);
+  box-shadow: 0 0 0 6px rgba(87, 199, 227, 0.15), 0 8px 24px rgba(0, 0, 0, 0.4);
+  pointer-events: auto;
+  cursor: ew-resize;
+}
+.ba__handle:focus-visible {
+  outline: 2px solid #bfe9ff;
+  outline-offset: 4px;
+}
+.ba__hint {
+  margin-top: 14px;
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+@media (max-width: 760px) {
+  .ba__panel {
+    padding: 22px 52px 24px;
+  }
+  .ba__cols {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-top: 18px;
+  }
+  .ba__col,
+  .ba__col + .ba__col {
+    padding: 0;
+    border: 0;
+  }
+  .ba__col + .ba__col {
+    padding-top: 18px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ba--glide .ba__clip,
+  .ba--glide .ba__line,
+  .ba--nudge .ba__clip,
+  .ba--nudge .ba__line {
+    transition: none;
+  }
+  .ba__handle::after {
+    animation: none;
+  }
+}
