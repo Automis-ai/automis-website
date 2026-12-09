@@ -460,3 +460,28 @@ test("avvisami: il campo trappola risponde ok senza toccare GHL", async () => {
   assert.deepEqual(r.body, { ok: true, avvisato: true });
   assert.equal(ghl.log.length, 0);
 });
+
+// ---- Codice personale (?p=) ----
+test("rif valido: tag rif-<codice> e riga nella nota; non valido: ignorato", async () => {
+  const ghl = makeGhl();
+  await run(ghl, base({ rif: "jf2284" }));
+  const c = ghl.contacts.get("mario.rossi@example.it");
+  assert.ok(c.tags.has("rif-jf2284"));
+  assert.ok(c.notes[0].includes("Riferimento link personale: jf2284"));
+  for (const bad of ["JF22", "jf2284x", "jf22l4", "<script>", 123]) {
+    _resetForTests(); // il freno per email scatta alla quinta richiesta con lo stesso indirizzo
+    const g2 = makeGhl();
+    await run(g2, base({ rif: bad }));
+    assert.ok(![...g2.contacts.get("mario.rossi@example.it").tags].some((t) => t.startsWith("rif-")), String(bad));
+  }
+});
+
+test("rif senza codice: nessun tag rif; avvisami con rif: tag e nota", async () => {
+  const ghl = makeGhl();
+  await run(ghl, base());
+  assert.ok(![...ghl.contacts.get("mario.rossi@example.it").tags].some((t) => t.startsWith("rif-")));
+  const g2 = makeGhl();
+  await run(g2, avv({ rif: "pjnbd6" }));
+  const c = g2.contacts.get("mario.rossi@example.it");
+  assert.ok(c.tags.has("rif-pjnbd6") && c.notes[0].includes("Riferimento link personale: pjnbd6"));
+});

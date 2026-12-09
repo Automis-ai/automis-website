@@ -1,7 +1,7 @@
 import AutomisItShell from "@/components/site/AutomisItShell";
 import GuideCatalog from "@/components/guide-catalogo/GuideCatalog";
 import { getCatalogo } from "@/lib/guideCatalogo";
-import { parseCode, parseSource } from "@/lib/guideWa";
+import { parseCode, parseRif, parseSource } from "@/lib/guideWa";
 import { relatedFor } from "@/lib/guideCorrelate";
 import { guideOg } from "@/lib/guideOg";
 import { parseVia } from "@/lib/guideEmailTesti";
@@ -33,10 +33,11 @@ export default async function GuidePage({ searchParams }) {
   const code = parseCode(searchParams?.g);
   const focusCode = catalogo.some((g) => g.code === code) ? code : "";
   const source = parseSource(searchParams?.da);
+  const rif = parseRif(searchParams?.p); // ?p=: link personale dell'outreach LinkedIn (anche sul catalogo generico)
   const via = parseVia(searchParams?.via); // ?via=mail: variante con l'email al posto di WhatsApp
   return (
     <AutomisItShell hideStickyCta>
-      <GuideCatalog guide={catalogo} source={source} via={via} focusCode={focusCode} related={focusCode ? relatedFor(focusCode, catalogo) : []} />
+      <GuideCatalog guide={catalogo} source={source} rif={rif} via={via} focusCode={focusCode} related={focusCode ? relatedFor(focusCode, catalogo) : []} />
     </AutomisItShell>
   );
 }
