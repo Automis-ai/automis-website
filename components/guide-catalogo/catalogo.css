@@ -96,6 +96,8 @@
 #gd .soon ul{margin-top:18px;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
 #gd .soon li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 10px 10px 16px;border:1px dashed var(--line);border-radius:14px;background:rgba(6,24,42,.55);scroll-margin-top:120px}
 #gd .soon li > div{min-width:0}
+#gd .soon li:has(.soon-form){flex-wrap:wrap;grid-column:1/-1}
+#gd .soon li .soon-form{flex:1 1 100%;padding:4px 6px 6px 0}
 #gd .soon .k{display:block;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint)}
 #gd .soon .t{display:block;font-size:15.5px;font-weight:500;line-height:1.3}
 

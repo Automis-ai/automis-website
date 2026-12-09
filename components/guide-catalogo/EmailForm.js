@@ -4,8 +4,7 @@ import { useRouter } from "next/navigation";
 import { useId, useState } from "react";
 import "./emailform.css";
 import { pushEvent } from "@/lib/analytics";
-import { waLink } from "@/lib/guideWa";
-import { CONSENSO_TESTO, VIA_MAIL } from "@/lib/guideEmailTesti";
+import { CONSENSO_AVVISO_TESTO, CONSENSO_TESTO, CONTATTO_EMAIL, VIA_MAIL } from "@/lib/guideEmailTesti";
 
 const ERR = {
   nome: "Scrivi il tuo nome (solo lettere).",
@@ -17,10 +16,11 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 // Variante ?via=mail: al posto del pulsante WhatsApp, solo l'email. La guida si apre subito (cookie del lettore messo dal server)
 // e il contatto entra in GHL. La spunta è obbligatoria (deciso da Luca il 04/12). Nell'analytics non va mai l'email.
-export default function EmailForm({ guida, source = "", rif = "", target = "", heading = "Leggi la guida adesso" }) {
+export default function EmailForm({ guida, source = "", rif = "", target = "", avvisami = false, heading = avvisami ? "Avvisami quando esce" : "Leggi la guida adesso" }) {
   const uid = useId();
   const router = useRouter();
   const [state, setState] = useState({ busy: false, error: "" });
+  const [avvisato, setAvvisato] = useState(false);
 
   async function onSubmit(e) {
     e.preventDefault();
@@ -51,6 +51,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
           code: guida.code,
           slug: guida.slug,
           consenso,
+          ...(avvisami ? { avvisami: true } : {}),
           fonte: source,
           target,
           rif,
@@ -59,6 +60,11 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
         }),
       });
       const data = await res.json().catch(() => ({}));
+      if (avvisami && res.ok && data.ok && data.avvisato) {
+        pushEvent("guide_email_avviso", { guide_code: guida.code, guide_consenso: "si" });
+        setAvvisato(true);
+        return;
+      }
       if (res.ok && data.ok && data.slug) {
         pushEvent("guide_email_open", { guide_code: guida.code, guide_consenso: "si" });
         router.push(`/it/guide/leggi/${encodeURIComponent(data.slug)}?via=${VIA_MAIL}`);
@@ -71,6 +77,7 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
   }
 
   const { busy, error } = state;
+  if (avvisato) return <p className="ef-ok" role="status">Fatto. Ti scrivo appena la guida esce.</p>;
   return (
     <form className="ef" onSubmit={onSubmit} noValidate aria-labelledby={`${uid}-t`}>
       <div className="ef-t" id={`${uid}-t`}>{heading}</div>
@@ -104,10 +111,10 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
       />
       <label className="ef-ck">
         <input type="checkbox" name="consenso" required aria-invalid={error === "consenso" ? "true" : undefined} />
-        <span>{CONSENSO_TESTO}</span>
+        <span>{avvisami ? CONSENSO_AVVISO_TESTO : CONSENSO_TESTO}</span>
       </label>
       <input type="text" name="company" tabIndex={-1} autoComplete="off" aria-hidden="true" className="ef-trap" />
-      <button type="submit" className="btn gold" disabled={busy}>{busy ? "Apro…" : "Apri la guida"}</button>
+      <button type="submit" className="btn gold" disabled={busy}>{busy ? (avvisami ? "Salvo…" : "Apro…") : avvisami ? "Avvisami" : "Apri la guida"}</button>
       <div aria-live="polite">
         {error === "nome" ? <p className="ef-err" role="alert">{ERR.nome}</p> : null}
         {error === "invalid" ? <p className="ef-err" role="alert">{ERR.invalid}</p> : null}
@@ -116,12 +123,12 @@ export default function EmailForm({ guida, source = "", rif = "", target = "", h
         {error === "fail" ? (
           <p className="ef-err" role="alert">
             Qualcosa non è andato. Riprova, oppure{" "}
-            <a href={waLink({ kind: "vorrei", titolo: guida.titolo, source, rif })} target="_blank" rel="noopener noreferrer">scrivimi su WhatsApp</a>.
+            <a href={`mailto:${CONTATTO_EMAIL}`}>scrivimi a {CONTATTO_EMAIL}</a>.
           </p>
         ) : null}
       </div>
       <p className="ef-note">
-        La guida si apre subito e ti arriva anche per email. <a href="/it/privacy-policy#email-guide">Informativa privacy</a>
+        {avvisami ? "Ti scrivo solo quando la guida esce." : "La guida si apre subito e ti arriva anche per email."} <a href="/it/privacy-policy#email-guide">Informativa privacy</a>
       </p>
     </form>
   );

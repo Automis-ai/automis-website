@@ -6,10 +6,11 @@ import Lettore from "@/components/guide-lettore/Lettore";
 import LettoreWeb from "@/components/guide-lettore/LettoreWeb";
 import "@/components/guide-lettore/lettore.css";
 import WaButton from "@/components/guide-catalogo/WaButton";
+import EmailForm from "@/components/guide-catalogo/EmailForm";
 import { getCatalogo } from "@/lib/guideCatalogo";
 import { guideOg } from "@/lib/guideOg";
 import { READER_COOKIE } from "@/lib/guideGate";
-import { parseVia, withVia } from "@/lib/guideEmailTesti";
+import { CONTATTO_EMAIL, VIA_MAIL, parseVia, withVia } from "@/lib/guideEmailTesti";
 import { readManifest, readerSession, signPages } from "@/lib/guideLeggi";
 
 // Lettore online: la guida si legge qui, senza download. Sempre dinamico (cookie) e fuori da Google.
@@ -37,9 +38,9 @@ export default async function LeggiPage({ params, searchParams }) {
   if (!guida.pronta) {
     body = (
       <>
-        <p className="lead">Questa guida non è ancora uscita. Scrivimi e ti avviso quando c&apos;è.</p>
+        <p className="lead">{via === VIA_MAIL ? "Questa guida non è ancora uscita. Lascia la tua email e ti avviso quando c\u2019è." : "Questa guida non è ancora uscita. Scrivimi e ti avviso quando c\u2019è."}</p>
         <div className="gate">
-          <WaButton guida={guida} kind="avvisami" />
+          {via === VIA_MAIL ? <EmailForm guida={guida} avvisami /> : <WaButton guida={guida} kind="avvisami" />}
         </div>
       </>
     );
@@ -82,7 +83,11 @@ export default async function LeggiPage({ params, searchParams }) {
         <>
           <p className="lead">Le pagine di questa guida non si aprono adesso. Riprova tra un minuto.</p>
           <div className="gate">
-            <WaButton guida={guida} label="Scrivimi su WhatsApp" kind="aiuto" />
+            {via === VIA_MAIL ? (
+              <a className="btn gold" href={`mailto:${CONTATTO_EMAIL}`}>Scrivimi a {CONTATTO_EMAIL}</a>
+            ) : (
+              <WaButton guida={guida} label="Scrivimi su WhatsApp" kind="aiuto" />
+            )}
           </div>
         </>
       );
