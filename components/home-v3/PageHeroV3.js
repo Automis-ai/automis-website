@@ -33,7 +33,7 @@ function withLogo(text, logo) {
   );
 }
 
-export default function PageHeroV3({ eyebrow, title, highlight, lead, pain, painLabel, cta, extra, below, belowWide, className, id, eyebrowLogo, titleLogo, stackedTitle }) {
+export default function PageHeroV3({ eyebrow, title, highlight, lead, pain, painLabel, cta, extra, afterTitle, below, belowWide, className, id, eyebrowLogo, titleLogo, stackedTitle }) {
   const textRef = useRef(null);
   const [pre, acc, post] = splitTitle(title, highlight);
   return (
@@ -61,6 +61,7 @@ export default function PageHeroV3({ eyebrow, title, highlight, lead, pain, pain
             {acc ? <em>{withLogo(acc, titleLogo)}</em> : null}
             {stackedTitle ? <span className="hv3-h1__rest">{withLogo(post.trimStart(), titleLogo)}</span> : withLogo(post, titleLogo)}
           </h1>
+          {afterTitle ? <div className="hv3-hero__after">{afterTitle}</div> : null}
           {lead ? <p className="hv3-hero__lead">{lead}</p> : null}
           {pain ? (
             <div className="hv3-pain">

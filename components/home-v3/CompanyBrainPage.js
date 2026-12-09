@@ -34,23 +34,17 @@ export default function CompanyBrainPage({ tono, locale = "it" }) {
         highlight={c.hero.highlight}
         lead={c.hero.lead}
         cta={{ label: CB.hero.cta, href: "#demo" }}
+        afterTitle={
+          locale === "it" ? (
+            <div className="hcb-video hcb-video--hero" id="video">
+              <ClickVideo
+                base="/media/company-brain/demo"
+                label="Video di 50 secondi: un assistente che risponde sui documenti di un’azienda di esempio, con file, sezione e citazione."
+              />
+            </div>
+          ) : null
+        }
       />
-
-      {locale === "it" ? (
-        <Section tone="deep" id="video" aria-labelledby="cb-video">
-          <SectionHeader
-            id="cb-video"
-            title="Guarda il Brain al lavoro"
-            lead="Dai documenti alla risposta, con file, sezione e frase esatta."
-          />
-          <div className="hcb-video">
-            <ClickVideo
-              base="/media/company-brain/demo"
-              label="Video di 50 secondi: un assistente che risponde sui documenti di un’azienda di esempio, con file, sezione e citazione."
-            />
-          </div>
-        </Section>
-      ) : null}
 
       <Section tone="light" aria-labelledby="cb-who">
         <SectionHeader id="cb-who" eyebrow={CB.who.eyebrow} title={CB.who.title} />
