@@ -1,5 +1,5 @@
 import AutomisEnShell from "@/components/site/AutomisEnShell";
-import { HeroV3, JourneyV3, SystemsV3, CasesV3, ToneV3 } from "@/components/home-v3/HomeV3";
+import { HeroV3, JourneyV3, SystemsV3, CasesV3, ToneV3, FaqV3 } from "@/components/home-v3/HomeV3";
 import HowWeWork from "@/components/home/HowWeWork";
 import OpportunityFinder from "@/components/home/OpportunityFinder";
 import Authority from "@/components/home/Authority";
@@ -64,6 +64,7 @@ export default function Home() {
       <ToneV3 className="hv3-team">
         <Authority sectionClassName="bg-transparent" />
       </ToneV3>
+      <FaqV3 />
       <FinalCta v3 />
     </AutomisEnShell>
   );

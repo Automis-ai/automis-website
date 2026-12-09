@@ -3,9 +3,10 @@ import { useEffect, useRef } from "react";
 
 /*
   Sfondo della hero: «Ordine dal caos» (bozza A, scelta di Luca e Arcangelo il 13/10).
-  Quattro fasci di luce dall'alto (due sul telefono) e una nuvola di punti in 3D: i punti fluttuano sparsi e ogni
-  ~8 s si raccolgono in sei gruppi, poi si sciolgono. Dove passa un fascio i punti si accendono; i più vicini al
-  cursore gli si collegano con fili sottili. Nessuna parola nello sfondo.
+  Quattro fasci di luce dall'alto (due sul telefono) e una nuvola di punti in 3D che fluttua sparsa, come nello spazio.
+  Dal 09/12 i punti non si raccolgono più in gruppi (le «nuvolette» non piacevano ad Arcangelo): restano sparsi, e il
+  cursore li scosta al passaggio (si spostano, si accendono e tornano al loro posto con una molla). Dove passa un
+  fascio i punti si accendono. Nessuna parola nello sfondo.
   - Canvas 2D, nessuna libreria. Fermo fuori schermo e a scheda nascosta.
   - prefers-reduced-motion: un fotogramma fermo.
   - textRef: il blocco del testo, dietro cui i punti si attenuano (il titolo resta protagonista).
@@ -23,12 +24,10 @@ export default function OrderBg({ textRef }) {
     const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
     const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
     const rnd = (a, b) => a + Math.random() * (b - a);
-    const gauss = () => (Math.random() + Math.random() + Math.random() - 1.5) / 1.5;
-    const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
-    const S = { w: 0, h: 0, mobile: false, mx: 0, my: 0, tmx: 0, tmy: 0, cx: -999, cy: -999, tcx: -999, tcy: -999, p: 0, text: null, mouse: false };
-    const K = 6;
+    const S = { w: 0, h: 0, mobile: false, mx: 0, my: 0, tmx: 0, tmy: 0, cx: -999, cy: -999, tcx: -999, tcy: -999, vx: 0, vy: 0, p: 0, text: null, mouse: false };
+    // il cursore scosta i punti entro R px; la molla li riporta a casa (niente accumuli: la spinta è debole e svanisce)
+    const R = 210;
     const tmp = [0, 0, 0];
-    let C = [];
     let pts = [];
 
     const inText = (x, y) => S.text && x > S.text.l && x < S.text.r && y > S.text.t && y < S.text.b;
@@ -103,20 +102,11 @@ export default function OrderBg({ textRef }) {
       };
     }
     function init() {
-      C = Array.from({ length: K }, (_, i) => {
-        const a = (i / K) * 6.283 + 0.4;
-        return [Math.cos(a) * 1.5, i % 2 ? 0.42 : -0.42, Math.sin(a) * 1.5];
-      });
-      pts = Array.from({ length: S.mobile ? 520 : 1300 }, (_, i) => ({
+      pts = Array.from({ length: S.mobile ? 700 : 1800 }, () => ({
         fx: rnd(-2.4, 2.4), fy: rnd(-1.3, 1.3), fz: rnd(-2, 2), ph: Math.random() * 6.28,
-        c: i % K, ox: gauss() * 0.22, oy: gauss() * 0.17, oz: gauss() * 0.22, d: Math.random() * 0.35,
+        dx: 0, dy: 0, vx: 0, vy: 0, // scostamento dal cursore (px) e sua velocità
       }));
     }
-    // ciclo di 8 s: sparsi 2,6 s · si raccolgono 1,6 s · restano 2,4 s · si sciolgono 1,4 s
-    const order = (t) => {
-      const c = (t / 1000) % 8;
-      return c < 2.6 ? 0 : c < 4.2 ? (c - 2.6) / 1.6 : c < 6.6 ? 1 : 1 - (c - 6.6) / 1.4;
-    };
     function draw(t) {
       const { w, h, mobile, p } = S;
       const ex = 1 + p * 1.6;
@@ -125,55 +115,42 @@ export default function OrderBg({ textRef }) {
       drawBeams(G);
       const sc = mobile ? w * 0.4 : Math.min(w * 0.3, h * 0.5);
       const pr = makeProj(t * 0.00007 + S.mx * 0.5, 0.28 + S.my * 0.18, w / 2, h * 0.52, sc);
-      const o = order(t);
       const sec = t / 1000;
-      const near = [];
+      const live = S.mouse && !mobile;
       for (const q of pts) {
-        const k = ease(clamp((o - q.d) / 0.65, 0, 1));
         const fx = q.fx + Math.sin(sec * 0.3 + q.ph) * 0.12;
         const fy = q.fy + Math.cos(sec * 0.25 + q.ph) * 0.1;
         const fz = q.fz + Math.sin(sec * 0.2 + q.ph * 2) * 0.12;
-        const cc = C[q.c];
-        pr((fx + (cc[0] + q.ox - fx) * k) * ex, (fy + (cc[1] + q.oy - fy) * k) * ex, (fz + (cc[2] + q.oz - fz) * k) * ex, tmp);
+        pr(fx * ex, fy * ex, fz * ex, tmp);
         if (tmp[2] <= 0.05) continue;
-        const sx = tmp[0], sy = tmp[1], f = tmp[2];
-        const L = litBy(G, sx, sy);
-        let al = (0.14 + (f - 0.7) * 0.55 + k * 0.22 + L * 0.4) * (1 - p);
-        if (inText(sx, sy)) al *= 0.35;
-        if (S.mouse && !mobile) {
-          const d = Math.hypot(sx - S.cx, sy - S.cy);
-          if (d < 150) near.push([d, sx, sy]);
+        // il cursore spinge il punto via da sé e un po' nella direzione in cui si muove; la molla lo riporta indietro
+        let ax = -q.dx * 0.035, ay = -q.dy * 0.035;
+        let glow = 0; // vicinanza al cursore: i punti attorno si accendono, come nella griglia del Finder
+        if (live) {
+          const rx = tmp[0] - S.cx, ry = tmp[1] - S.cy;
+          const d = Math.hypot(rx, ry);
+          if (d < R && d > 0.5) {
+            const fall = (1 - d / R) ** 2;
+            glow = 1 - d / R; // la luce scende piano, la spinta (fall) solo vicino al cursore
+            ax += (rx / d) * fall * 1.6 + S.vx * fall * 0.09;
+            ay += (ry / d) * fall * 1.6 + S.vy * fall * 0.09;
+          }
         }
-        const sz = 0.6 + f * 1.1 + k * 0.5;
+        q.vx = q.vx * 0.86 + ax;
+        q.vy = q.vy * 0.86 + ay;
+        q.dx += q.vx;
+        q.dy += q.vy;
+        const sx = tmp[0] + q.dx, sy = tmp[1] + q.dy, f = tmp[2];
+        const e = Math.min(1, Math.hypot(q.dx, q.dy) / 26); // quanto è scostato: si accende anche lui
+        const L = litBy(G, sx, sy);
+        const behind = inText(sx, sy);
+        // dietro al titolo la base si attenua molto, la luce del cursore un po' meno (il testo resta leggibile)
+        const al = ((0.14 + (f - 0.7) * 0.55 + L * 0.4) * (behind ? 0.35 : 1) + (e * 0.35 + glow * glow * 0.75) * (behind ? 0.55 : 1)) * (1 - p);
+        const sz = 0.6 + f * 1.1 + e * 0.5 + glow * glow * 1.6;
         ctx.globalAlpha = clamp(al, 0, 1);
-        ctx.fillStyle = k > 0.8 ? "#bfe9ff" : f > 1 ? "#8fd3f4" : "#3c91e6";
+        ctx.fillStyle = e > 0.45 || glow > 0.55 ? "#bfe9ff" : f > 1 ? "#8fd3f4" : "#3c91e6";
         ctx.fillRect(sx - sz / 2, sy - sz / 2, sz, sz);
       }
-      // a gruppi formati, un alone morbido al centro di ognuno
-      if (o > 0.5) {
-        ctx.globalCompositeOperation = "lighter";
-        ctx.globalAlpha = 1;
-        for (const cc of C) {
-          pr(cc[0] * ex, cc[1] * ex, cc[2] * ex, tmp);
-          if (tmp[2] <= 0.05 || inText(tmp[0], tmp[1])) continue;
-          const r = 46 * tmp[2];
-          const g = ctx.createRadialGradient(tmp[0], tmp[1], 0, tmp[0], tmp[1], r);
-          g.addColorStop(0, `rgba(87,199,227,${0.22 * (o - 0.5) * 2 * (1 - p)})`);
-          g.addColorStop(1, "rgba(87,199,227,0)");
-          ctx.fillStyle = g;
-          ctx.fillRect(tmp[0] - r, tmp[1] - r, r * 2, r * 2);
-        }
-        ctx.globalCompositeOperation = "source-over";
-      }
-      ctx.lineWidth = 0.6;
-      ctx.strokeStyle = "#8fd3f4";
-      near.sort((a, b) => a[0] - b[0]).slice(0, 7).forEach(([d, x, y]) => {
-        ctx.globalAlpha = (1 - d / 150) * 0.45;
-        ctx.beginPath();
-        ctx.moveTo(S.cx, S.cy);
-        ctx.lineTo(x, y);
-        ctx.stroke();
-      });
       ctx.globalAlpha = 1;
     }
     function layout() {
@@ -201,8 +178,12 @@ export default function OrderBg({ textRef }) {
       }
       S.mx += (S.tmx - S.mx) * 0.05;
       S.my += (S.tmy - S.my) * 0.05;
+      const px = S.cx, py = S.cy;
       S.cx = S.cx < -500 ? S.tcx : S.cx + (S.tcx - S.cx) * 0.14;
       S.cy = S.cy < -500 ? S.tcy : S.cy + (S.tcy - S.cy) * 0.14;
+      // velocità del cursore (px per fotogramma), smorzata: trascina appena i punti nella direzione del gesto
+      S.vx += ((px < -500 ? 0 : S.cx - px) - S.vx) * 0.25;
+      S.vy += ((py < -500 ? 0 : S.cy - py) - S.vy) * 0.25;
       draw(now);
       requestAnimationFrame(frame);
     };
@@ -222,6 +203,10 @@ export default function OrderBg({ textRef }) {
       S.tcx = e.clientX - r.left;
       S.tcy = e.clientY - r.top;
     };
+    // il cursore esce dalla finestra o la scheda perde il focus: niente «cursore fantasma», i punti tornano a casa
+    const onLeave = () => {
+      S.mouse = false;
+    };
     const onScroll = () => {
       S.p = clamp(window.scrollY / (host.offsetHeight * 0.75), 0, 1);
       cv.style.opacity = (1 - S.p * 0.9).toFixed(3);
@@ -235,6 +220,8 @@ export default function OrderBg({ textRef }) {
     onScroll();
     io.observe(host);
     window.addEventListener("pointermove", onMove, { passive: true });
+    document.documentElement.addEventListener("pointerleave", onLeave);
+    window.addEventListener("blur", onLeave);
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", layout);
     document.addEventListener("visibilitychange", kick);
@@ -244,6 +231,8 @@ export default function OrderBg({ textRef }) {
       running = false;
       io.disconnect();
       window.removeEventListener("pointermove", onMove);
+      document.documentElement.removeEventListener("pointerleave", onLeave);
+      window.removeEventListener("blur", onLeave);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", layout);
       document.removeEventListener("visibilitychange", kick);

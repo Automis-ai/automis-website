@@ -23,6 +23,14 @@ export const HOME_V3 = {
       lead: "Le chiamate trovano risposta, i contatti ricevono un riscontro in pochi minuti e il tuo team recupera ore. Su misura di come lavori, e già attivi per i nostri clienti.",
       cta: "Prenota una call gratuita",
       ctaSecondary: "Scopri i sistemi IA",
+      proof: {
+        label: "Risultati reali dei nostri clienti",
+        items: [
+          { value: CI.bookings, text: "appuntamenti fissati dall'IA", who: "Clinica dentale · Lisbona", slug: "clinica-santa-maria" },
+          { value: "4 ore", text: "al giorno restituite al team", who: "Tutela consumatori · Lissone", slug: "adifesa" },
+          { value: "0", text: "chiamate in segreteria in " + CI.months + " mesi", who: "Clinica dentale · Lisbona", slug: "clinica-santa-maria" },
+        ],
+      },
     },
     journey: {
       eyebrow: "Un sistema al lavoro",
@@ -93,6 +101,20 @@ export const HOME_V3 = {
         button: "Trova le tue opportunità di IA",
       },
     },
+    faq: {
+      eyebrow: "Prima di prenotare",
+      title: "Le domande che i titolari ci fanno per prime.",
+      items: [
+        { q: "Possiamo farlo da soli, senza un'agenzia?", a: "Si può, ma le probabilità non sono dalla tua parte. Nel report 2025 del MIT NANDA, i progetti di IA costruiti con un partner specializzato sono arrivati a essere usati davvero circa il doppio delle volte rispetto a quelli fatti in casa (67% contro 33%), e i dipendenti li usavano quasi il doppio. Costruirla è la parte facile. Adattarla a come lavora la tua attività, e tenerla a punto mese dopo mese, è il punto in cui i progetti fatti in casa si fermano." },
+        { q: "Abbiamo già provato l'IA e non ha funzionato. Perché stavolta dovrebbe andare diversamente?", a: "Succede a molti: in un sondaggio di S&P Global pubblicato nel 2025, il 42% delle aziende ha abbandonato la maggior parte dei progetti di IA prima ancora di metterli in funzione. Di solito il problema non è l'IA, è il lavoro che le sta attorno: adattarla a come lavori, provarla su casi reali e migliorarla ogni mese. È la parte che facciamo noi, e su Voice AI puoi comunque chiedere il rimborso nei primi 30 giorni." },
+        { q: "I miei clienti sapranno che parlano con un'IA?", a: "Sì. Lo chiedono le regole europee, quindi l'assistente si presenta come assistente virtuale. Ha un tono naturale e, quando qualcuno chiede una persona o non sa rispondere, passa la chiamata o la chat al tuo team." },
+        { q: "Funziona con i programmi che usiamo già?", a: "Nella maggior parte dei casi sì. Si collega al tuo calendario, al tuo CRM e agli strumenti che usi oggi, e lo configuriamo sul tuo modo di lavorare: non devi cambiare sistemi." },
+        { q: "I miei dati sono al sicuro?", a: "Rispettiamo il GDPR dal primo giorno. I dati possono stare su server UE, i casi delicati passano a una persona e, prima di partire, ti diciamo quali fornitori trattano quali dati e dove." },
+        { q: "In quanto tempo si parte?", a: "Un sistema semplice va online in circa 7 giorni. I progetti su misura richiedono di più, e i tempi li concordiamo con te prima di iniziare." },
+        { q: "Quanto costa?", a: "Voice AI parte da 297 €/mese. Il resto lo preventiviamo dopo una call gratuita di 30 minuti: costruiamo sui tuoi processi, senza pacchetti standard." },
+        { q: "E se non funziona per noi?", a: "Su ogni piano Voice AI puoi chiedere il rimborso nei primi 30 giorni, senza dover dare spiegazioni. Se un progetto su misura ha un costo di setup, te lo rimborsiamo. Il rischio del primo passo lo prendiamo noi." },
+      ],
+    },
     cases: {
       eyebrow: "I risultati dei nostri clienti",
       title: "Business veri. Sistemi veri. Già attivi.",
@@ -116,6 +138,14 @@ export const HOME_V3 = {
       lead: "Calls get answered, inquiries get a reply within minutes, and your team gets hours back. Built around how you work, already running for our clients.",
       cta: "Book a free 30-minute call",
       ctaSecondary: "Explore AI systems",
+      proof: {
+        label: "Real results from our clients",
+        items: [
+          { value: CE.bookings, text: "appointments booked by the AI", who: "Dental clinic · Lisbon", slug: "clinica-santa-maria" },
+          { value: "4 hours", text: "a day back for the team", who: "Consumer association · Lissone", slug: "adifesa" },
+          { value: "0", text: "calls to voicemail in " + CE.months + " months", who: "Dental clinic · Lisbon", slug: "clinica-santa-maria" },
+        ],
+      },
     },
     journey: {
       eyebrow: "A system at work",
@@ -186,6 +216,20 @@ export const HOME_V3 = {
         button: "Find your AI opportunities",
       },
     },
+    faq: {
+      eyebrow: "Before you book",
+      title: "The questions owners ask us first.",
+      items: [
+        { q: "Why not just set up AI ourselves?", a: "You can, but the odds aren't on your side. In MIT NANDA's 2025 report, AI projects built with a specialist partner made it into real use about twice as often as in-house builds (67% against 33%), and employees used them almost twice as much. Building it is the easy part. Fitting it to how your business runs, and keeping it right month after month, is where in-house projects stall." },
+        { q: "We already tried AI and it didn't work. Why would this time be different?", a: "You're not alone: in an S&P Global survey published in 2025, 42% of companies dropped most of their AI projects before they ever went live. Usually the problem isn't the AI, it's the work around it: fitting it to how you already work, testing it on real cases and improving it every month. That's the part we do, and on Voice AI you can still ask for a refund in the first 30 days." },
+        { q: "Will my customers know they're talking to an AI?", a: "Yes. EU rules require it, so the assistant introduces itself as a virtual assistant. It sounds natural, and when someone asks for a person or it can't answer, it passes the call or chat to your team." },
+        { q: "Does it work with the software we already use?", a: "In most cases, yes. It connects to your calendar, your CRM and the tools you run today, and we set it up around how you work, so you don't have to change systems." },
+        { q: "Is our data safe?", a: "We work GDPR-first. Data can be stored on EU servers, sensitive cases go to a person, and before we start we tell you which providers process what, and where." },
+        { q: "How long until it's running?", a: "A simple system goes live in about 7 days. Custom builds take longer, and we agree the timeline with you before anything starts." },
+        { q: "How much does it cost?", a: "Voice AI starts from €297/month. Everything else is quoted after a free 30-minute call, because we build around your processes, not a standard package." },
+        { q: "What if it doesn't work for us?", a: "On every Voice AI plan you can ask for a refund in the first 30 days, no questions asked. Custom projects with a setup fee come with a refund of it. We take the risk of the first step." },
+      ],
+    },
     cases: {
       eyebrow: "Our clients' results",
       title: "Real businesses. Real systems. Already running.",
@@ -209,6 +253,14 @@ export const HOME_V3 = {
       lead: "As chamadas são atendidas, os contactos recebem resposta em poucos minutos e a sua equipa recupera horas. À medida de como trabalha, e já em funcionamento para os nossos clientes.",
       cta: "Agende uma chamada gratuita",
       ctaSecondary: "Conheça os sistemas de IA",
+      proof: {
+        label: "Resultados reais dos nossos clientes",
+        items: [
+          { value: CP.bookings, text: "marcações feitas pela IA", who: "Clínica dentária · Lisboa", slug: "clinica-santa-maria" },
+          { value: "4 horas", text: "por dia devolvidas à equipa", who: "Defesa do consumidor · Lissone", slug: "adifesa" },
+          { value: "0", text: "chamadas no voicemail em " + CP.months + " meses", who: "Clínica dentária · Lisboa", slug: "clinica-santa-maria" },
+        ],
+      },
     },
     journey: {
       eyebrow: "Um sistema em ação",
@@ -278,6 +330,20 @@ export const HOME_V3 = {
         line: "Responda a seis perguntas rápidas e indicamos-lhe os sistemas por onde começar.",
         button: "Descubra as suas oportunidades de IA",
       },
+    },
+    faq: {
+      eyebrow: "Antes de marcar",
+      title: "As primeiras perguntas que os empresários nos fazem.",
+      items: [
+        { q: "Não podemos fazer isto sozinhos, sem uma agência?", a: "Pode, mas as probabilidades não estão do seu lado. No relatório de 2025 do MIT NANDA, os projetos de IA feitos com um parceiro especializado chegaram a ser usados a sério cerca do dobro das vezes face aos feitos internamente (67% contra 33%), e os colaboradores usavam-nos quase o dobro. Construí-la é a parte fácil. Adaptá-la à forma como o seu negócio funciona, e mantê-la afinada mês após mês, é onde os projetos internos param." },
+        { q: "Já experimentámos IA e não resultou. Porque seria diferente desta vez?", a: "Não é caso único: num inquérito da S&P Global publicado em 2025, 42% das empresas abandonaram a maior parte dos seus projetos de IA antes de os porem a funcionar. Normalmente o problema não é a IA, é o trabalho à volta dela: adaptá-la à forma como já trabalha, testá-la em casos reais e melhorá-la todos os meses. É essa a parte que fazemos nós, e na Voice AI pode ainda pedir o reembolso nos primeiros 30 dias." },
+        { q: "Os meus clientes vão saber que estão a falar com uma IA?", a: "Sim. As regras europeias assim o exigem, por isso o assistente apresenta-se como assistente virtual. Tem um tom natural e, quando alguém pede para falar com uma pessoa ou quando não sabe responder, passa a chamada ou a conversa à sua equipa." },
+        { q: "Funciona com o software que já usamos?", a: "Na maioria dos casos, sim. Liga-se à sua agenda, ao seu CRM e às ferramentas que já usa, e configuramo-lo à sua maneira de trabalhar, sem ter de mudar de sistemas." },
+        { q: "Os meus dados estão seguros?", a: "Trabalhamos alinhados com o RGPD desde o início. Os dados podem ficar em servidores na UE, os casos delicados passam para uma pessoa e, antes de começar, dizemos-lhe que fornecedores tratam o quê e onde." },
+        { q: "Em quanto tempo fica a funcionar?", a: "Um sistema simples fica a funcionar em cerca de 7 dias. Os projetos à medida demoram mais, e combinamos consigo o prazo antes de começar." },
+        { q: "Quanto custa?", a: "A Voice AI custa a partir de 297 €/mês. Tudo o resto é orçamentado depois de uma chamada gratuita de 30 minutos, porque construímos sobre os seus processos e não sobre um pacote standard." },
+        { q: "E se não funcionar para nós?", a: "Em todos os planos Voice AI pode pedir o reembolso nos primeiros 30 dias, sem perguntas. Os projetos à medida com custo de configuração preveem o reembolso desse custo. O risco do primeiro passo é nosso." },
+      ],
     },
     cases: {
       eyebrow: "Os resultados dos nossos clientes",

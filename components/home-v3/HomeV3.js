@@ -71,6 +71,21 @@ export function HeroV3() {
             </a>
           </div>
         </div>
+        {/* Tre numeri veri sotto i bottoni (09/12, anteprima): i valori arrivano dai file dei casi studio, aggiornati ogni mese.
+            Fuori da textRef: la zona in cui i punti si attenuano resta quella del titolo e dei bottoni. */}
+        {t.proof ? (
+          <ul className="hv3-proof" aria-label={t.proof.label}>
+            {t.proof.items.map((s) => (
+              <li key={s.text}>
+                <Link className="hv3-proof__it" href={addLangPrefix(`/use-cases/${s.slug}`, locale)}>
+                  <span className="hv3-proof__n font-display">{s.value}</span>
+                  <span className="hv3-proof__t">{s.text}</span>
+                  <span className="hv3-proof__w">{s.who}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        ) : null}
       </div>
     </section>
   );
@@ -185,6 +200,33 @@ export function CasesV3() {
           </article>
         ))}
       </ScrollRow>
+    </section>
+  );
+}
+
+// Le obiezioni dei titolari prima della call (09/12, anteprima). Risposte riprese da /how-we-work e /voice-ai.
+// <details> nativi: niente JavaScript, si aprono anche con la tastiera.
+export function FaqV3() {
+  const locale = localeOf(usePathname());
+  const t = homeCopy(locale).faq;
+  if (!t) return null;
+  return (
+    <section id="faq" className="hv3 hv3-faq">
+      <div className="hv3-head">
+        <span className="hv3-eyebrow">{t.eyebrow}</span>
+        <h2 className="hv3-h2 font-display">{t.title}</h2>
+      </div>
+      <div className="hv3-faq__list">
+        {t.items.map((it) => (
+          <details key={it.q} className="hv3-faq__item">
+            <summary className="hv3-faq__q">
+              <span>{it.q}</span>
+              <span className="hv3-faq__ico" aria-hidden="true" />
+            </summary>
+            <p className="hv3-faq__a">{it.a}</p>
+          </details>
+        ))}
+      </div>
     </section>
   );
 }
