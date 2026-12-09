@@ -140,3 +140,5 @@
 }
 
 .hcb-video{max-width:960px;margin:28px auto 0}
+.hcb-video--hero{width:min(820px,calc(100vw - 40px));margin:20px auto 4px}
+@media (max-width:767px){.hcb-video--hero{width:min(320px,calc(100vw - 40px))}}
