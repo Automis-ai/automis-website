@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { waLink } from "@/lib/guideWa";
 import WaButton from "@/components/guide-catalogo/WaButton";
 import EmailForm from "@/components/guide-catalogo/EmailForm";
+import { CONTATTO_EMAIL } from "@/lib/guideEmailTesti";
 
 const BATCH = 8; // pagine per richiesta di link firmati (il server ne dà al massimo 12)
 const AHEAD = "1400px"; // si chiedono i link quando la pagina è a questa distanza dallo schermo
@@ -112,11 +113,15 @@ export default function Lettore({ guida, next, manifest, initial, via = "" }) {
           <p>
             {next
               ? `Ti consiglio «${next.titolo}».`
-              : "Scrivimi su WhatsApp: ti risponde l’assistente IA di Luca, che passa la mano a lui quando serve."}
+              : via === "mail"
+                ? `Scrivimi a ${CONTATTO_EMAIL}: ti rispondo io.`
+                : "Scrivimi su WhatsApp: ti risponde l’assistente IA di Luca, che passa la mano a lui quando serve."}
           </p>
         </div>
         {next ? (
-          via === "mail" && next.pronta && next.slug ? <EmailForm guida={next} /> : <WaButton guida={next} kind={next.pronta ? "vorrei" : "avvisami"} />
+          via === "mail" && next.slug ? <EmailForm guida={next} avvisami={!next.pronta} /> : <WaButton guida={next} kind={next.pronta ? "vorrei" : "avvisami"} />
+        ) : via === "mail" ? (
+          <a className="btn soft" href={`mailto:${CONTATTO_EMAIL}`}>Scrivimi a {CONTATTO_EMAIL}</a>
         ) : (
           <a className="btn soft" href={question} target="_blank" rel="noopener noreferrer">Scrivimi su WhatsApp</a>
         )}

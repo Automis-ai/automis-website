@@ -6,7 +6,7 @@ import fs from "node:fs";
 import { handleGuideEmail, _resetForTests, ruoloPer, fontePer, nomePulito } from "../lib/guideEmail.js";
 import { handleLeggiPagine, handleLeggiWeb, readerSession, _resetForTests as resetLeggi } from "../lib/guideLeggi.js";
 import { hashEmail, hashPhone, READER_COOKIE } from "../lib/guideGate.js";
-import { CONSENSO_TESTO, parseVia, withVia } from "../lib/guideEmailTesti.js";
+import { CONSENSO_AVVISO_TESTO, CONSENSO_TESTO, parseVia, withVia } from "../lib/guideEmailTesti.js";
 
 const catalog = JSON.parse(fs.readFileSync(new URL("../data/guide-catalogo.json", import.meta.url), "utf8"));
 const g = (code) => catalog.find((x) => x.code === code);
@@ -400,4 +400,63 @@ test("nome: si scrive solo se il contatto non lo ha; spazzatura scartata; senza 
   assert.deepEqual(nomePulito("jean-luc"), { first: "Jean-Luc", last: "" });
   assert.deepEqual(nomePulito("Dr. Bianchi"), { first: "Dr.", last: "Bianchi" });
   assert.deepEqual(nomePulito("McDonald"), { first: "McDonald", last: "" });
+});
+
+// ---- «Avvisami»: guida non ancora uscita, variante ?via=mail ----
+const SOON = catalog.find((x) => !x.pronta);
+const avv = (extra = {}) => base({ code: SOON.code, slug: SOON.slug, avvisami: true, nome: "Piero", ...extra });
+
+test("avvisami su guida non uscita: solo nota + tag avvisa-*, niente trigger, niente guide_ricevute, niente cookie", async () => {
+  const ghl = makeGhl();
+  const r = await run(ghl, avv());
+  assert.equal(r.status, 200);
+  assert.deepEqual(r.body, { ok: true, avvisato: true });
+  assert.equal(r.headers.get("set-cookie"), null);
+  const c = ghl.contacts.get("mario.rossi@example.it");
+  assert.deepEqual([...c.tags].sort(), ["avvisa-email", `avvisa-${SOON.code.toLowerCase()}`, "consenso-email"].sort());
+  assert.ok(!c.tags.has("via-email") && !c.tags.has("guida_email_richiesta"));
+  assert.equal(c.notes.length, 1);
+  assert.ok(c.notes[0].includes(CONSENSO_AVVISO_TESTO) && c.notes[0].includes(`Guida: ${SOON.code}`));
+  assert.equal(c.firstName, "Piero");
+  assert.deepEqual(c.customFields, {}); // nessun campo guida scritto
+  assert.ok(!ghl.writes().some((l) => String(l.url).includes("/tags") && l.method === "DELETE"));
+});
+
+test("avvisami: stessa guida due volte non rifà la nota né i tag", async () => {
+  const ghl = makeGhl();
+  await run(ghl, avv());
+  await run(ghl, avv());
+  assert.equal(ghl.contacts.get("mario.rossi@example.it").notes.length, 1);
+});
+
+test("avvisami senza spunta: 400 consent_required e nessuna chiamata a GHL", async () => {
+  const ghl = makeGhl();
+  const r = await run(ghl, avv({ consenso: false }));
+  assert.equal(r.status, 400);
+  assert.deepEqual(r.body, { error: "consent_required" });
+  assert.equal(ghl.log.length, 0);
+});
+
+test("avvisami su una guida già uscita, o guida non uscita senza avvisami: 400 invalid_guide", async () => {
+  for (const payload of [avv({ code: "R2", slug: R2.slug }), base({ code: SOON.code, slug: SOON.slug })]) {
+    const ghl = makeGhl();
+    const r = await run(ghl, payload);
+    assert.equal(r.status, 400);
+    assert.deepEqual(r.body, { error: "invalid_guide" });
+    assert.equal(ghl.log.length, 0);
+  }
+});
+
+test("avvisami: la nota che non si scrive dà 502 e nessun tag", async () => {
+  const ghl = makeGhl({ failNote: true });
+  const r = await run(ghl, avv());
+  assert.equal(r.status, 502);
+  assert.equal(ghl.contacts.get("mario.rossi@example.it").tags.size, 0);
+});
+
+test("avvisami: il campo trappola risponde ok senza toccare GHL", async () => {
+  const ghl = makeGhl();
+  const r = await run(ghl, avv({ company: "bot" }));
+  assert.deepEqual(r.body, { ok: true, avvisato: true });
+  assert.equal(ghl.log.length, 0);
 });

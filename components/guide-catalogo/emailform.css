@@ -14,6 +14,7 @@
 :is(#gd,#gl) .ef-trap{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 :is(#gd,#gl) .ef .btn{width:100%;min-height:52px}
 :is(#gd,#gl) .ef .btn:disabled{opacity:.7;cursor:default}
+:is(#gd,#gl) .ef-ok{margin:0;font-size:15px;color:var(--soft,#B4C2FF)}
 :is(#gd,#gl) .ef-err{margin:0;font-size:14px;color:#ff9b9b}
 :is(#gd,#gl) .ef-err a{color:#fff;text-underline-offset:3px}
 :is(#gd,#gl) .ef-note{margin:0;font-size:12.5px;line-height:1.45;color:var(--faint,rgba(180,194,255,.68))}

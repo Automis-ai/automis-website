@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import "./catalogo.css";
 import GuideCard, { DOOR } from "./GuideCard";
 import WaButton from "./WaButton";
+import AvvisaMail from "./AvvisaMail";
 import EmailForm from "./EmailForm";
 import HeroAnimation from "./HeroAnimation";
 import VisitaBeacon from "./VisitaBeacon";
@@ -144,7 +145,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
         {soon.length ? (
           <section className="soon" id="in-arrivo" aria-labelledby="gd-soon">
             <h2 id="gd-soon">In arrivo</h2>
-            <p className="sub">Non sono ancora uscite. Scrivimi e ti avviso.</p>
+            <p className="sub">{mail ? "Non sono ancora uscite. Lascia la tua email e ti avviso." : "Non sono ancora uscite. Scrivimi e ti avviso."}</p>
             <ul>
               {soon.map((g) => (
                 <li key={g.code} id={`g-${g.code}`}>
@@ -152,7 +153,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
                     <span className="k">{DOOR[g.porta]}</span>
                     <span className="t">{g.titolo}</span>
                   </div>
-                  <WaButton guida={g} source={source} rif={rif} kind="avvisami" variant="wa sm" />
+                  {mail ? <AvvisaMail guida={g} source={source} rif={rif} target={target} /> : <WaButton guida={g} source={source} rif={rif} kind="avvisami" variant="wa sm" />}
                 </li>
               ))}
             </ul>
@@ -171,7 +172,7 @@ export default function GuideCatalog({ guide, source = "", rif = "", focusCode =
           </section>
         ) : null}
 
-        {mail && (featured || !soon.length) ? null : (
+        {mail ? null : (
         <p className="note">
           Su WhatsApp ti risponde l’assistente IA di Luca, che passa la mano a lui quando serve. Usiamo il tuo numero e i tuoi messaggi solo per mandarti la guida e risponderti.{" "}
           <a href="/it/privacy-policy#whatsapp">Come usiamo i tuoi dati: informativa privacy</a>.
