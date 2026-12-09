@@ -67,6 +67,7 @@ const STATIC_PATHS = [
   "/use-cases/adifesa",
   "/blog",
   "/blog/ai-document-processing-for-accountants",
+  "/blog/best-ai-tools-for-accountants",
   "/blog/ai-document-processing-for-law-firms",
   "/blog/ai-company-brain-for-law-firms",
   "/blog/ai-company-brain-for-real-estate-agencies",
