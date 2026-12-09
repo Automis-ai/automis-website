@@ -339,6 +339,7 @@ test("seconda guida con lo stesso cookie (stessa email): i codici si sommano; al
 test("parseVia e withVia", () => {
   assert.equal(parseVia("mail"), "mail");
   assert.equal(parseVia("MAIL"), "mail");
+  assert.equal(parseVia("email"), "mail");
   assert.equal(parseVia(["mail", "x"]), "mail");
   for (const v of [undefined, "", "wa", "mail2", "<x>"]) assert.equal(parseVia(v), "");
   assert.equal(withVia("/it/guide", "mail"), "/it/guide?via=mail");
