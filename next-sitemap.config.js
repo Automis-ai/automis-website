@@ -163,6 +163,7 @@ const STATIC_PATHS = [
   "/it/blog/lead-ads-facebook-centro-estetico",
   "/it/blog/ia-privata-documenti-agenzia-immobiliare",
   "/it/blog/da-dove-iniziare-automazione-ia-studio-commercialista",
+  "/it/blog/intelligenza-artificiale-per-avvocati-strumenti",
   "/it/contact",
   "/it/privacy-policy",
   "/it/terms-of-service",
