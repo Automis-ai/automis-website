@@ -852,6 +852,45 @@ body.blog-article-page .automis-en {
 }
 .blog-toc2 .is-active .toc2-num { color: #2f7ed8; }
 
+/* ── Google favorites (sidebar on desktop, above the CTA on mobile) ── */
+.blog-fav {
+  padding: 1.1rem 1.1rem 1.15rem;
+  background: #ffffff;
+  border: 1px solid #e6e9ee;
+  border-radius: 14px;
+}
+.blog-fav--aside { margin-top: 2rem; }
+.blog-fav--inline { display: none; margin-top: 3rem; }
+.blog-fav-text {
+  color: #4b5563;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0 0 0.85rem;
+}
+.blog-fav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid #d5dbe3;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #16202c;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.15s, color 0.15s;
+}
+.blog-fav-btn:hover { border-color: #2f7ed8; color: #2f7ed8; }
+.blog-fav-btn i { color: #2f7ed8; }
+/* short laptop screens: a long sticky TOC + card would overflow the viewport,
+   so the card moves above the CTA instead. */
+@media (min-width: 1025px) and (max-height: 760px) {
+  .blog-fav--aside { display: none; }
+  .blog-fav--inline { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .blog-fav--inline .blog-fav-text { margin: 0; flex: 1 1 260px; font-size: 0.9rem; }
+}
+
 /* ── FAQ (light) ── */
 .blog-faq { margin-top: 3.5rem; }
 .blog-faq h2 {
@@ -932,6 +971,14 @@ body.blog-article-page .automis-en {
      (table/image) blows the column past the viewport, then overflow:clip cuts it. */
   .blog-body-inner { grid-template-columns: minmax(0, 1fr); gap: 0; }
   .blog-body-aside { display: none; }
+  .blog-fav--inline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .blog-fav--inline .blog-fav-text { margin: 0; flex: 1 1 260px; font-size: 0.9rem; }
 }
 /* comparison tables scroll horizontally within the reading column when narrow,
    with a min-width so the columns stay readable instead of crushing on mobile */

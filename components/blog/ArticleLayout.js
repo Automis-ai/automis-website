@@ -30,6 +30,28 @@ const BOOKING_URL = {
 /** Contact page path per locale. */
 const CONTACT_PATH = { en: "/contact", it: "/it/contact", pt: "/pt/contact" };
 
+/**
+ * Google "Favorites": readers who add automis.ai see our articles more often in
+ * Top Stories, AI Overviews and AI Mode. Deeplink, not Google's publisher.js:
+ * no third-party script on every post, same flow for the reader.
+ * https://developers.google.com/search/docs/appearance/preferred-sources
+ */
+const FAVORITES_URL = "https://www.google.com/preferences/favorites?q=automis.ai";
+const FAVORITES_COPY = {
+  en: {
+    text: "Add Automis to your Google favorites and our articles show up more often when you search.",
+    button: "Add to favorites",
+  },
+  it: {
+    text: "Aggiungi Automis ai preferiti di Google e i nostri articoli ti compariranno più spesso quando cerchi.",
+    button: "Aggiungi ai preferiti",
+  },
+  pt: {
+    text: "Adicione a Automis aos favoritos do Google e os nossos artigos aparecerão com mais frequência nas suas pesquisas.",
+    button: "Adicionar aos favoritos",
+  },
+};
+
 /** Intl locale used to format the publish date. */
 const DATE_LOCALE = { en: "en-US", it: "it-IT", pt: "pt-PT" };
 
@@ -176,6 +198,22 @@ export default function ArticleLayout({
     </div>
   );
 
+  const favCopy = FAVORITES_COPY[locale] || FAVORITES_COPY.en;
+  const favorites = (variant) => (
+    <div className={`blog-fav blog-fav--${variant}`}>
+      <p className="blog-fav-text">{favCopy.text}</p>
+      <a
+        className="blog-fav-btn"
+        href={FAVORITES_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <i className="fab fa-google" aria-hidden="true" />
+        {favCopy.button}
+      </a>
+    </div>
+  );
+
   return (
     <div className="blog-light">
       <script
@@ -231,6 +269,7 @@ export default function ArticleLayout({
         <div className="blog-body-inner">
           <aside className="blog-body-aside">
             <BlogToc toc={toc} label={labels.toc} />
+            {favorites("aside")}
           </aside>
 
           <div className="blog-body-main">
@@ -302,6 +341,9 @@ export default function ArticleLayout({
                 ))}
               </div>
             )}
+
+            {/* Google favorites: mobile/tablet only (desktop has it in the sidebar) */}
+            {favorites("inline")}
 
             {/* CTA (contained brand card) */}
             <div className="blog-cta">
