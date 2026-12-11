@@ -24,7 +24,7 @@ export const FA = {
     },
     trust: ["Gratis", "Solo dati pubblici", "9 pagine via email"],
     form: {
-      site: "Sito o scheda Google Maps",
+      site: "Sito, Google Maps o link social",
       sitePh: "iltuosito.it, Maps o social",
       name: "Nome",
       namePh: "Il tuo nome",
@@ -72,7 +72,7 @@ export const FA = {
       eyebrow: "Come funziona",
       title: "Ti serve solo un minuto",
       steps: [
-        { t: "Incolli il link", p: "Del sito o della scheda Google Maps, poi lasci nome ed email." },
+        { t: "Incolli il link", p: "Del sito, di Google Maps o di un tuo profilo social, poi lasci nome ed email." },
         { t: "Controlliamo i dati pubblici", p: "La scheda Google, le recensioni, cosa rispondono ChatGPT e le altre IA, i social, le inserzioni e il sito. Non entriamo nei tuoi account." },
         { t: "Ricevi l'audit per email", p: "Di solito entro 30 minuti: 9 pagine con i tuoi numeri, le priorità e un piano a 90 giorni. Se vuoi, poi ne parliamo in una call di 20 minuti." },
       ],
@@ -161,7 +161,7 @@ export const FA = {
     },
     trust: ["Free", "Public data only", "9 pages by email"],
     form: {
-      site: "Website or Google Maps listing",
+      site: "Website, Google Maps or social link",
       sitePh: "yoursite.com, Maps or social",
       name: "Name",
       namePh: "Your name",
@@ -209,7 +209,7 @@ export const FA = {
       eyebrow: "How it works",
       title: "It takes you a minute",
       steps: [
-        { t: "Paste the link", p: "To your website or Google Maps listing, then add your name and email." },
+        { t: "Paste the link", p: "To your website, Google Maps or a social profile, then add your name and email." },
         { t: "We check the public data", p: "Your Google listing, reviews, what ChatGPT and other AIs say, social accounts, ads and website. We never log into your accounts." },
         { t: "The audit lands in your inbox", p: "Usually within 30 minutes: 9 pages with your numbers, priorities and a 90-day plan. If you like, we go through it on a 20-minute call." },
       ],
@@ -298,7 +298,7 @@ export const FA = {
     },
     trust: ["Grátis", "Só dados públicos", "9 páginas por email"],
     form: {
-      site: "Site ou ficha no Google Maps",
+      site: "Site, Google Maps ou rede social",
       sitePh: "Site, Maps ou rede social",
       name: "Nome",
       namePh: "O seu nome",
@@ -346,7 +346,7 @@ export const FA = {
       eyebrow: "Como funciona",
       title: "Da sua parte, basta um minuto",
       steps: [
-        { t: "Cole o link", p: "Do seu site ou da ficha no Google Maps, e deixe o nome e o email." },
+        { t: "Cole o link", p: "Do seu site, do Google Maps ou de uma rede social, e deixe o nome e o email." },
         { t: "Analisamos os dados públicos", p: "A ficha no Google, as avaliações, o que dizem o ChatGPT e outras IA, as redes sociais, os anúncios e o site. Nunca entramos nas suas contas." },
         { t: "Recebe a auditoria por email", p: "Normalmente em menos de 30 minutos: 9 páginas com os seus números, as prioridades e um plano a 90 dias. Se quiser, analisamo-la juntos numa chamada de 20 minutos." },
       ],
