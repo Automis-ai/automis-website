@@ -25,7 +25,7 @@ export const FA = {
     trust: ["Gratis", "Solo dati pubblici", "9 pagine via email"],
     form: {
       site: "Sito o scheda Google Maps",
-      sitePh: "iltuosito.it o link di Maps",
+      sitePh: "iltuosito.it, link di Maps o pagina social",
       name: "Nome",
       namePh: "Il tuo nome",
       email: "Email",
@@ -162,7 +162,7 @@ export const FA = {
     trust: ["Free", "Public data only", "9 pages by email"],
     form: {
       site: "Website or Google Maps listing",
-      sitePh: "yourwebsite.com or Maps link",
+      sitePh: "yourwebsite.com, Maps link or social page",
       name: "Name",
       namePh: "Your name",
       email: "Email",
@@ -299,7 +299,7 @@ export const FA = {
     trust: ["Grátis", "Só dados públicos", "9 páginas por email"],
     form: {
       site: "Site ou ficha no Google Maps",
-      sitePh: "oseusite.pt ou link do Maps",
+      sitePh: "oseusite.pt, link do Maps ou de uma rede social",
       name: "Nome",
       namePh: "O seu nome",
       email: "Email",
