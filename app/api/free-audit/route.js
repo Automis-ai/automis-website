@@ -68,13 +68,7 @@ function parseSite(raw) {
   if (!/^[a-z]{2,}$/.test(labels[labels.length - 1])) return null;
   if (["localhost", "local", "internal"].includes(labels[labels.length - 1])) return null;
   if (labels.some((l) => !l || l.startsWith("-") || l.endsWith("-"))) return null;
-  const bare = host.replace(/^(www|m)\./, "");
-  // Profilo Instagram/Facebook: la chiave dei doppioni include il profilo, non solo il dominio (audit online, 11/12).
-  if (bare === "instagram.com" || bare === "facebook.com") {
-    const handle = (rest.slice(authority.length).split(/[?#]/)[0].split("/").filter(Boolean)[0] || "").toLowerCase();
-    return { norm: handle ? `${bare}/${handle}` : bare };
-  }
-  return { norm: bare };
+  return { norm: host.replace(/^www\./, "") };
 }
 
 // IP del visitatore: lo trasforma in impronta (sha256 + sale) la funzione su Supabase, qui non si salva.
