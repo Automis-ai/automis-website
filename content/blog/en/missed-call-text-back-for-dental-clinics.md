@@ -108,7 +108,7 @@ You need four things, and none of them is technical:
 - A short list of rules: which requests get a booking offer, which get a human callback, and what happens with emergencies or symptoms the assistant should not triage.
 - A message in your own tone, and a consent line that fits where you operate. Rules on messaging differ across the UK and EU, so have your data protection lead or adviser look at the wording, and keep the text strictly about the caller's enquiry with an easy opt-out.
 
-If you want a second pair of eyes on where the biggest leak is, the [jumpstart audit](/jumpstart-audit) looks at how calls, bookings and no-shows move through your clinic today and starts with the one automation that matters most.
+If you want a second pair of eyes on where the biggest leak is, the [free AI audit](/free-ai-audit) looks at your listing, search visibility, social and website and ranks the 3 priorities to fix first.
 
 ## Does this work in a real dental clinic?
 
@@ -120,4 +120,4 @@ I will not quote results I have not got in front of me. What I will say is that 
 
 For a small practice, my read is that it is worth it whenever you miss more than a handful of booking calls a week, because a flat fee from EUR 297 per month is covered by recovering a small number of new patients. It is not worth much if your phone is already answered nearly every time.
 
-So do the test before you buy anything. Count last fortnight's unanswered calls, estimate how many were real booking enquiries, and put the numbers through the [missed-call revenue calculator](/tools/missed-call-revenue-calculator). If the monthly loss is clearly above the fee, the decision is easy. If you would like us to run it against your real call pattern, book the [jumpstart audit](/jumpstart-audit) and we will size the first automation with you.
+So do the test before you buy anything. Count last fortnight's unanswered calls, estimate how many were real booking enquiries, and put the numbers through the [missed-call revenue calculator](/tools/missed-call-revenue-calculator). If the monthly loss is clearly above the fee, the decision is easy. If you would like us to run it against your real call pattern, get the [free AI audit](/free-ai-audit) and we can go through the numbers together on an optional 20-minute call.

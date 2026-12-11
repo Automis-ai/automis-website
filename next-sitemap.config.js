@@ -61,7 +61,7 @@ const STATIC_PATHS = [
   "/about",
   "/ai-automations",
   "/voice-ai",
-  "/jumpstart-audit",
+  "/free-ai-audit",
   "/use-cases",
   "/use-cases/clinica-santa-maria",
   "/use-cases/adifesa",
@@ -130,7 +130,7 @@ const STATIC_PATHS = [
   "/it/intelligenza-artificiale-per-grossisti",
   "/it/intelligenza-artificiale-per-logistica",
   "/it/voice-ai",
-  "/it/jumpstart-audit",
+  "/it/audit-ia-gratuito",
   "/it/use-cases",
   "/it/use-cases/clinica-santa-maria",
   "/it/use-cases/adifesa",
@@ -184,7 +184,7 @@ const STATIC_PATHS = [
   "/pt/about",
   "/pt/ai-automations",
   "/pt/voice-ai",
-  "/pt/jumpstart-audit",
+  "/pt/auditoria-ia-gratuita",
   "/pt/use-cases",
   "/pt/use-cases/clinica-santa-maria",
   "/pt/use-cases/adifesa",
@@ -286,7 +286,7 @@ module.exports = {
   // never added to the lists above; the exclude list is a second safety net for any
   // that discovery might one day surface.
   exclude: [
-    "/consultation", // 302 -> /jumpstart-audit
+    "/consultation", // 307 -> /free-ai-audit
     "/ita", // 302 -> /it; the real page lives on voice.automis.ai
     "/en", "/fr", "/de", "/es", // Voice-AI landers, noindex (prospect-only)
     // NB: /pt is NO LONGER excluded — on automis.ai it is the European-Portuguese

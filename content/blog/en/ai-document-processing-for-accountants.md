@@ -115,4 +115,4 @@ A simple rollout checklist keeps it honest:
 - Track the hours saved for a month against your real volume.
 - Only widen to more clients and document types once the numbers hold.
 
-If you would rather see this mapped to your own document pile than read another generic estimate, a free [Jumpstart Audit](/jumpstart-audit) is the place to begin. We look at what your firm actually receives, where the time goes, and whether a private processing pipeline is worth building for you. The audit costs nothing, plans start from EUR 297 per month, and the documents stay yours throughout.
+If you would rather see this mapped to your own document pile than read another generic estimate, the [free AI audit](/free-ai-audit) is the place to begin. It checks your firm's public footprint and sends a 9-page PDF with the 3 priorities to fix first, and the optional 20-minute call is where you can ask whether a private processing pipeline is worth building for you. The audit costs nothing, plans start from EUR 297 per month, and the documents stay yours throughout.

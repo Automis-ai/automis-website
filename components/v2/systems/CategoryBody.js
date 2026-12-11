@@ -15,7 +15,7 @@ import { pageClass } from "@/components/v2/ui/toneClass";
 import { getCopy } from "@/components/v2/copy/getCopy";
 import { getRegion, usCopy } from "@/lib/region";
 import { CASES } from "@/components/use-cases/cases";
-import { addLangPrefix } from "@/lib/locales";
+import { addLangPrefix, FINDER_HREF } from "@/lib/locales";
 import { NetGrid, NetCell } from "@/components/v2/wow/fx/NetGrid";
 import Rail, { RailCell } from "@/components/v2/wow/fx/Rail";
 import SystemTile from "./SystemTile";
@@ -307,7 +307,7 @@ export default function CategoryBody({ locale, slug, tono }) {
       ) : null}
 
       {itV3 && slug === "sales" && c.finder ? (
-        <SalesExtrasV3 finder={c.finder} start={c.start} finderHref={`${addLangPrefix("/", L)}#opportunity-finder`} />
+        <SalesExtrasV3 finder={c.finder} start={c.start} finderHref={FINDER_HREF[L] || FINDER_HREF.en} />
       ) : null}
 
       <FaqSection title={c.faq.title} items={c.faq.items} jsonLdItems={baseC.faq.items} tone="dark" />

@@ -93,7 +93,7 @@ The pattern is clear. Voicemail feels free because the loss never lands as a cos
 
 ## How do I set up missed call text-back without a tech headache?
 
-You set it up by connecting the automation to your existing agency number and your booking calendar or valuation form, and the fastest way there is a [jumpstart audit](/jumpstart-audit). Rather than sell you a package, the audit looks at how calls, viewings, and valuations flow through your agency today, finds the biggest leak, and launches the first automation on your live line so you can judge the return before scaling.
+You set it up by connecting the automation to your existing agency number and your booking calendar or valuation form, and a good place to start is the [free AI audit](/free-ai-audit). Rather than sell you a package, it looks at your Google Maps listing, search visibility, social and website from public data, and shows you the 3 priorities to fix first before you scale.
 
 A short checklist of what a clean setup needs:
 
@@ -118,4 +118,4 @@ The agencies that feel it most are the ones with agents out of the office all da
 
 For a business that lives on commissions, the answer is almost always yes, because a single rescued deal dwarfs the cost of the plan. If saving one seller call a quarter already pays for a year of automation, the maths is not close. Automis plans start from EUR 297 per month as a flat fee, so a heavy launch weekend costs the same as a slow Monday, and the cost never climbs just because your listings perform well.
 
-The honest test is not "can I afford the monthly fee." It is "how many viewings and listings am I losing to a ringing phone, and what is each one worth." Run your call volume through the [missed-call revenue calculator](/tools/missed-call-revenue-calculator), compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your own agency, book a [jumpstart audit](/jumpstart-audit) and the Automis team will size the first automation against your real numbers instead of a generic range.
+The honest test is not "can I afford the monthly fee." It is "how many viewings and listings am I losing to a ringing phone, and what is each one worth." Run your call volume through the [missed-call revenue calculator](/tools/missed-call-revenue-calculator), compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your own agency, get the [free AI audit](/free-ai-audit) and the Automis team will show you the numbers and the 3 priorities to fix first instead of a generic range.

@@ -22,39 +22,39 @@ secondary_keywords:
   - "ai automation pricing for dentists"
 faqs:
   - question: "How much does AI automation cost for a dental clinic?"
-    answer: "AI automation for a dental clinic starts from EUR 297 per month with Automis, billed as a flat monthly fee rather than per call or per minute. Most clinics begin with a jumpstart audit at that price, which maps and automates the highest-value workflow first: usually missed calls and bookings."
-  - question: "What does the jumpstart audit include?"
-    answer: "The jumpstart audit reviews how calls, bookings, and reminders flow through your clinic today, then builds and launches the first automation on a live line. You get a concrete plan and a working system, not a slideshow, so you can judge the return before scaling to more workflows."
+    answer: "AI automation for a dental clinic starts from EUR 297 per month with Automis, billed as a flat monthly fee rather than per call or per minute. Most clinics start with a free AI audit, then automate the highest-value workflow first: usually missed calls and bookings."
+  - question: "What does the free AI audit include?"
+    answer: "The free AI audit checks your Google Maps listing and reviews against local competitors, whether ChatGPT, Perplexity, Gemini and Google's AI name your clinic, your search visibility, your social profiles and ads, and how your website loads on a phone. It uses public data only and arrives by email as a 9-page PDF with the numbers, the 3 priorities to fix first and a 90-day plan."
   - question: "Is AI automation cheaper than hiring more front-desk staff?"
     answer: "For most clinics, yes. A flat plan from EUR 297 per month answers calls around the clock, books appointments, and chases no-shows without holiday cover, sick days, or turnover. It does not replace your team; it removes the phone and admin load so they can look after patients in the chair."
   - question: "What gets automated first in a dental clinic?"
     answer: "The missed-call and booking workflow almost always comes first, because unanswered calls are the biggest silent leak in a dental practice. No-show reminders usually follow. Starting with one high-value workflow keeps the cost low and lets you measure the result before expanding."
 ---
 
-AI automation for a dental clinic starts from EUR 297 per month with Automis, charged as a flat monthly fee rather than per call or per minute. Most clinics begin with a [jumpstart audit](/jumpstart-audit) at that price, which maps how calls, bookings, and reminders move through the practice today and then automates the single highest-value workflow first, usually the missed calls that are quietly costing you appointments. The real question is not the sticker price. It is how many patients you already lose to voicemail and no-shows, and what buying those back is worth. This guide breaks down the cost, what gets automated first, and how to size your own number.
+AI automation for a dental clinic starts from EUR 297 per month with Automis, charged as a flat monthly fee rather than per call or per minute. Most clinics start with the [free AI audit](/free-ai-audit), which shows where the practice loses enquiries, and then automate the single highest-value workflow first, usually the missed calls that are quietly costing you appointments. The real question is not the sticker price. It is how many patients you already lose to voicemail and no-shows, and what buying those back is worth. This guide breaks down the cost, what gets automated first, and how to size your own number.
 
 ## How much does AI automation cost for a dental clinic?
 
 AI automation for a dental clinic starts from EUR 297 per month, and that is a flat, predictable fee rather than a meter that spikes when your phone gets busy. You are not billed per call or per minute, so a heavy Monday morning or a post-campaign rush costs you the same as a quiet afternoon. For a practice that lives on booked chairs, predictable pricing matters as much as the headline figure, because your phone traffic is lumpy and per-minute vendors profit exactly when your patients are waiting on hold.
 
-The reason clinics start at this price rather than commissioning a big custom build is that automation works best one workflow at a time. You do not need to automate everything on day one. You need to automate the thing that is losing you the most money first, prove it pays, then decide what comes next. That is what the from-297-EUR jumpstart audit is built to do.
+The reason clinics start at this price rather than commissioning a big custom build is that automation works best one workflow at a time. You do not need to automate everything on day one. You need to automate the thing that is losing you the most money first, prove it pays, then decide what comes next. That is what the free AI audit helps you decide.
 
 ### Why the price is a starting point, not a ceiling
 
 The 297 EUR figure is where a focused clinic deployment begins, not a cap on what is possible. A single-line practice that wants its missed calls answered and its bookings synced sits comfortably at the entry price. A busier multi-site group that wants voice, WhatsApp reminders, and no-show recovery all running together will sit higher, because the agent is doing more work across more lines. The pricing tracks the scope of the job, not hidden usage.
 
-## What does the jumpstart audit actually cover?
+## What does the free AI audit actually cover?
 
-The jumpstart audit maps your current call, booking, and reminder flow, then builds and launches the first automation on a live line so you can judge the return before scaling. It is deliberately not a slide deck. You come out of it with a working system on your real phone number, plus a clear picture of which workflow to automate next and roughly what it is worth.
+The free AI audit looks at your practice from the outside, using public data only: no access to your accounts and no passwords. It arrives by email as a 9-page PDF with the numbers, the 3 priorities to fix first and a 90-day plan, and you can add an optional 20-minute call to go through it.
 
 Here is what the audit looks at in a typical dental practice:
 
-- Where calls go when the front desk is on another line, at lunch, or closed for the day, and how many of those become voicemail.
-- How new patients currently book, and where the booking breaks down between the call and a confirmed slot in the calendar.
-- How appointment reminders are sent today, and what your no-show rate looks like as a result.
-- Which of these leaks is largest in euros, so the first automation targets money rather than novelty.
+- Your Google Maps listing and reviews, compared with local competitors.
+- Whether ChatGPT, Perplexity, Gemini and Google's AI name you when people ask.
+- Your Google search visibility, your Instagram and Facebook presence and any active ads.
+- How fast your website loads on a phone, and what a visitor finds: tap-to-call, form, WhatsApp, chat, booking.
 
-That last point is the whole idea. Rather than sell you a package, the audit finds the single most expensive gap in your patient flow and closes it first. For a wider view of how to think about sequencing this, the guide on [where to start with AI automation](/blog/where-to-start-with-ai-automation) walks through the same logic for other business types.
+That last point is the whole idea. Rather than guess, you get the numbers and the 3 priorities to fix first, so you start with the biggest gap in your patient flow. For a wider view of how to think about sequencing this, the guide on [where to start with AI automation](/blog/where-to-start-with-ai-automation) walks through the same logic for other business types.
 
 ## What gets automated first in a dental clinic?
 
@@ -117,4 +117,4 @@ The clinics that feel it most are the ones with lumpy phone traffic and high-val
 
 For a clinic that lives on booked chairs, the answer is almost always yes, because the maths turns on missed calls and empty slots, not on the sticker price. If a single recovered booking a week already covers a large share of the monthly plan, the plan pays for itself quickly and everything above that line is upside.
 
-The honest test is not "can I afford EUR 297 a month." It is "how many patients am I losing to voicemail and no-shows, and what is each one worth." Run the two calculators, compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your specific call volume and setup, book a [jumpstart audit](/jumpstart-audit) and the Automis team will size the first automation against your real numbers rather than a generic range.
+The honest test is not "can I afford EUR 297 a month." It is "how many patients am I losing to voicemail and no-shows, and what is each one worth." Run the two calculators, compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your specific call volume and setup, get the [free AI audit](/free-ai-audit) and the Automis team will show you the numbers and the 3 priorities to fix first rather than a generic range.

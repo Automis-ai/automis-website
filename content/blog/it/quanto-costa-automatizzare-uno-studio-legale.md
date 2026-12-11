@@ -24,16 +24,16 @@ faqs:
   - question: "Quanto costa automatizzare uno studio legale?"
     answer: "Un primo processo gestito parte da 297€ al mese, cifra fissa e prevedibile. Non paghi un grande progetto software iniziale, ma un servizio che segue un singolo flusso di lavoro (per esempio la gestione delle chiamate o la ricerca nei documenti) e cresce solo quando serve."
   - question: "Serve un budget iniziale grosso per iniziare?"
-    answer: "No. L'approccio sensato è partire da un audit mirato e da un solo processo, non da una piattaforma completa. Così spendi 297€ al mese su qualcosa che porta risultato subito, invece di investire migliaia di euro in un software che poi lo studio deve imparare e mantenere."
+    answer: "No. L'approccio sensato è partire da una prima call mirata e da un solo processo, non da una piattaforma completa. Così spendi 297€ al mese su qualcosa che porta risultato subito, invece di investire migliaia di euro in un software che poi lo studio deve imparare e mantenere."
   - question: "Cosa conviene automatizzare per primo in uno studio legale?"
-    answer: "Di solito la gestione delle chiamate perse e la ricerca nei documenti. Sono le due attività che rubano più tempo a te e ai collaboratori e dove il ritorno si vede in poche settimane. L'audit iniziale serve proprio a scegliere il punto di partenza con il rapporto costo-beneficio migliore."
+    answer: "Di solito la gestione delle chiamate perse e la ricerca nei documenti. Sono le due attività che rubano più tempo a te e ai collaboratori e dove il ritorno si vede in poche settimane. La prima call serve proprio a scegliere il punto di partenza con il rapporto costo-beneficio migliore."
   - question: "I dati e il segreto professionale restano al sicuro?"
     answer: "Sì, se scegli un'IA privata addestrata solo sui documenti del tuo studio. Questa risponde soltanto a chi lavora dentro lo studio e non usa i dati per addestrare modelli di terzi. È l'unico approccio compatibile con il segreto professionale."
   - question: "Dopo quanto tempo rientro della spesa?"
     answer: "Dipende dal processo, ma il conto è semplice: confronti i 297€ al mese con le ore che il tuo team perde ogni settimana in attività ripetitive. Se recuperi anche solo due o tre ore a settimana, o una pratica persa per una chiamata senza risposta, la spesa rientra in fretta."
 ---
 
-Automatizzare uno studio legale parte da circa 297€ al mese per singolo processo, non da un grande progetto software da decine di migliaia di euro. Il primo passo non è comprare una piattaforma completa, ma fare un audit mirato che dice quale attività conviene affidare per prima all'automazione e quanto costa davvero. In pratica scegli un flusso di lavoro (le chiamate, i documenti, i promemoria), lo affidi a un servizio gestito con una cifra fissa, e lo estendi solo quando il risultato è chiaro. Se vuoi capire da dove cominciare senza sprechi, il modo più veloce è un [audit iniziale che stima costi e priorità concrete](/it/jumpstart-audit) sul tuo studio specifico.
+Automatizzare uno studio legale parte da circa 297€ al mese per singolo processo, non da un grande progetto software da decine di migliaia di euro. Il primo passo non è comprare una piattaforma completa, ma fare una prima call mirata che dice quale attività conviene affidare per prima all'automazione e quanto costa davvero. In pratica scegli un flusso di lavoro (le chiamate, i documenti, i promemoria), lo affidi a un servizio gestito con una cifra fissa, e lo estendi solo quando il risultato è chiaro. Se vuoi capire da dove cominciare senza sprechi, il modo più veloce è un [audit IA gratuito che ti dà numeri e priorità concrete](/it/audit-ia-gratuito) sul tuo studio specifico.
 
 ## Quanto costa davvero automatizzare uno studio legale?
 
@@ -45,7 +45,7 @@ Il conto ha senso solo se lo confronti con la cosa giusta. Non stai spendendo 29
 
 Conviene iniziare da un solo processo, quello con il rapporto costo-beneficio migliore, non da una piattaforma che rifà tutto lo studio in una volta. Il grande progetto "digitalizziamo tutto" è esattamente ciò che fa saltare i budget e blocca le persone, perché costringe lo studio a imparare dieci cose insieme mentre continua a lavorare.
 
-L'audit iniziale serve a questo: guarda come funziona davvero il tuo studio e ti dice dove il tempo si perde di più. Per la maggior parte degli studi legali i due candidati sono la gestione delle chiamate e la ricerca nei documenti. Le chiamate perse sono pratiche che non entrano mai; i documenti sparsi tra cartelle e faldoni sono ore che spariscono ogni settimana. Partire da uno di questi due significa vedere il ritorno in poche settimane, non in un anno.
+La prima call serve a questo: guarda come funziona davvero il tuo studio e ti dice dove il tempo si perde di più. Per la maggior parte degli studi legali i due candidati sono la gestione delle chiamate e la ricerca nei documenti. Le chiamate perse sono pratiche che non entrano mai; i documenti sparsi tra cartelle e faldoni sono ore che spariscono ogni settimana. Partire da uno di questi due significa vedere il ritorno in poche settimane, non in un anno.
 
 Un errore comune è comprare lo strumento prima di aver capito il problema. L'ordine giusto è l'opposto: prima il processo che fa più male, poi la cifra per risolverlo, e solo dopo il resto.
 
@@ -64,7 +64,7 @@ La tabella non serve a farti sommare tutte le righe. Serve al contrario: a scegl
 
 ## Un esempio concreto: lo studio che parte dalle chiamate
 
-Prendiamo uno studio da tre avvocati che perde chiamate ogni volta che tutti sono in udienza o al telefono con un cliente. È un esempio, non un caso reale, ma il tipo di conto che facciamo davvero in un audit.
+Prendiamo uno studio da tre avvocati che perde chiamate ogni volta che tutti sono in udienza o al telefono con un cliente. È un esempio, non un caso reale, ma il tipo di conto che facciamo davvero in una prima call.
 
 Lo studio riceve, poniamo, dieci chiamate al giorno da potenziali nuovi clienti. Due o tre di queste arrivano quando non c'è nessuno a rispondere. Chi cerca un avvocato con urgenza non lascia un messaggio in segreteria: chiama il nome successivo nell'elenco. Se anche solo una di quelle chiamate al mese era una pratica da qualche migliaio di euro di onorario, il costo di quelle chiamate perse supera di molto i 297€ del processo che le avrebbe gestite.
 
@@ -78,7 +78,7 @@ Vale la pena mettere qualche numero anche su questo, restando su un esempio e no
 
 C'è poi il costo del progetto sbagliato. Uno studio che compra un software gestionale completo, lo paga per mesi e poi lo usa al venti per cento ha speso molto di più di uno studio che parte da un processo da 297€ e lo estende quando ha visto che funziona. La spesa più cara, in automazione, è quella fatta senza sapere quale problema stai risolvendo.
 
-Per questo l'audit iniziale non è un costo in più: è ciò che ti evita di sbagliare la spesa grossa. Ti dà l'ordine giusto delle priorità e una stima realistica, prima che tu firmi qualcosa.
+Per questo la prima call non è un costo in più: è ciò che ti evita di sbagliare la spesa grossa. Ti dà l'ordine giusto delle priorità e una stima realistica, prima che tu firmi qualcosa.
 
 ## La sicurezza dei dati costa di più?
 
@@ -88,10 +88,10 @@ No, ma è la parte su cui non puoi risparmiare, perché in uno studio legale il 
 
 ## Come faccio a sapere quanto costa nel mio caso?
 
-Il modo più onesto per avere una cifra reale è partire da un audit sul tuo studio, non da un listino generico. Ogni studio ha volumi di chiamate, tipo di pratiche e abitudini diverse, e la stessa cifra di partenza rende molto o poco a seconda di dove la applichi.
+Il modo più onesto per avere una cifra reale è partire da una prima call sul tuo studio, non da un listino generico. Ogni studio ha volumi di chiamate, tipo di pratiche e abitudini diverse, e la stessa cifra di partenza rende molto o poco a seconda di dove la applichi.
 
-### Cosa succede durante l'audit iniziale, passo per passo
+### Cosa succede durante la prima call, passo per passo
 
-L'audit è una mezz'ora, non un progetto da preparare. Prima guardiamo insieme i tuoi numeri reali: quante chiamate arrivano, quante restano senza risposta, quanto tempo lo studio passa a cercare documenti e a rispondere ai nuovi contatti. Poi mettiamo i processi in fila per ritorno, dal più rapido da ripagare al più lento. Alla fine esci con tre cose concrete: il processo da cui partire, una stima che parte da 297€ al mese e un ordine di priorità per tutto il resto. Nessun impegno a firmare: se dal conto non emergono ore o pratiche da recuperare, te lo diciamo e non parti.
+La prima call è una mezz'ora, non un progetto da preparare. Prima guardiamo insieme i tuoi numeri reali: quante chiamate arrivano, quante restano senza risposta, quanto tempo lo studio passa a cercare documenti e a rispondere ai nuovi contatti. Poi mettiamo i processi in fila per ritorno, dal più rapido da ripagare al più lento. Alla fine esci con tre cose concrete: il processo da cui partire, una stima che parte da 297€ al mese e un ordine di priorità per tutto il resto. Nessun impegno a firmare: se dal conto non emergono ore o pratiche da recuperare, te lo diciamo e non parti.
 
-Il percorso concreto è breve: guardiamo insieme dove perdi più tempo o più contatti, scegliamo il processo con il ritorno più rapido, e ti diamo una stima chiara che parte da 297€ al mese. Da lì decidi tu se e quando aggiungere altro. Se vuoi il numero per il tuo studio invece di una media, il primo passo è un [audit iniziale che stima costi e priorità concrete](/it/jumpstart-audit): mezz'ora per capire da dove partire e cosa aspettarti, prima di spendere un euro sul processo vero.
+Il percorso concreto è breve: guardiamo insieme dove perdi più tempo o più contatti, scegliamo il processo con il ritorno più rapido, e ti diamo una stima chiara che parte da 297€ al mese. Da lì decidi tu se e quando aggiungere altro. Se vuoi il numero per il tuo studio invece di una media, il primo passo è un [audit IA gratuito che ti dà numeri e priorità concrete](/it/audit-ia-gratuito): un PDF via email e, se vuoi, 20 minuti di call per capire da dove partire, prima di spendere un euro sul processo vero.

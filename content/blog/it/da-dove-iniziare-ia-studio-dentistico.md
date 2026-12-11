@@ -33,7 +33,7 @@ faqs:
     answer: "Guarda tre numeri per un mese: chiamate senza risposta, appuntamenti saltati e richieste arrivate fuori orario. Moltiplica ciascuno per il valore medio di una prima visita. Il totale più alto ti indica da dove partire."
 ---
 
-Per uno studio dentistico il primo passo con l'intelligenza artificiale non è scegliere uno strumento, ma capire quale processo ti fa perdere più ricavi oggi. Quasi sempre sono le chiamate che nessuno riesce a prendere e i pazienti che non si presentano. Parti da uno solo dei due, automatizzalo e misura per un mese. Se vuoi che qualcuno ti dica con precisione dove perde il tuo studio, una [Jumpstart Audit che mappa i punti in cui perdi pazienti](/it/jumpstart-audit) è il modo più rapido di farlo prima di spendere in automazione.
+Per uno studio dentistico il primo passo con l'intelligenza artificiale non è scegliere uno strumento, ma capire quale processo ti fa perdere più ricavi oggi. Quasi sempre sono le chiamate che nessuno riesce a prendere e i pazienti che non si presentano. Parti da uno solo dei due, automatizzalo e misura per un mese. Se vuoi che qualcuno ti dica con precisione dove perde il tuo studio, un [audit IA gratuito che controlla come si presenta il tuo studio online](/it/audit-ia-gratuito) è il modo più rapido di farlo prima di spendere in automazione.
 
 ## Perché non conviene iniziare da un'IA generica?
 
@@ -81,7 +81,7 @@ Non ti racconto percentuali che non ho: quello che posso dirti è il metodo. Un 
 
 Un primo processo gestito parte da 297€ al mese. Quel prezzo comprende la costruzione, il collegamento al numero e all'agenda e la gestione continua: non devi configurare nulla né imparare un software.
 
-Per capire se conviene, confrontalo con la tua tabella di perdite. Se oggi lasci andare qualche centinaio di euro di prime visite al mese, il conto torna già dal primo mese. Se non perdi nulla, non ti serve, e la Jumpstart Audit serve proprio a dirtelo con onestà. Se il telefono è il tuo primo candidato, il confronto tra le opzioni è nella guida ai [migliori centralini virtuali per studi medici](/it/blog/migliori-centralini-virtuali-studi-medici).
+Per capire se conviene, confrontalo con la tua tabella di perdite. Se oggi lasci andare qualche centinaio di euro di prime visite al mese, il conto torna già dal primo mese. Se non perdi nulla, non ti serve, e l'audit IA gratuito serve proprio a dirtelo con onestà. Se il telefono è il tuo primo candidato, il confronto tra le opzioni è nella guida ai [migliori centralini virtuali per studi medici](/it/blog/migliori-centralini-virtuali-studi-medici).
 
 ## Come si parte, passo dopo passo?
 

@@ -22,7 +22,7 @@ secondary_keywords:
   - "ai automation pricing for restaurants"
 faqs:
   - question: "How much does AI automation cost for a restaurant?"
-    answer: "AI automation for a restaurant starts from EUR 297 per month with Automis, billed as a flat monthly fee rather than per call or per minute. Most restaurants begin with a jumpstart audit at that price, which maps and automates the highest-value workflow first: usually missed reservation calls and no-show reminders."
+    answer: "AI automation for a restaurant starts from EUR 297 per month with Automis, billed as a flat monthly fee rather than per call or per minute. Most restaurants start with a free AI audit, then automate the highest-value workflow first: usually missed reservation calls and no-show reminders."
   - question: "Is it billed per call or per minute?"
     answer: "No. Automis charges a flat monthly fee from EUR 297, so a packed Saturday night costs the same as a quiet Tuesday lunch. That matters for restaurants because your calls cluster into peaks, and per-minute vendors profit exactly when your phone is busiest and you can least pick up."
   - question: "What gets automated first in a restaurant?"
@@ -31,30 +31,30 @@ faqs:
     answer: "For most restaurants, yes. A flat plan from EUR 297 per month answers calls around the clock, books tables, and chases no-shows without holiday cover or turnover. It does not replace your team; it takes the phone load off the floor so they can look after the guests already in the room."
 ---
 
-AI automation for a restaurant starts from EUR 297 per month with Automis, charged as a flat monthly fee rather than per call or per minute. Most owners begin with a [jumpstart audit](/jumpstart-audit) at that price, which maps how reservation calls, orders, and no-show reminders move through the venue today and then automates the single highest-value workflow first, usually the dinner-rush calls that are quietly costing you tables. The real question is not the sticker price. It is how many covers you already lose to a ringing phone and empty booked tables, and what buying those back is worth. This guide breaks down the cost, what gets automated first, and how to size your own number.
+AI automation for a restaurant starts from EUR 297 per month with Automis, charged as a flat monthly fee rather than per call or per minute. Most owners start with the [free AI audit](/free-ai-audit), which shows where the venue loses bookings, and then automate the single highest-value workflow first, usually the dinner-rush calls that are quietly costing you tables. The real question is not the sticker price. It is how many covers you already lose to a ringing phone and empty booked tables, and what buying those back is worth. This guide breaks down the cost, what gets automated first, and how to size your own number.
 
 ## How much does AI automation cost for a restaurant?
 
 AI automation for a restaurant starts from EUR 297 per month, and that is a flat, predictable fee rather than a meter that spikes when your phone gets busy. You are not billed per call or per minute, so a full Friday-night reservation wave costs you the same as a slow midweek afternoon. For a venue that lives on booked covers, predictable pricing matters as much as the headline figure, because restaurant phone traffic is brutally lumpy and per-minute vendors earn most exactly when your guests are stuck on hold.
 
-The reason restaurants start at this price rather than commissioning a big custom build is that automation works best one workflow at a time. You do not need to automate the whole front of house on day one. You need to automate the thing losing you the most money first, prove it pays, then decide what comes next. That is what the from-297-EUR jumpstart audit is built to do.
+The reason restaurants start at this price rather than commissioning a big custom build is that automation works best one workflow at a time. You do not need to automate the whole front of house on day one. You need to automate the thing losing you the most money first, prove it pays, then decide what comes next. That is what the free AI audit helps you decide.
 
 ### Why the price is a starting point, not a ceiling
 
 The 297 EUR figure is where a focused restaurant deployment begins, not a cap on what is possible. A single venue that wants its missed reservation calls answered and its bookings synced sits comfortably at the entry price. A small group running voice, WhatsApp confirmations, and no-show recovery across several locations will sit higher, because the agent is doing more work across more lines. The pricing tracks the scope of the job, not hidden usage, so your bill does not jump because you had a good weekend.
 
-## What does the jumpstart audit actually cover?
+## What does the free AI audit actually cover?
 
-The jumpstart audit maps your current call, reservation, and reminder flow, then builds and launches the first automation on a live line so you can judge the return before scaling. It is deliberately not a slide deck. You come out of it with a working system on your real restaurant number, plus a clear picture of which workflow to automate next and roughly what it is worth in euros.
+The free AI audit looks at your restaurant from the outside, using public data only: no access to your accounts and no passwords. It arrives by email as a 9-page PDF with the numbers, the 3 priorities to fix first and a 90-day plan, and you can add an optional 20-minute call to go through it.
 
 Here is what the audit looks at in a typical restaurant:
 
-1. Where calls go when the floor is mid-service, the line is engaged, or the venue is closed, and how many of those become an unheard voicemail.
-2. How guests currently book a table, and where the booking breaks down between the ring and a confirmed slot on the pass.
-3. How reservation reminders are sent today, and what your no-show rate looks like as a result.
-4. Which of these leaks is largest in money, so the first automation targets revenue rather than novelty.
+1. Your Google Maps listing and reviews, compared with local competitors.
+2. Whether ChatGPT, Perplexity, Gemini and Google's AI name you when people ask.
+3. Your Google search visibility, your Instagram and Facebook presence and any active ads.
+4. How fast your website loads on a phone, and what a visitor finds: tap-to-call, form, WhatsApp, chat, booking.
 
-That last point is the whole idea. Rather than sell you a package, the audit finds the single most expensive gap in your guest flow and closes it first. For a wider view of how to sequence this, the guide on [where to start with AI automation](/blog/where-to-start-with-ai-automation) walks through the same logic for other business types.
+That last point is the whole idea. Rather than guess, you get the numbers and the 3 priorities to fix first, so you start with the biggest gap in your guest flow. For a wider view of how to sequence this, the guide on [where to start with AI automation](/blog/where-to-start-with-ai-automation) walks through the same logic for other business types.
 
 ## What gets automated first in a restaurant?
 
@@ -117,4 +117,4 @@ The restaurants that feel it most are the ones with sharp demand peaks and high-
 
 For a venue that lives on booked covers, the answer is almost always yes, because the maths turns on missed calls and empty tables, not on the sticker price. If a single recovered booking a week already covers a large share of the monthly plan, the plan pays for itself quickly and everything above that line is upside.
 
-The honest test is not "can I afford EUR 297 a month." It is "how many covers am I losing to a ringing phone and no-shows, and what is each one worth." Run the two calculators, compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your specific call volume and setup, book a [jumpstart audit](/jumpstart-audit) and the Automis team will size the first automation against your real numbers rather than a generic range.
+The honest test is not "can I afford EUR 297 a month." It is "how many covers am I losing to a ringing phone and no-shows, and what is each one worth." Run the two calculators, compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your specific call volume and setup, get the [free AI audit](/free-ai-audit) and the Automis team will show you the numbers and the 3 priorities to fix first rather than a generic range.

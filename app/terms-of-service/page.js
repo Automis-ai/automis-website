@@ -26,7 +26,7 @@ const TermsOfService = () => {
             <div className="mb-12">
               <h1 className="hero-heading text-white mb-4">TERMS OF SERVICE</h1>
               <p className="sub-heading text-white/90 mb-2">Automis — AI & Marketing Agency</p>
-              <p className="body-text text-white/60">Last updated: July 29, 2026</p>
+              <p className="body-text text-white/60">Last updated: December 10, 2026</p>
             </div>
 
             <div className="max-w-4xl space-y-12">
@@ -85,12 +85,12 @@ const TermsOfService = () => {
                       <li><Link href="https://www.facebook.com/terms/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-middle transition-all">Meta Terms of Service</Link></li>
                       <li><Link href="https://help.instagram.com/581066165581870" target="_blank" rel="noopener noreferrer" className="hover:text-blue-middle transition-all">Instagram Terms of Use</Link></li>
                     </ul>
-                    <p className="body-text text-white/80">Automis does not use unofficial methods, scraping, unauthorized bots, or tools that violate Meta’s policies. The Automis app is registered on <Link href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer" className="text-blue-middle hover:underline">Meta for Developers</Link> and operates with permissions approved through Meta’s App Review process.</p>
+                    <p className="body-text text-white/80">When automating the Client’s Meta accounts (Facebook and Instagram), Automis does not use unofficial methods, scraping, unauthorized bots, or tools that violate Meta’s policies. The Automis app is registered on <Link href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer" className="text-blue-middle hover:underline">Meta for Developers</Link> and operates with permissions approved through Meta’s App Review process. The free AI audit is a separate service: it only reads publicly visible data, such as follower counts of public profiles and ads in Meta’s Ad Library, and never accesses anyone’s accounts (see 2.5).</p>
                   </div>
 
                   <div>
-                    <h3 className="text-lg font-bold text-blue-middle mb-2">2.5 Jumpstart Audit & Consulting</h3>
-                    <p className="body-text text-white/80">Comprehensive analysis of the Client’s marketing funnel, ad performance, missed-call rates, and growth opportunities. Includes a discovery call, a detailed audit deck, a 60-minute workshop, and a 90-day growth roadmap.</p>
+                    <h3 className="text-lg font-bold text-blue-middle mb-2">2.5 Free AI Audit & Consulting</h3>
+                    <p className="body-text text-white/80">The free AI audit is provided free of charge and generated automatically from public data available at the time of collection. Figures in the audit are estimates, and the AI-written text may contain inaccuracies. It is for information only, does not guarantee any result, and carries no obligation to purchase our services. Consulting calls, where requested, are held as agreed with the Client.</p>
                   </div>
                 </div>
               </div>

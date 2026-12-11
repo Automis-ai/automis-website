@@ -36,7 +36,7 @@ export default function TermsOfServicePT() {
             <div className="mb-12">
               <h1 className="hero-heading text-white mb-4 uppercase">TERMOS E CONDIÇÕES DE SERVIÇO</h1>
               <p className="sub-heading text-white/90 mb-2">Automis, AI &amp; Marketing Agency</p>
-              <p className="body-text text-white/60">Última atualização: 29 de julho de 2026</p>
+              <p className="body-text text-white/60">Última atualização: 10 de dezembro de 2026</p>
             </div>
 
             <div className="max-w-4xl space-y-12">
@@ -95,12 +95,12 @@ export default function TermsOfServicePT() {
                       <li><Link href="https://www.facebook.com/terms/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-middle transition-all">Meta Terms of Service</Link></li>
                       <li><Link href="https://help.instagram.com/581066165581870" target="_blank" rel="noopener noreferrer" className="hover:text-blue-middle transition-all">Instagram Terms of Use</Link></li>
                     </ul>
-                    <p className="body-text text-white/80">A Automis não utiliza métodos não oficiais, scraping, bots não autorizados ou ferramentas que violem as políticas da Meta. A aplicação Automis está registada em <Link href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer" className="text-blue-middle hover:underline">Meta for Developers</Link> e opera com permissões aprovadas através do processo de App Review da Meta.</p>
+                    <p className="body-text text-white/80">Na automatização das contas Meta do Cliente (Facebook e Instagram), a Automis não utiliza métodos não oficiais, scraping, bots não autorizados ou ferramentas que violem as políticas da Meta. A aplicação Automis está registada em <Link href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer" className="text-blue-middle hover:underline">Meta for Developers</Link> e opera com permissões aprovadas através do processo de App Review da Meta. A auditoria IA gratuita é um serviço separado: lê apenas dados visíveis publicamente, como o número de seguidores de perfis públicos e os anúncios na Biblioteca de Anúncios da Meta, e nunca acede às contas de ninguém (ver 2.5).</p>
                   </div>
 
                   <div>
-                    <h3 className="text-lg font-bold text-blue-middle mb-2">2.5 Jumpstart Audit e Consultoria</h3>
-                    <p className="body-text text-white/80">Análise completa do funnel de marketing do Cliente, performance publicitária, taxa de chamadas perdidas e oportunidades de crescimento. Inclui discovery call, audit deck detalhado, workshop de 60 minutos e roadmap de crescimento a 90 dias.</p>
+                    <h3 className="text-lg font-bold text-blue-middle mb-2">2.5 Auditoria IA gratuita e Consultoria</h3>
+                    <p className="body-text text-white/80">A auditoria IA gratuita é fornecida sem custos e gerada automaticamente a partir de dados públicos disponíveis no momento da recolha. Os valores indicados na auditoria são estimativas e o texto redigido pela IA pode conter imprecisões. Tem caráter meramente informativo, não garante qualquer resultado e não implica qualquer obrigação de adquirir os nossos serviços. As chamadas de consultoria, quando solicitadas, realizam-se conforme acordado com o Cliente.</p>
                   </div>
                 </div>
               </div>

@@ -132,4 +132,4 @@ Facciamo il conto al contrario. Se perdi 30 chiamate al mese e un cliente vale i
 
 ## Da dove iniziare
 
-Il primo passo non è comprare un software, è capire quante chiamate stai perdendo davvero e quanto valgono. Puoi partire da un'[audit gratuita](/it/jumpstart-audit): guardiamo insieme i tuoi numeri e ti diciamo, senza impegno, quanto potresti recuperare e come. Se invece vuoi vedere subito come lavora un assistente vocale, trovi tutto nella pagina [Assistente vocale IA](/it/voice-ai) e nell'articolo su [come funziona un assistente vocale IA](/it/blog/voice-ai-receptionists).
+Il primo passo non è comprare un software, è capire quante chiamate stai perdendo davvero e quanto valgono. Puoi partire da un [audit IA gratuito](/it/audit-ia-gratuito): ricevi via email un PDF con i numeri e le 3 priorità da sistemare per prime, senza impegno. Se invece vuoi vedere subito come lavora un assistente vocale, trovi tutto nella pagina [Assistente vocale IA](/it/voice-ai) e nell'articolo su [come funziona un assistente vocale IA](/it/blog/voice-ai-receptionists).

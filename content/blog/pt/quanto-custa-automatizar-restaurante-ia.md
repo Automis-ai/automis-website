@@ -9,7 +9,7 @@ lang: "pt"
 category: "Como Comecar"
 image: "/assets/images/blog/quanto-custa-automatizar-restaurante-ia-hero.webp"
 metaTitle: "Quanto custa automatizar um restaurante com IA"
-metaDescription: "Quer saber o custo real antes de avançar? Veja o que paga desde 297 EUR por mês e como uma auditoria inicial mostra por onde começar."
+metaDescription: "Quer saber o custo real antes de avançar? Veja o que paga desde 297 EUR por mês e como uma primeira chamada mostra por onde começar."
 cluster: "Getting Started"
 persona: "dono-restaurante"
 funnel: "MOFU"
@@ -19,23 +19,23 @@ secondary_keywords:
   - "preço assistente de voz restaurante"
   - "bot de WhatsApp para reservas de mesa"
   - "custo de IA para restaurantes"
-  - "auditoria inicial de automatização"
+  - "primeira chamada sobre automatização"
 faqs:
   - question: "Quanto custa automatizar um restaurante com IA?"
     answer: "Na Automis, um primeiro serviço (atender chamadas ou gerir reservas por WhatsApp) começa em 297 EUR por mês, com a configuração feita por nós. O valor final depende de quantos canais liga, do livro de reservas que usa e do volume de contactos."
   - question: "Preciso de comprar equipamento ou trocar de software de reservas?"
-    answer: "Na maioria dos casos não. O assistente liga-se ao que já usa: o número de telefone, o WhatsApp e o livro de reservas. Se o seu sistema atual não permitir ligação, dizemo-lo logo na auditoria inicial, antes de gastar um euro."
+    answer: "Na maioria dos casos não. O assistente liga-se ao que já usa: o número de telefone, o WhatsApp e o livro de reservas. Se o seu sistema atual não permitir ligação, dizemo-lo logo na primeira chamada, antes de gastar um euro."
   - question: "Vale mais a pena começar pelas chamadas ou pelo WhatsApp?"
-    answer: "Depende de onde perde mais reservas. Se o telefone toca sem resposta na hora de ponta, comece pelas chamadas. Se os clientes já lhe escrevem e demora a responder, comece pelo WhatsApp. A auditoria inicial serve para decidir isto com dados."
+    answer: "Depende de onde perde mais reservas. Se o telefone toca sem resposta na hora de ponta, comece pelas chamadas. Se os clientes já lhe escrevem e demora a responder, comece pelo WhatsApp. A primeira chamada serve para decidir isto com dados."
   - question: "Em quanto tempo recupero o investimento?"
     answer: "Depende da sua conta média. Num exemplo: se recuperar duas reservas por semana de 60 EUR cada, são cerca de 480 EUR por mês, mais do que os 297 EUR de partida. Use a calculadora gratuita com os seus números reais."
   - question: "O contrato prende-me durante muito tempo?"
-    answer: "Confirmamos as condições contratuais na proposta, depois da auditoria inicial, e não antes de perceber o seu caso. O que garantimos é que sabe o que paga, o que está incluído e o que pode fazer subir o valor."
+    answer: "Confirmamos as condições contratuais na proposta, depois da primeira chamada, e não antes de perceber o seu caso. O que garantimos é que sabe o que paga, o que está incluído e o que pode fazer subir o valor."
 ---
 
 Automatizar um restaurante com IA custa, na Automis, desde 297 EUR por mês, com a configuração feita por nós. O valor final depende de dois ou três fatores concretos: que canal automatiza primeiro, com que sistema de reservas tem de falar e quantos contactos recebe. Neste artigo desmonto o que está dentro desse preço e como decidir por onde começar.
 
-Se prefere ver o seu caso concreto antes de decidir, a nossa [auditoria inicial (Jumpstart Audit)](/pt/jumpstart-audit) faz exatamente isso: olha para o seu restaurante e diz-lhe onde está a perder mais dinheiro, e por isso onde a IA compensa primeiro.
+Se prefere ver o seu caso concreto antes de decidir, a nossa [auditoria IA gratuita](/pt/auditoria-ia-gratuita) faz exatamente isso: olha para o seu restaurante com dados públicos e diz-lhe quais são as 3 prioridades a resolver primeiro.
 
 ## O que está incluído nos 297 EUR por mês?
 
@@ -91,7 +91,7 @@ Chamadas perdidas são o problema típico de quem tem a sala cheia. Às 19h30 o 
 
 As reservas por WhatsApp são o problema de quem recebe mensagens a toda a hora. O cliente escreve "têm mesa para sábado?" e a resposta só chega duas horas depois, quando já reservou noutro lado.
 
-Como saber qual dos dois pesa mais? É para isso que serve a auditoria inicial. Olhamos para as suas chamadas não atendidas, para as mensagens que ficam sem resposta e para a sua conta média por mesa, e dizemos-lhe onde a perda é maior. Se quiser fazer uma primeira estimativa por conta própria, a nossa [calculadora gratuita de chamadas perdidas](/pt/tools/calculadora-chamadas-perdidas) dá-lhe um número com os seus dados.
+Como saber qual dos dois pesa mais? É para isso que serve a primeira chamada. Olhamos para as suas chamadas não atendidas, para as mensagens que ficam sem resposta e para a sua conta média por mesa, e dizemos-lhe onde a perda é maior. Se quiser fazer uma primeira estimativa por conta própria, a nossa [calculadora gratuita de chamadas perdidas](/pt/tools/calculadora-chamadas-perdidas) dá-lhe um número com os seus dados.
 
 ## Como é um exemplo de contas?
 
@@ -111,9 +111,9 @@ O princípio é o mesmo em qualquer negócio com marcações: o que se perde é 
 
 Um restaurante não é uma clínica e não vou fingir que os números se transferem. O que se transfere é a lógica: perceber primeiro onde se perde o contacto, resolver isso, e só depois pensar no resto. Se quiser ver o raciocínio por trás desta ordem, escrevi sobre ele em [por onde começar a automatizar com IA numa pequena empresa](/pt/blog/por-onde-comecar-automatizar-ia-pequena-empresa).
 
-## Como funciona a auditoria inicial?
+## Como funciona a primeira chamada?
 
-A auditoria inicial é uma análise do seu restaurante antes de gastar dinheiro em qualquer solução. O objetivo é responder a uma pergunta: onde é que a automatização lhe devolve mais, e o que é que não vale a pena automatizar.
+A primeira chamada é uma análise do seu restaurante antes de gastar dinheiro em qualquer solução. O objetivo é responder a uma pergunta: onde é que a automatização lhe devolve mais, e o que é que não vale a pena automatizar.
 
 Normalmente passa por:
 
@@ -145,4 +145,4 @@ Repare que o tamanho do espaço conta menos do que o volume de contactos na hora
 
 ## E agora, qual é o passo seguinte?
 
-O passo seguinte é pequeno e não exige que decida nada. Marque a [auditoria inicial](/pt/jumpstart-audit), diga-nos como entram hoje as suas reservas e ficamos com uma recomendação clara: começar pelas chamadas, começar pelo WhatsApp, ou esperar. O ponto de partida é 297 EUR por mês, e o valor final fica claro antes de assinar.
+O passo seguinte é pequeno e não exige que decida nada. Peça a [auditoria IA gratuita](/pt/auditoria-ia-gratuita) e receba por email as prioridades por ordem, para decidir se começa pelas chamadas, pelo WhatsApp, ou se espera. O ponto de partida é 297 EUR por mês, e o valor final fica claro antes de assinar.

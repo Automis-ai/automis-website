@@ -33,7 +33,7 @@ faqs:
     answer: "Pode cumprir, desde que corra num sistema que controla. Num sistema privado, define que dados a IA acede, quem a pode usar e o que fica registado. É diferente de colar informação de clientes num serviço público de consumo, onde perde essa visibilidade e o controlo sobre os dados."
 ---
 
-A inteligência artificial para empresas só compensa quando começa pelo sítio certo: o ponto onde o negócio perde dinheiro todas as semanas, e não a ferramenta de que toda a gente fala. Numa PME portuguesa, esse ponto costuma ser simples e conhecido, uma chamada que ninguém atendeu, uma mensagem que ficou por responder, uma hora perdida à procura de um ficheiro. A IA vale a pena quando fecha uma dessas fugas de forma concreta, e não quando se compra por moda. É por isso que o primeiro passo que recomendamos é uma [auditoria ao que se pode automatizar no seu negócio](/pt/jumpstart-audit): olhar para onde o dinheiro escorre antes de escolher qualquer tecnologia.
+A inteligência artificial para empresas só compensa quando começa pelo sítio certo: o ponto onde o negócio perde dinheiro todas as semanas, e não a ferramenta de que toda a gente fala. Numa PME portuguesa, esse ponto costuma ser simples e conhecido, uma chamada que ninguém atendeu, uma mensagem que ficou por responder, uma hora perdida à procura de um ficheiro. A IA vale a pena quando fecha uma dessas fugas de forma concreta, e não quando se compra por moda. É por isso que o primeiro passo que recomendamos é uma [auditoria IA gratuita ao seu negócio](/pt/auditoria-ia-gratuita): olhar para onde o dinheiro escorre antes de escolher qualquer tecnologia.
 
 Este guia serve para decidir com a cabeça no lugar. Antes de assinar seja o que for, vale a pena perceber o que a IA resolve mesmo numa empresa pequena, onde estão as fugas mais comuns, quanto custa e como dar o primeiro passo sem embarcar num projeto que nunca acaba.
 
@@ -102,4 +102,4 @@ Comece por um problema, meça, e alargue só depois. A armadilha destes projetos
 
 O erro comum é o inverso desta lista: comprar a ferramenta primeiro, sem métrica, e esperar que ela encontre sozinha onde ajudar. Comece pelo dinheiro que perde, não pela tecnologia. Se quiser ver o método aplicado a casos reais, os nossos [casos de clientes](/pt/use-cases) mostram automações a resolver problemas concretos, e a mesma lógica está por trás do trabalho de [automação de IA para empresas](/pt/ai-automations) que fazemos todos os dias.
 
-Quando quiser dar o passo com a cabeça no lugar, [peça a sua auditoria](/pt/jumpstart-audit) e mostramos onde a sua empresa perde dinheiro esta semana e o que a IA pode fechar primeiro. Sem começar pela ferramenta da moda: começando pelo ponto que se paga.
+Quando quiser dar o passo com a cabeça no lugar, [peça a sua auditoria IA gratuita](/pt/auditoria-ia-gratuita) e receba por email os números e as 3 prioridades a resolver primeiro. Sem começar pela ferramenta da moda: começando pelo ponto que se paga.

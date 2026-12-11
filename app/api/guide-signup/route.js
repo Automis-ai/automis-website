@@ -1,5 +1,5 @@
 // Iscrizione alla guida «alternativa a ManyChat» (IT + EN), con email VERIFICATA.
-// 1) salva il contatto in GHL (stessa API v2 di /api/audit-sample);
+// 1) salva il contatto in GHL (stessa API v2 di /api/free-audit);
 // 2) scrive nel campo personalizzato `guide_link` il link di conferma (scade in 30 minuti);
 // 3) toglie e rimette il tag-richiesta: è il tag a far partire il workflow GHL che manda la mail.
 // La guida NON si apre da qui: si apre solo cliccando il link nella mail (/api/guide-access).

@@ -1,7 +1,7 @@
 import AutomisEnShell from "@/components/site/AutomisEnShell";
 import { HeroV3, JourneyV3, SystemsV3, CasesV3, ToneV3, FaqV3 } from "@/components/home-v3/HomeV3";
 import HowWeWork from "@/components/home/HowWeWork";
-import OpportunityFinder from "@/components/home/OpportunityFinder";
+import AuditHomeBox from "@/components/free-audit/AuditHomeBox";
 import Authority from "@/components/home/Authority";
 import FinalCta from "@/components/home/FinalCta";
 
@@ -30,7 +30,7 @@ export const metadata = {
   },
 };
 
-// Home v3 (13/10/2026): hero → journey → 4 Sistemi IA → casi studio → come lavoriamo → Finder → founder → call (pitch e calendario di sempre, nei colori v3).
+// Home v3 (13/10/2026): hero → journey → 4 Sistemi IA → casi studio → come lavoriamo → audit IA gratuito (al posto del Finder dal 10/12/2026) → founder → call (pitch e calendario di sempre, nei colori v3).
 // Fuori dalla home: Problemi (finiti nelle schede dei sistemi), Settori e FAQ.
 export default function HomeIt() {
   return (
@@ -40,7 +40,7 @@ export default function HomeIt() {
       <SystemsV3 />
       <CasesV3 />
       <HowWeWork />
-      <OpportunityFinder />
+      <AuditHomeBox />
       <ToneV3 className="hv3-team">
         <Authority sectionClassName="bg-transparent" />
       </ToneV3>

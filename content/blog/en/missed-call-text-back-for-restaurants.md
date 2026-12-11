@@ -89,7 +89,7 @@ The pattern is clear. Voicemail feels free because the loss never lands as a cos
 
 ## How do I set up missed call text-back without a tech headache?
 
-You set it up by connecting the automation to your existing restaurant number and your booking or ordering page, and the fastest way to get there is a [jumpstart audit](/jumpstart-audit). Rather than sell you a package, the audit looks at how calls, reservations, and orders flow through your restaurant today, finds the biggest leak, and launches the first automation on your live line so you can judge the return before scaling.
+You set it up by connecting the automation to your existing restaurant number and your booking or ordering page, and a good place to start is the [free AI audit](/free-ai-audit). Rather than sell you a package, it looks at your Google Maps listing, search visibility, social and website from public data, and shows you the 3 priorities to fix first before you scale.
 
 A short checklist of what a clean setup needs:
 
@@ -114,4 +114,4 @@ The restaurants that feel it most are the ones with sharp demand peaks and no sp
 
 For a venue that lives on booked tables and peak-hour orders, the answer is almost always yes, because the maths turns on missed calls, not on the sticker price. If saving one or two calls a week already covers a large share of a flat monthly plan, the automation pays for itself quickly and everything above that line is upside. Automis plans start from EUR 297 per month as a flat fee, so a heavy Saturday costs the same as a slow Monday.
 
-The honest test is not "can I afford the monthly fee." It is "how many tables and orders am I losing to a ringing phone, and what is each one worth." Run your call volume through the [missed-call revenue calculator](/tools/missed-call-revenue-calculator), compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your own service, book a [jumpstart audit](/jumpstart-audit) and the Automis team will size the first automation against your real numbers instead of a generic range.
+The honest test is not "can I afford the monthly fee." It is "how many tables and orders am I losing to a ringing phone, and what is each one worth." Run your call volume through the [missed-call revenue calculator](/tools/missed-call-revenue-calculator), compare the loss to a flat plan, and the decision usually makes itself. When you want a straight answer for your own service, get the [free AI audit](/free-ai-audit) and the Automis team will show you the numbers and the 3 priorities to fix first instead of a generic range.

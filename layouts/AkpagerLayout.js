@@ -70,7 +70,7 @@ const AkpagerLayout = ({
         : documentHeight - windowHeight * 1.5;
 
       // Don't cover / compete with the Opportunity Finder or the booking calendar.
-      const covered = ["#opportunity-finder", "#book"].some((sel) => {
+      const covered = ["#opportunity-finder", "#book", "#audit", ".fa-final", ".fa-wait"].some((sel) => {
         const el = document.querySelector(sel);
         if (!el) return false;
         const r = el.getBoundingClientRect();

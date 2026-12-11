@@ -1,7 +1,7 @@
 import AutomisEnShell from "@/components/site/AutomisEnShell";
 import { HeroV3, JourneyV3, SystemsV3, CasesV3, ToneV3, FaqV3 } from "@/components/home-v3/HomeV3";
 import HowWeWork from "@/components/home/HowWeWork";
-import OpportunityFinder from "@/components/home/OpportunityFinder";
+import AuditHomeBox from "@/components/free-audit/AuditHomeBox";
 import Authority from "@/components/home/Authority";
 import FinalCta from "@/components/home/FinalCta";
 
@@ -32,7 +32,7 @@ export const metadata = {
 
 // The Portuguese home reuses the new design system; every home section is
 // locale-aware (it renders European Portuguese on /pt via usePathname).
-// Home v3 (16/10/2026), la stessa composizione della versione IT: hero → journey → 4 Sistemi IA → casi studio → come lavoriamo → Finder → founder → call.
+// Home v3 (16/10/2026), la stessa composizione della versione IT: hero → journey → 4 Sistemi IA → casi studio → come lavoriamo → audit IA gratuito (al posto del Finder dal 10/12/2026) → founder → call.
 export default function HomePt() {
   return (
     <AutomisEnShell>
@@ -41,7 +41,7 @@ export default function HomePt() {
       <SystemsV3 />
       <CasesV3 />
       <HowWeWork />
-      <OpportunityFinder />
+      <AuditHomeBox />
       <ToneV3 className="hv3-team">
         <Authority sectionClassName="bg-transparent" />
       </ToneV3>

@@ -33,7 +33,7 @@ faqs:
     answer: "Não. Uma de cada vez é mais barato, mais fácil de medir e mais fácil de corrigir. Quando a primeira estiver estável e a equipa confiar nela, a segunda aproveita o que já aprendeu e arranca mais depressa."
 ---
 
-Numa pequena empresa, deve começar a automatizar com IA pela tarefa repetitiva que mais tempo ou dinheiro lhe custa hoje, e não pela tecnologia que parece mais impressionante. Avalie cada candidata por quatro critérios (frequência, regras claras, custo do erro e dados disponíveis) e fique com a que pontuar melhor. Se quiser que alguém faça esse levantamento consigo, o [Jumpstart Audit da Automis](/pt/jumpstart-audit) serve exatamente para isso.
+Numa pequena empresa, deve começar a automatizar com IA pela tarefa repetitiva que mais tempo ou dinheiro lhe custa hoje, e não pela tecnologia que parece mais impressionante. Avalie cada candidata por quatro critérios (frequência, regras claras, custo do erro e dados disponíveis) e fique com a que pontuar melhor. Se quiser que alguém faça esse levantamento consigo, a [auditoria IA gratuita da Automis](/pt/auditoria-ia-gratuita) serve exatamente para isso.
 
 A tentação habitual é inversa: ver uma demonstração de um assistente de voz ou de um gerador de imagens e perguntar "onde é que isto cabe no meu negócio?". É assim que se compram ferramentas que ninguém usa. O caminho que funciona começa na sua semana de trabalho, não no catálogo de um fornecedor.
 
@@ -118,4 +118,4 @@ Um bom arranque tem uma tarefa, um responsável, um número de partida e uma dat
 
 O próximo passo é reservar uma hora esta semana para fazer a lista das tarefas repetitivas e pontuá-las com a tabela acima. Não precisa de mais nada para começar.
 
-Se preferir que alguém de fora olhe para o seu negócio com olhos frescos e lhe devolva uma ordem de prioridades com o retorno estimado de cada tarefa, o [Jumpstart Audit](/pt/jumpstart-audit) faz precisamente esse trabalho. Fica com um plano claro, mesmo que decida executá-lo sozinho. E se já sabe que a primeira tarefa é o atendimento ou o tratamento de pedidos, veja como funcionam as [automações de IA da Automis](/pt/ai-automations).
+Se preferir que alguém de fora olhe para o seu negócio com olhos frescos e lhe devolva uma ordem de prioridades, a [auditoria IA gratuita](/pt/auditoria-ia-gratuita) faz precisamente esse trabalho. Recebe por email um plano claro a 90 dias, mesmo que decida executá-lo sozinho. E se já sabe que a primeira tarefa é o atendimento ou o tratamento de pedidos, veja como funcionam as [automações de IA da Automis](/pt/ai-automations).

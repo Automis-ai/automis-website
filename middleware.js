@@ -12,7 +12,7 @@ const ENGLISH_ROOT_PAGES = new Set([
   "about",
   "blog",
   "use-cases",
-  "jumpstart-audit",
+  "free-ai-audit",
   "ai-automations",
   "voice-ai",
   "systems",

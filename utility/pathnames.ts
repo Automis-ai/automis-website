@@ -30,10 +30,10 @@ export const PATHNAMES = {
       it: "/it/use-cases",
       pt: "/pt/use-cases",
     },
-    jumpstartAudit: {
-      en: "/jumpstart-audit",
-      it: "/it/jumpstart-audit",
-      pt: "/pt/jumpstart-audit",
+    freeAiAudit: {
+      en: "/free-ai-audit",
+      it: "/it/audit-ia-gratuito",
+      pt: "/pt/auditoria-ia-gratuita",
     },
     termsOfService: {
       en: "/terms-of-service",

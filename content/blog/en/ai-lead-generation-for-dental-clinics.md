@@ -112,4 +112,4 @@ If three or more apply, slow follow-up is costing you bookings. If you barely ru
 
 ## How do you get started?
 
-Start with a jumpstart audit. We look at your current ads and how enquiries reach you, show you where they leak, and build the first version on your own forms, so you judge it on your real numbers rather than a demo. Setup is measured in days. If the sum does not work for your clinic, we will say so. You can [book a jumpstart audit](/jumpstart-audit) when you are ready.
+Start with the free AI audit. It looks at your Google Maps listing, your search visibility, your Instagram and Facebook presence and any active ads, using public data only, and sends a 9-page PDF with the numbers, the 3 priorities to fix first and a 90-day plan. Setup is measured in days. If the sum does not work for your clinic, we will say so. You can get your [free AI audit](/free-ai-audit) when you are ready.

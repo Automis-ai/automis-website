@@ -33,7 +33,7 @@ faqs:
     answer: "No, toglie dal loro tavolo il lavoro ripetitivo: sollecitare i documenti, rinominare i file, rispondere alla stessa domanda sulle scadenze. Revisione, consulenza e responsabilità sulle dichiarazioni restano a chi ha la firma e le competenze."
 ---
 
-In uno studio di commercialista conviene partire da un solo processo ricorrente, di solito la raccolta di fatture e documenti dai clienti con il promemoria delle scadenze, e non da un progetto che riguarda tutto lo studio. Sono attività con regole chiare, molte ore e pochi casi dubbi, quindi il ritorno si vede in poche settimane. Per scegliere con i numeri davanti, una [Jumpstart Audit che mappa dove il tuo studio perde ore](/it/jumpstart-audit) è il modo più rapido per non automatizzare la cosa sbagliata.
+In uno studio di commercialista conviene partire da un solo processo ricorrente, di solito la raccolta di fatture e documenti dai clienti con il promemoria delle scadenze, e non da un progetto che riguarda tutto lo studio. Sono attività con regole chiare, molte ore e pochi casi dubbi, quindi il ritorno si vede in poche settimane. Per scegliere con i numeri davanti, un [audit IA gratuito che ti dà i numeri e le 3 priorità da sistemare](/it/audit-ia-gratuito) è il modo più rapido per non automatizzare la cosa sbagliata.
 
 ## Perché non conviene automatizzare tutto in una volta?
 
@@ -91,7 +91,7 @@ Ecco la griglia che userei io, anche da solo con un foglio di carta:
 4. Segna cosa succede se la macchina sbaglia: si vede subito o si scopre tardi?
 5. Scegli quello con più ore, input regolare ed errore visibile.
 
-Se poi vuoi farlo con qualcuno che lo ha già fatto su altri studi, è esattamente ciò che facciamo nella [Jumpstart Audit](/it/jumpstart-audit): usciamo con un processo scelto, i numeri di partenza e un piano. Il valore è la decisione, non il documento.
+Se poi vuoi un punto di partenza con i numeri davanti, è ciò che trovi nell'[audit IA gratuito](/it/audit-ia-gratuito): le 3 priorità da sistemare per prime e un piano a 90 giorni. Il valore è la decisione, non il documento.
 
 ## E i documenti dello studio, come c'entrano?
 
@@ -127,4 +127,4 @@ Se il tuo studio usa molto WhatsApp con i clienti, ti può servire anche il nost
 
 Parti da un processo ricorrente con input regolare, errore visibile e molte ore: la raccolta di fatture e documenti, e i promemoria delle scadenze. Misura per un mese. Solo dopo aggiungi l'archivio interrogabile o le risposte ai clienti. Tieni alla larga dall'inizio tutto ciò che richiede giudizio fiscale.
 
-Se vuoi sapere quale dei tuoi processi ripaga prima, [prenota una Jumpstart Audit](/it/jumpstart-audit): partiamo dai tuoi numeri, non da un elenco di funzioni.
+Se vuoi sapere quale dei tuoi processi ripaga prima, [richiedi l'audit IA gratuito](/it/audit-ia-gratuito): partiamo dai tuoi numeri, non da un elenco di funzioni.

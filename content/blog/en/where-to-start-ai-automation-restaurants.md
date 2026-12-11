@@ -34,7 +34,7 @@ faqs:
 
 Start with the single task that is costing you the most money right now. For most independent restaurants that is the phone ringing unanswered during service, then guests who book and do not turn up, then happy diners who never leave a review. Pick one, fix it, measure it for a month, and only then add the next.
 
-I co-founded Automis, so I have a bias: I think a small, boring first step beats a big plan. If you want a second pair of eyes on which step that is for your place, our [free jumpstart audit](/jumpstart-audit) is built for exactly that question.
+I co-founded Automis, so I have a bias: I think a small, boring first step beats a big plan. If you want a second pair of eyes on which step that is for your place, our [free AI audit](/free-ai-audit) is built for exactly that question.
 
 ## Why does the first step matter more than the tool?
 
@@ -132,4 +132,4 @@ Print this, tape it near the till, and work through it with your manager or chef
 6. Decide who on your team owns the result, even if it is you.
 7. Set a one-month review date and a number that counts as success.
 
-If steps 1 to 4 leave you unsure, that is normal. Book the [free jumpstart audit](/jumpstart-audit) and we will look at your setup with you and say which task should pay back first. No obligation, and if the honest answer is that you do not need us yet, I will say so.
+If steps 1 to 4 leave you unsure, that is normal. Get the [free AI audit](/free-ai-audit) and we will look at your public footprint and send the 3 priorities to fix first. No obligation, and if the honest answer is that you do not need us yet, I will say so.

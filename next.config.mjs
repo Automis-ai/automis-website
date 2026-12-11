@@ -18,8 +18,15 @@ const nextConfig = {
       { source: "/blog-details", destination: "/blog", permanent: true },
       // IG-bio landing renamed: /arcangelo -> /playbook.
       { source: "/arcangelo", destination: "/playbook", permanent: true },
-      // Free consultation now lives as step 1 of the Jumpstart Audit ladder.
-      { source: "/consultation", destination: "/jumpstart-audit", permanent: false },
+      // Jumpstart Audit a pagamento eliminata il 10/12/2026: al suo posto l'audit IA gratuito.
+      // Redirect permanenti perché i vecchi indirizzi restano in email già mandate e link esterni.
+      { source: "/jumpstart-audit", destination: "/free-ai-audit", permanent: true },
+      { source: "/it/jumpstart-audit", destination: "/it/audit-ia-gratuito", permanent: true },
+      { source: "/pt/jumpstart-audit", destination: "/pt/auditoria-ia-gratuita", permanent: true },
+      // Lo slug inglese con il prefisso di un'altra lingua (switch di lingua «a mano»): porta al gemello vero.
+      { source: "/it/free-ai-audit", destination: "/it/audit-ia-gratuito", permanent: true },
+      { source: "/pt/free-ai-audit", destination: "/pt/auditoria-ia-gratuita", permanent: true },
+      { source: "/consultation", destination: "/free-ai-audit", permanent: false },
       // Link corti per i messaggi WhatsApp del bot guide (21/11/2026): in chat si vede automis.ai/call, non l'URL lungo.
       // Temporanei (307) di proposito: il bot li usa a lungo, la destinazione può cambiare.
       { source: "/call", destination: "https://api.leadconnectorhq.com/widget/bookings/automis-it", permanent: false },

@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import useClickOutside from "@/utility/useClickOutside";
 import { getLocaleFromPathname } from "@/utility/pathnames";
-import { addLangPrefix, stripLangPrefix } from "@/lib/locales";
+import { addLangPrefix, stripLangPrefix, AUDIT_HREF } from "@/lib/locales";
 import LanguageSwitcher from "@/components/LanguageSwitcher";
 import Magnetic from "@/components/v2/wow/fx/Magnetic";
 
@@ -40,7 +40,7 @@ const COPY = {
     training: "Training",
     useCases: "Case studies",
     about: "About",
-    cta: "Find your AI opportunities",
+    cta: "Free AI audit",
     categories: "Categories",
     products: "Products",
     cat: {
@@ -67,7 +67,7 @@ const COPY = {
     training: "Formazione",
     useCases: "Casi studio",
     about: "Chi siamo",
-    cta: "Trova le tue opportunità di IA",
+    cta: "Audit IA gratuito",
     categories: "Categorie",
     products: "Prodotti",
     cat: {
@@ -94,7 +94,7 @@ const COPY = {
     training: "Formação",
     useCases: "Casos de estudo",
     about: "Sobre nós",
-    cta: "Oportunidades de IA",
+    cta: "Auditoria IA gratuita",
     categories: "Categorias",
     products: "Produtos",
     cat: {
@@ -158,7 +158,7 @@ function buildMenu(locale) {
       { key: "about", title: t.about, href: h("/about"), match: ["/about"] },
       { key: "contact", title: t.contact, href: h("/contact"), match: ["/contact"] },
     ],
-    cta: { title: t.cta, href: h("/") + "#opportunity-finder" },
+    cta: { title: t.cta, href: AUDIT_HREF[locale] || AUDIT_HREF.en },
     home: h("/"),
   };
 }

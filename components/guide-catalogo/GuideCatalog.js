@@ -11,7 +11,7 @@ import VisitaBeacon from "./VisitaBeacon";
 import ClickVideo from "@/components/ui/ClickVideo";
 import { VIA_MAIL, withVia } from "@/lib/guideEmailTesti";
 
-const FINDER = "/it#opportunity-finder";
+const FINDER = "/it/automazioni-ia#opportunity-finder"; // il Finder non è più in home dal 10/12/2026
 
 const SECTIONS = [
   { porta: "ruolo", tab: "Ruolo", title: "Per ruolo", sub: "Cosa cambia con l’IA nel tuo lavoro." },

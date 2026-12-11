@@ -39,7 +39,7 @@ export default function PrivacyPolicyPT() {
                 Automis, AI &amp; Marketing Agency
               </p>
               <p className="body-text text-white/70">
-                Última atualização: 29 de julho de 2026
+                Última atualização: 10 de dezembro de 2026
               </p>
             </div>
 
@@ -83,7 +83,7 @@ export default function PrivacyPolicyPT() {
                   <div className="bg-blue-darkest/30 backdrop-blur-lg border border-blue-middle/20 rounded-2xl p-8 hover:bg-yellow-light/30 hover:border-yellow-light/30 transition-all duration-300">
                     <h3 className="card-heading text-white mb-4">2.1 Dados recolhidos diretamente do utilizador</h3>
                     <p className="body-text text-white/90 mb-4">
-                      Quando visita o nosso site, marca uma discovery call, solicita uma Jumpstart Audit ou nos contacta, podemos recolher:
+                      Quando visita o nosso site, marca uma discovery call, solicita uma auditoria IA gratuita ou nos contacta, podemos recolher:
                     </p>
                     <ul className="body-text text-white/90 space-y-2">
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>Nome e apelido</span></li>
@@ -153,6 +153,20 @@ export default function PrivacyPolicyPT() {
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>Endereço IP, tipo de browser, sistema operativo, informações do dispositivo</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>Cookies e tecnologias de rastreio semelhantes (ver Secção 12)</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>Logs de utilização do site e dados de analytics</span></li>
+                    </ul>
+                  </div>
+
+                  <div className="bg-blue-darkest/30 backdrop-blur-lg border border-blue-middle/20 rounded-2xl p-8 hover:bg-yellow-light/30 hover:border-yellow-light/30 transition-all duration-300">
+                    <h3 className="card-heading text-white mb-4">2.7 Dados tratados para a auditoria IA gratuita</h3>
+                    <p className="body-text text-white/90 mb-4">
+                      Quando solicita a nossa <span className="font-bold">auditoria IA gratuita</span>, tratamos o seguinte:
+                    </p>
+                    <ul className="body-text text-white/90 space-y-2">
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">O que nos fornece:</span> a ligação para o seu site ou para a sua ficha do Google Maps, o nome e o email e, opcionalmente, o seu objetivo principal, quantos pedidos de novos clientes recebe por mês e o valor médio de um cliente.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">O que recolhemos:</span> apenas dados públicos do seu negócio: a ficha do Google Maps e as avaliações, as páginas do site e a sua velocidade de carregamento no telemóvel, os perfis públicos de Instagram e Facebook e a Meta Ad Library, as respostas que os assistentes de IA (ChatGPT, Perplexity, Gemini, a IA da Google) dão às perguntas típicas dos clientes e os dados de pesquisa da Google. Não acedemos às suas contas e nunca pedimos palavras-passe.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">Finalidade e fundamento jurídico:</span> preparar a auditoria e enviá-la para o seu email, o que constitui uma diligência efetuada a seu pedido (Art. 6.º, n.º 1, alínea b) do RGPD). Os emails úteis que possam seguir-se, ocasionalmente, baseiam-se no seu consentimento (Art. 6.º, n.º 1, alínea a) do RGPD) e pode cancelar a subscrição a qualquer momento.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">Quem a vê:</span> a auditoria é enviada apenas para o seu email. Não a publicamos, não a mostramos a mais ninguém e não vendemos dados. Os fornecedores envolvidos estão listados na Secção 5.2.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">Durante quanto tempo:</span> os dados públicos recolhidos para a auditoria e o PDF são eliminados dos nossos servidores após 30 dias. Os seus dados de contacto (nome, email, ligação e respostas opcionais) permanecem no nosso CRM até cancelar a subscrição ou pedir o apagamento.</span></li>
                     </ul>
                   </div>
                 </div>
@@ -246,7 +260,10 @@ export default function PrivacyPolicyPT() {
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">GoHighLevel / LeadConnector:</span> plataforma de CRM e marketing automation</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Vercel, GitHub, Supabase:</span> infraestrutura e hosting</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Twilio:</span> infraestrutura telefónica para Voice AI</span></li>
-                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">OpenAI, Anthropic:</span> fornecedores de modelos de linguagem utilizados para gerar as respostas dos assistentes de IA e dos chatbots</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">OpenAI, Anthropic:</span> fornecedores de modelos de linguagem utilizados para gerar as respostas dos assistentes de IA e dos chatbots e, no caso da Anthropic, para redigir o texto do relatório da auditoria IA gratuita</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">DataForSEO:</span> dados do Google Maps, avaliações, pesquisa e respostas de IA usados na auditoria IA gratuita</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Google</span> (PageSpeed Insights e APIs associadas)<span className="font-semibold">:</span> medições da velocidade do site para a auditoria IA gratuita</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">ScrapeCreators:</span> perfis sociais públicos e dados da biblioteca de anúncios usados na auditoria IA gratuita</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Hetzner Online GmbH:</span> alojamento de servidores europeus (Alemanha) para a nossa infraestrutura de automação self-hosted</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Fathom:</span> gravação e transcrição das nossas reuniões comerciais e com clientes</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Calendly, Cal.com, Google:</span> serviços de scheduling e marcação</span></li>
@@ -295,6 +312,7 @@ export default function PrivacyPolicyPT() {
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Gravações e transcrições Voice AI</span>: conservadas por 6 meses a contar da chamada, sendo depois eliminadas automaticamente, salvo um período de conservação diferente acordado por escrito com o Cliente.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Dados de contactos e CRM</span>: durante a vigência do serviço. Eliminados no prazo de 90 dias após a cessação do contrato.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Dados de contas publicitárias</span>: os relatórios são conservados durante a vigência do serviço mais 3 meses. Os dados em bruto das plataformas não são conservados a longo prazo pela Automis.</span></li>
+                    <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Auditoria IA gratuita</span>: os dados públicos recolhidos e o PDF são eliminados após <span className="font-bold">30 dias</span>. Os dados de contacto de quem solicitou a auditoria (nome, email, ligação, respostas opcionais) permanecem no nosso CRM até a pessoa cancelar a subscrição ou pedir o apagamento.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Analytics e logs do site</span>: máximo de 12 meses.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Dados de marketing (baseados em consentimento)</span>: até à retirada do consentimento.</span></li>
                   </ul>

@@ -26,7 +26,7 @@ const TermsOfServiceIT = () => {
             <div className="mb-12">
               <h1 className="hero-heading text-white mb-4 uppercase">TERMINI E CONDIZIONI DI SERVIZIO</h1>
               <p className="sub-heading text-white/90 mb-2">Automis — AI & Marketing Agency</p>
-              <p className="body-text text-white/60">Ultimo aggiornamento: 29 luglio 2026</p>
+              <p className="body-text text-white/60">Ultimo aggiornamento: 10 dicembre 2026</p>
             </div>
 
             <div className="max-w-4xl space-y-12">
@@ -85,12 +85,12 @@ const TermsOfServiceIT = () => {
                       <li><Link href="https://www.facebook.com/terms/" target="_blank" rel="noopener noreferrer" className="hover:text-blue-middle transition-all">Meta Terms of Service</Link></li>
                       <li><Link href="https://help.instagram.com/581066165581870" target="_blank" rel="noopener noreferrer" className="hover:text-blue-middle transition-all">Instagram Terms of Use</Link></li>
                     </ul>
-                    <p className="body-text text-white/80">Automis non utilizza metodi non ufficiali, scraping, bot non autorizzati o strumenti che violino le policy di Meta. L’app Automis è registrata su <Link href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer" className="text-blue-middle hover:underline">Meta for Developers</Link> e opera con permessi approvati tramite il processo di App Review di Meta.</p>
+                    <p className="body-text text-white/80">Nell’automazione degli account Meta del Cliente (Facebook e Instagram), Automis non utilizza metodi non ufficiali, scraping, bot non autorizzati o strumenti che violino le policy di Meta. L’app Automis è registrata su <Link href="https://developers.facebook.com/" target="_blank" rel="noopener noreferrer" className="text-blue-middle hover:underline">Meta for Developers</Link> e opera con permessi approvati tramite il processo di App Review di Meta. L’audit IA gratuito è un servizio separato: legge solo dati visibili pubblicamente, come il numero di follower dei profili pubblici e le inserzioni nella Libreria inserzioni di Meta, e non accede mai agli account di nessuno (vedi 2.5).</p>
                   </div>
 
                   <div>
-                    <h3 className="text-lg font-bold text-blue-middle mb-2">2.5 Jumpstart Audit e Consulenza</h3>
-                    <p className="body-text text-white/80">Analisi completa del funnel di marketing del Cliente, performance pubblicitarie, tasso di chiamate perse e opportunità di crescita. Include discovery call, audit deck dettagliato, workshop di 60 minuti e roadmap di crescita a 90 giorni.</p>
+                    <h3 className="text-lg font-bold text-blue-middle mb-2">2.5 Audit IA gratuito e Consulenza</h3>
+                    <p className="body-text text-white/80">L’audit IA gratuito è fornito senza costi e generato in modo automatico a partire da dati pubblici disponibili al momento della raccolta. Le cifre indicate nell’audit sono stime e il testo scritto dall’IA può contenere imprecisioni. Ha scopo esclusivamente informativo, non garantisce alcun risultato e non comporta alcun obbligo di acquisto dei nostri servizi. Le call di consulenza, se richieste, si svolgono come concordato con il Cliente.</p>
                   </div>
                 </div>
               </div>

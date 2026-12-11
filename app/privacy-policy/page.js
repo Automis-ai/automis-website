@@ -29,7 +29,7 @@ const PrivacyPolicy = () => {
                 Automis — AI & Marketing Agency
               </p>
               <p className="body-text text-white/70">
-                Last updated: July 29, 2026
+                Last updated: December 10, 2026
               </p>
             </div>
 
@@ -73,7 +73,7 @@ const PrivacyPolicy = () => {
                   <div className="bg-blue-darkest/30 backdrop-blur-lg border border-blue-middle/20 rounded-2xl p-8 hover:bg-yellow-light/30 hover:border-yellow-light/30 transition-all duration-300">
                     <h3 className="card-heading text-white mb-4">2.1 Data collected directly from you</h3>
                     <p className="body-text text-white/90 mb-4">
-                      When you visit our website, book a discovery call, request a Jumpstart Audit, or otherwise contact us, we may collect:
+                      When you visit our website, book a discovery call, request a free AI audit, or otherwise contact us, we may collect:
                     </p>
                     <ul className="body-text text-white/90 space-y-2">
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>Full name</span></li>
@@ -143,6 +143,20 @@ const PrivacyPolicy = () => {
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>IP address, browser type, operating system, device information</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>Cookies and similar tracking technologies (see Section 12)</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span>Website usage logs and analytics data</span></li>
+                    </ul>
+                  </div>
+
+                  <div className="bg-blue-darkest/30 backdrop-blur-lg border border-blue-middle/20 rounded-2xl p-8 hover:bg-yellow-light/30 hover:border-yellow-light/30 transition-all duration-300">
+                    <h3 className="card-heading text-white mb-4">2.7 Data processed for the free AI audit</h3>
+                    <p className="body-text text-white/90 mb-4">
+                      When you request our <span className="font-bold">free AI audit</span>, we process the following:
+                    </p>
+                    <ul className="body-text text-white/90 space-y-2">
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">What you give us:</span> a link to your website or Google Maps listing, your name and email, and, optionally, your main goal, how many new-customer enquiries you get per month and the average value of a customer.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">What we collect:</span> public data about your business only: your Google Maps listing and its reviews, your website pages and their loading speed on a phone, your public Instagram and Facebook profiles and the Meta Ad Library, the answers that AI assistants (ChatGPT, Perplexity, Gemini, Google’s AI) give to typical customer questions, and Google search data. We do not access your accounts and we never ask for passwords.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">Why and legal basis:</span> to prepare the audit and send it to your email, which is a step taken at your request (Art. 6.1.b GDPR). Occasional useful emails after that are sent on the basis of your consent (Art. 6.1.a GDPR), and you can unsubscribe at any time.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">Who sees it:</span> the audit is sent only to your email. We do not publish it, we do not show it to anyone else and we do not sell data. The providers involved are listed in Section 5.2.</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-bold">How long:</span> the public data collected for the audit and the PDF are deleted from our servers after 30 days. Your contact details (name, email, link and optional answers) stay in our CRM until you unsubscribe or ask us to erase them.</span></li>
                     </ul>
                   </div>
                 </div>
@@ -236,7 +250,10 @@ const PrivacyPolicy = () => {
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">GoHighLevel / LeadConnector:</span> CRM and marketing automation platform</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Vercel, GitHub, Supabase:</span> infrastructure and hosting</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Twilio:</span> telephony infrastructure for Voice AI</span></li>
-                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">OpenAI, Anthropic:</span> large language model providers used to generate the responses of AI assistants and chatbots</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">OpenAI, Anthropic:</span> large language model providers used to generate the responses of AI assistants and chatbots and, for Anthropic, to write the text of the free AI audit report</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">DataForSEO:</span> Google Maps, reviews, search and AI-answer data used for the free AI audit</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Google</span> (PageSpeed Insights and related APIs)<span className="font-semibold">:</span> website speed measurements for the free AI audit</span></li>
+                      <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">ScrapeCreators:</span> public social profiles and ad library data used for the free AI audit</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Hetzner Online GmbH:</span> European server hosting (Germany) for our self-hosted automation infrastructure</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Fathom:</span> recording and transcription of our own sales and client meetings</span></li>
                       <li className="flex items-start"><span className="mr-3 mt-1">•</span><span><span className="font-semibold">Calendly, Cal.com, Google:</span> scheduling and booking services</span></li>
@@ -285,6 +302,7 @@ const PrivacyPolicy = () => {
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Voice AI call recordings and transcripts</span>: retained for  <span className="font-bold">6 months</span> after the call, then automatically deleted, unless the Client agrees a different retention period in writing.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Lead and CRM data</span>: for the duration of the Client engagement. Deleted within  <span className="font-bold">90 days</span> of contract termination.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Ad account data</span>: performance reports are retained for the duration of the engagement plus  <span className="font-bold">3 months</span>. Raw platform data is accessed but not stored long-term by Automis.</span></li>
+                    <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Free AI audit</span>: the public data collected and the PDF are deleted after <span className="font-bold">30 days</span>. The contact details of the person who requested the audit (name, email, link, optional answers) are kept in our CRM until they unsubscribe or ask for erasure.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Website analytics and logs</span>: up to 12 months.</span></li>
                     <li className="flex items-start"><span className="mr-3 mt-1">•</span><span> <span className="font-bold">Marketing data (consent-based)</span>: until consent is withdrawn.</span></li>
                   </ul>

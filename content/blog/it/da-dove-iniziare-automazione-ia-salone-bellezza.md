@@ -33,7 +33,7 @@ faqs:
     answer: "Un singolo processo ben scelto va in funzione in una o due settimane e i risultati si vedono subito, perché smetti di perdere prenotazioni dal primo giorno. Sono i progetti lunghi e pieni di funzioni quelli che si arenano."
 ---
 
-Per un salone di bellezza il modo giusto di iniziare con l'IA non è automatizzare tutto insieme, ma partire dal punto che oggi ti fa perdere più clienti. Nella quasi totalità dei casi quel punto sono le chiamate senza risposta mentre hai le mani occupate e i promemoria mancati che lasciano buchi in agenda. Scegli quel processo, automatizzalo, misura per un mese: è il primo passo che rende subito e ti costa poco se dovessi cambiare idea. Se non sai qual è il tuo punto debole, una [Jumpstart Audit che mappa dove il salone perde davvero clienti](/it/jumpstart-audit) te lo mette nero su bianco prima di spendere un euro in automazione.
+Per un salone di bellezza il modo giusto di iniziare con l'IA non è automatizzare tutto insieme, ma partire dal punto che oggi ti fa perdere più clienti. Nella quasi totalità dei casi quel punto sono le chiamate senza risposta mentre hai le mani occupate e i promemoria mancati che lasciano buchi in agenda. Scegli quel processo, automatizzalo, misura per un mese: è il primo passo che rende subito e ti costa poco se dovessi cambiare idea. Se non sai qual è il tuo punto debole, un [audit IA gratuito che controlla come si presenta il salone online](/it/audit-ia-gratuito) te lo mette nero su bianco prima di spendere un euro in automazione.
 
 ## Da dove si comincia con l'automazione IA in un salone?
 

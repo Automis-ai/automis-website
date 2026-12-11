@@ -97,7 +97,7 @@ function getSectionFallback(pathnameNoLang) {
     "about",
     "contact",
     "blog",
-    "jumpstart-audit",
+    "free-ai-audit",
   ]);
 
   const first = parts[0];

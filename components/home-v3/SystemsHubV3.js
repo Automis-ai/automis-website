@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { addLangPrefix } from "@/lib/locales";
+import { addLangPrefix, FINDER_HREF } from "@/lib/locales";
 import { getCopy } from "@/components/v2/copy/getCopy";
 import { getRegion, usCopy } from "@/lib/region";
 import PageHeroV3 from "./PageHeroV3";
@@ -84,7 +84,7 @@ export default function SystemsHubV3({ locale = "it" }) {
           <h2 className="hv3-h2 font-display">{t.cta.title}</h2>
           <p className="hv3-lead">{t.cta.line}</p>
           <div className="hv3-ctas">
-            <Link className="hv3-btn hv3-btn--p" href={`${addLangPrefix("/", locale)}#opportunity-finder`}>
+            <Link className="hv3-btn hv3-btn--p" href={FINDER_HREF[locale] || FINDER_HREF.en}>
               {t.cta.button}
             </Link>
           </div>
