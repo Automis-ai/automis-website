@@ -299,7 +299,7 @@ export const FA = {
     trust: ["Grátis", "Só dados públicos", "9 páginas por email"],
     form: {
       site: "Site ou ficha no Google Maps",
-      sitePh: "O seu site, Maps ou rede social",
+      sitePh: "Site, Maps ou rede social",
       name: "Nome",
       namePh: "O seu nome",
       email: "Email",
