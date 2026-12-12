@@ -3,9 +3,9 @@ import Link from "next/link";
 import { ORG_ID } from "@/components/site/OrganizationJsonLd";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import CTAButton from "@/components/CTAButton";
 import BlogToc from "@/components/blog/BlogToc";
 import ToolEmbed from "@/components/blog/ToolEmbed";
+import AuditBlogBox from "@/components/free-audit/AuditBlogBox";
 import {
   getAuthor,
   getAuthorBio,
@@ -26,9 +26,6 @@ const BOOKING_URL = {
   it: "https://api.leadconnectorhq.com/widget/bookings/automis-it",
   pt: "https://api.leadconnectorhq.com/widget/bookings/pt-automis",
 };
-
-/** Contact page path per locale. */
-const CONTACT_PATH = { en: "/contact", it: "/it/contact", pt: "/pt/contact" };
 
 /**
  * Google "Favorites": readers who add automis.ai see our articles more often in
@@ -295,6 +292,10 @@ export default function ArticleLayout({
                     const code = node && node.children && node.children[0];
                     const cls = (code && code.properties && code.properties.className) || [];
                     if (cls.includes("language-tool")) {
+                      // ```tool free-ai-audit``` = il form dell'audit gratuito dentro il testo (12/12/2026)
+                      if (nodeText(code).trim() === "free-ai-audit") {
+                        return <AuditBlogBox locale={locale} variant="inline" />;
+                      }
                       return <ToolEmbed spec={nodeText(code)} locale={locale} />;
                     }
                     return <pre>{children}</pre>;
@@ -345,28 +346,12 @@ export default function ArticleLayout({
             {/* Google favorites: mobile/tablet only (desktop has it in the sidebar) */}
             {favorites("inline")}
 
-            {/* CTA (contained brand card) */}
-            <div className="blog-cta">
-              <h2>{labels.ctaTitle}</h2>
-              <p>{labels.ctaText}</p>
-              <div className="blog-cta-actions">
-                <CTAButton
-                  href={BOOKING_URL[locale] || BOOKING_URL.en}
-                  external={true}
-                  variant="primary"
-                  size="large"
-                >
-                  {labels.ctaPrimary}
-                </CTAButton>
-                <CTAButton
-                  href={CONTACT_PATH[locale] || CONTACT_PATH.en}
-                  variant="secondary"
-                  size="large"
-                >
-                  {labels.ctaSecondary}
-                </CTAButton>
-              </div>
-            </div>
+            {/* CTA: audit IA gratuito (12/12/2026), la call resta come link secondario */}
+            <AuditBlogBox
+              locale={locale}
+              bookingUrl={BOOKING_URL[locale] || BOOKING_URL.en}
+              bookingLabel={labels.ctaPrimary}
+            />
 
             {/* related */}
             {related.length > 0 && (

@@ -819,6 +819,115 @@
   }
 }
 
+/* ---------- Box in fondo agli articoli del blog ---------- */
+.fa-blogbox {
+  position: relative;
+  margin-top: 3.5rem;
+  padding: 36px 32px 28px;
+  border-radius: 24px;
+  background: radial-gradient(80% 60% at 70% 0%, rgba(60, 145, 230, 0.22), transparent 70%), var(--hv3-bg);
+  color: #fff;
+  overflow: hidden;
+  scroll-margin-top: 110px;
+}
+.fa-blogbox__head {
+  display: grid;
+  grid-template-columns: 1fr 210px;
+  gap: 24px;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.fa-blogbox__title {
+  margin: 12px 0 0;
+  font-size: clamp(24px, 2.6vw, 30px);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+  color: #fff;
+}
+.fa-blogbox__lead {
+  margin: 12px 0 0;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--hv3-ink-2);
+}
+.fa-blogbox__peek {
+  aspect-ratio: 1.1;
+}
+.fa-blogbox__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin-top: 16px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.fa-blogbox__links a {
+  color: var(--hv3-accent);
+  text-decoration: none;
+}
+.fa-blogbox__links a:last-child:not(:first-child) {
+  color: var(--hv3-ink-2);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.fa-blogbox__links a:hover {
+  color: #fff;
+}
+/* Dentro il testo (```tool free-ai-audit```): le regole di .blog-article su p e a vincerebbero, quindi qui sono più specifiche */
+.fa-blogbox--inline {
+  margin: 2.5rem 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.fa-blogbox.fa-blogbox--inline p {
+  margin: 0;
+  color: inherit;
+}
+.fa-blogbox.fa-blogbox--inline .fa-blogbox__title {
+  margin: 12px 0 0;
+  color: #fff;
+}
+.fa-blogbox.fa-blogbox--inline .fa-blogbox__lead {
+  margin: 12px 0 0;
+  color: var(--hv3-ink-2);
+}
+.fa-blogbox.fa-blogbox--inline .fa-form__err {
+  margin: 10px 2px 0;
+  color: #ffb3b3;
+}
+.fa-blogbox.fa-blogbox--inline .fa-form__fine {
+  margin: 8px 2px 0;
+  color: var(--hv3-ink-3);
+}
+.fa-blogbox.fa-blogbox--inline .fa-blogbox__links a {
+  color: var(--hv3-accent);
+  text-decoration: none;
+}
+.fa-blogbox.fa-blogbox--inline .fa-blogbox__links a:hover {
+  color: #fff;
+}
+.fa-blogbox.fa-blogbox--inline .fa-form__fine a {
+  color: var(--hv3-ink-2);
+}
+.fa-blogbox--inline .fa-blogbox__head {
+  grid-template-columns: 1fr;
+  margin-bottom: 20px;
+}
+@media (max-width: 640px) {
+  .fa-blogbox {
+    padding: 28px 18px 22px;
+    border-radius: 20px;
+  }
+  .fa-blogbox__head {
+    grid-template-columns: 1fr;
+  }
+  .fa-blogbox__peek {
+    display: none;
+  }
+}
+
 /* ---------- Spunta del consenso ---------- */
 .fa-consent {
   display: flex;
