@@ -7,19 +7,19 @@ const M = {
   en: {
     title: "Free AI Audit for Your Business | Automis",
     description:
-      "Drop your website or Google listing link and get a free 9-page audit: Google reviews, AI visibility on ChatGPT and Gemini, search, social and website, with the 3 things to fix first.",
+      "Send your website or Google listing link for a free 9-page audit: reviews, visibility on ChatGPT and Gemini, search, social and the 3 things to fix first.",
     og: "Free AI audit: how Google and AI see your business",
   },
   it: {
     title: "Audit IA gratuito per la tua attività | Automis",
     description:
-      "Lascia il link del sito o della scheda Google e ricevi gratis un audit di 9 pagine: recensioni, visibilità su ChatGPT e Gemini, Google, social e sito, con le 3 cose da sistemare per prime.",
+      "Lascia il link del sito o della scheda Google e ricevi gratis un audit di 9 pagine: recensioni, visibilità su ChatGPT e Gemini e le 3 cose da sistemare.",
     og: "Audit IA gratuito: come ti vedono Google e l'IA",
   },
   pt: {
     title: "Auditoria IA gratuita para o seu negócio | Automis",
     description:
-      "Deixe o link do seu site ou da ficha no Google e receba grátis uma auditoria de 9 páginas: avaliações, visibilidade no ChatGPT e Gemini, Google, redes sociais e site, com as 3 coisas a resolver primeiro.",
+      "Deixe o link do site ou da ficha no Google e receba uma auditoria grátis de 9 páginas: avaliações, presença no ChatGPT e Gemini e as 3 coisas a resolver.",
     og: "Auditoria IA gratuita: como o Google e a IA o veem",
   },
 };
