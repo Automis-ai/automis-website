@@ -69,7 +69,8 @@ const nextConfig = {
         // Le pagine della guida (IT/EN) dipendono dal cookie di accesso: restano fuori, altrimenti la CDN
         // servirebbe a tutti la risposta del primo visitatore (il rimando alla landing, o peggio la guida
         // aperta a chi non ha fatto l'email). La CDN non guarda i cookie.
-        source: "/((?!api/|en/try|it/alternativa-a-manychat/guida|manychat-alternative/guide|it/guide$|it/guide/).*)",
+        // /report/<codice> (14/12): redirect a un link firmato valido un'ora, va chiesto fresco a ogni clic.
+        source: "/((?!api/|report/|en/try|it/alternativa-a-manychat/guida|manychat-alternative/guide|it/guide$|it/guide/).*)",
         headers: [
           { key: "Vercel-CDN-Cache-Control", value: "max-age=3600" },
           { key: "CDN-Cache-Control", value: "max-age=3600" },
