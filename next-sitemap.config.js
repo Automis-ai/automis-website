@@ -217,6 +217,7 @@ const STATIC_PATHS = [
   "/it/blog/software-riattivazione-pazienti-studio-dentistico",
   "/it/blog/migliori-gestionali-agenzie-immobiliari-abbinamento-clienti",
   "/it/blog/seo-per-studi-legali-cosa-include-quanto-costa",
+  "/it/blog/scheda-google-my-business-come-controllarla",
   // Portuguese tools
   "/pt/tools",
   "/pt/tools/calculadora-chamadas-perdidas",
