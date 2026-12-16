@@ -103,6 +103,7 @@ const STATIC_PATHS = [
   "/blog/best-crm-for-small-estate-agents-property-matching",
   "/blog/estimate-follow-up-software-for-contractors",
   "/blog/free-website-audit-checklist",
+  "/blog/how-to-get-more-google-reviews",
   "/playbook",
   "/manychat-alternative", // EN guide (twin of /it/alternativa-a-manychat)
   "/contact",
