@@ -212,6 +212,7 @@ const STATIC_PATHS = [
   "/pt/blog/software-marcacao-consultas-clinica-estetica",
   "/pt/blog/quanto-custa-assistente-de-voz-clinica-dentaria",
   "/pt/blog/chatbot-whatsapp-preco-quanto-custa",
+  "/pt/blog/perfil-de-empresa-no-google-auditoria",
   "/it/blog/recupero-chiamate-perse-agenzia-immobiliare",
   "/it/blog/migliori-software-recensioni-google-studi-medici",
   "/it/blog/migliori-strumenti-automazione-dm-instagram",
