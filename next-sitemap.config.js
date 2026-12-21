@@ -104,6 +104,7 @@ const STATIC_PATHS = [
   "/blog/estimate-follow-up-software-for-contractors",
   "/blog/free-website-audit-checklist",
   "/blog/how-to-get-more-google-reviews",
+  "/blog/how-to-appear-in-google-ai-overviews",
   "/playbook",
   "/manychat-alternative", // EN guide (twin of /it/alternativa-a-manychat)
   "/contact",
