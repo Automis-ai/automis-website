@@ -168,6 +168,7 @@ const STATIC_PATHS = [
   "/it/blog/ia-privata-documenti-agenzia-immobiliare",
   "/it/blog/da-dove-iniziare-automazione-ia-studio-commercialista",
   "/it/blog/intelligenza-artificiale-per-avvocati-strumenti",
+  "/it/blog/seo-locale-da-dove-partire",
   "/it/contact",
   "/it/privacy-policy",
   "/it/terms-of-service",
