@@ -227,6 +227,7 @@ const STATIC_PATHS = [
   "/it/blog/scheda-google-my-business-come-controllarla",
   "/it/blog/analisi-profilo-instagram-gratis",
   "/it/blog/come-farsi-consigliare-da-chatgpt",
+  "/it/blog/analisi-sito-web-gratis-cosa-controllare",
   // Portuguese tools
   "/pt/tools",
   "/pt/tools/calculadora-chamadas-perdidas",
