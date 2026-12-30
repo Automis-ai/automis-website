@@ -10,6 +10,7 @@ import {
   addLangPrefix,
   isLocalisedDetail,
   resolveTarget,
+  declaredTranslation,
 } from "@/lib/locales";
 
 /**
@@ -45,34 +46,6 @@ const LANGS = [
 // addLangPrefix) now live in lib/locales.js, shared with LocaleBootstrapper.
 // Keeping a second copy here is what let the two drift apart. Keep LANGS in sync
 // with PREFIXED there.
-
-/** hreflang code emitted per locale (must match lib/blog.js HREFLANG). */
-const HREFLANG = { en: "en", it: "it-IT", pt: "pt-PT" };
-
-/**
- * The translation this page itself declares for `targetLang`, or null.
- *
- * Pages render <link rel="alternate" hreflang> for their real translations, and
- * (since the hreflang fix in lib/blog.js) only for translations that actually
- * exist. So the page is the authority on where its twin lives, and reading it
- * beats reconstructing a URL: it gets localised slugs right for free
- * (/tools/missed-call-revenue-calculator -> /it/tools/calcolatore-chiamate-perse),
- * which a prefix swap turns into a 404.
- */
-function declaredTranslation(targetLang) {
-  if (typeof document === "undefined") return null;
-  const code = HREFLANG[targetLang] || targetLang;
-  const link = document.querySelector(
-    `link[rel="alternate"][hreflang="${code}"]`
-  );
-  if (!link || !link.href) return null;
-  try {
-    // Keep it a same-origin path so the client router handles it.
-    return new URL(link.href).pathname;
-  } catch {
-    return null;
-  }
-}
 
 function getSectionFallback(pathnameNoLang) {
   // Optional fallback: if a specific page doesn't exist in target lang,

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import { usePathname, useRouter } from "next/navigation";
-import { localeFromPath, stripLangPrefix, addLangPrefix, isSingleLanguagePage } from "@/lib/locales";
+import { localeFromPath, declaredTranslation, isSingleLanguagePage } from "@/lib/locales";
 
 const STORAGE_KEY = "automis_locale";
 
@@ -55,12 +55,21 @@ export default function LocaleBootstrapper() {
         : browserLang.startsWith("pt")
         ? "pt"
         : "en";
-      localStorage.setItem(STORAGE_KEY, preferred);
 
-      if (preferred !== "en") {
-        const noLang = stripLangPrefix(pathname || "/");
-        router.replace(addLangPrefix(noLang, preferred));
+      if (preferred === "en") {
+        localStorage.setItem(STORAGE_KEY, preferred);
+        return;
       }
+
+      // Go only where the page itself says its translation lives (hreflang). Guessing
+      // /it + path sent every first-time IT/PT visitor of ~60 English pages (articles
+      // and tools have localised slugs) to a 404. No declared twin: stay here and
+      // persist nothing, so the next page with a translation still auto-detects.
+      // The "en" check skips tags left over from the previous page after a client navigation.
+      const twin = declaredTranslation("en") === pathname ? declaredTranslation(preferred) : null;
+      if (!twin) return;
+      localStorage.setItem(STORAGE_KEY, preferred);
+      router.replace(twin);
     } catch {
       // ignore
     }
