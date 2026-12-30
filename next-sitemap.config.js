@@ -107,6 +107,7 @@ const STATIC_PATHS = [
   "/blog/how-to-appear-in-google-ai-overviews",
   "/blog/local-seo-audit-checklist",
   "/blog/google-business-profile-audit",
+  "/blog/best-seo-for-law-firms",
   "/playbook",
   "/manychat-alternative", // EN guide (twin of /it/alternativa-a-manychat)
   "/contact",
