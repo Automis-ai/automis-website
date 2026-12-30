@@ -34,13 +34,13 @@ faqs:
 
 Per uno studio dentistico in Italia il miglior software di riattivazione dei pazienti è quello che manda davvero il primo messaggio questo mese e prenota chi risponde, e il prezzo va da zero a qualche decina di euro per gli strumenti da configurare da soli, fino a 297 € al mese per un servizio gestito. Se il tuo gestionale ha già comunicazioni automatiche e in segreteria c'è tempo, parti da lì. Se nessuno ha tempo, un servizio chiavi in mano batte qualsiasi app da configurare da soli.
 
-Ho co-fondato Automis e siamo in questa lista: giudicaci con la stessa severità delle altre voci. Ci metto per primi perché richiamare chi è già nel tuo elenco pazienti è parte del follow-up che costruiamo per gli studi. Parlo di Automis, agenzia di automazione IA che costruisce e gestisce questi sistemi per piccole imprese in tutta Europa, e ho cercato di essere severo con la nostra voce "Da sapere" quanto con le altre. Per il quadro generale, guarda la pagina sulle [automazioni con IA per studi e cliniche](/it/ai-automations).
+Ho co-fondato Automis e siamo in questa lista: giudicaci con la stessa severità delle altre voci. Richiamare chi è già nel tuo elenco pazienti è parte del follow-up che costruiamo per gli studi. Parlo di Automis, agenzia di automazione IA che costruisce e gestisce questi sistemi per piccole imprese in tutta Europa, e ho cercato di essere severo con la nostra voce "Da sapere" quanto con le altre. Per il quadro generale, guarda la pagina sulle [automazioni con IA per studi e cliniche](/it/ai-automations).
 
 | Opzione | Ideale per | Prezzo di partenza | Un dato chiave |
 |---|---|---|---|
-| Automis | Studi che vogliono tutto gestito da altri | Da 297 EUR al mese | Costruiamo e gestiamo noi, anche la prenotazione di chi risponde |
 | OrisDent | Studi che usano già questo gestionale | Prezzo su richiesta | Comunicazioni automatiche via SMS, email e WhatsApp |
 | Xdent | Studi che usano già Xdent | Prezzo su richiesta | App paziente XInfo con notifiche; campagne di richiamo da verificare |
+| Automis | Studi che vogliono tutto gestito da altri | Da 297 EUR al mese | Costruiamo e gestiamo noi, anche la prenotazione di chi risponde |
 | Brevo | Studi che sanno costruire da soli email e SMS | Da 7 EUR al mese (Starter) | Crediti SMS venduti a parte |
 | Mailchimp | Studi che vogliono provare solo l'email | Gratis fino a 250 contatti | SMS come servizio aggiuntivo a pagamento |
 
@@ -57,18 +57,7 @@ Ho scelto questi cinque perché ognuno risponde in modo diverso alla stessa doma
 
 Ho lasciato fuori gli strumenti pensati per altri mercati: i risultati di riattivazione che si leggono online vengono in gran parte da fornitori stranieri e non li cito, perché non ho trovato dati indipendenti sull'Italia. Diffida di ogni "il 35% dei pazienti è tornato": è il caso migliore di un singolo fornitore.
 
-## 1. Automis
-
-Automis non è un'app: è un servizio chiavi in mano. Prendiamo l'elenco dei pazienti inattivi dal tuo gestionale, lo puliamo e lo dividiamo in gruppi, scriviamo i messaggi con il tono del tuo studio e li mandiamo per SMS, email o WhatsApp. Quando un paziente risponde, l'assistente propone gli orari liberi del tuo calendario e prenota, così la risposta diventa un appuntamento in agenda e non un bigliettino sulla scrivania.
-
-Lo stesso sistema copre chiamate perse, prenotazioni e promemoria, quindi la riattivazione non è un altro accesso da ricordare. Come prova: con Clinica Santa Maria, una clinica dentale, abbiamo costruito automazioni su chiamate perse, prenotazioni e no-show. È il lavoro su cui poggia tutto il resto, perché una campagna che riempie l'agenda di pazienti che poi non si presentano ha risolto poco. Non ho numeri di riattivazione di quella clinica da citare e non li invento.
-
-- Ideale per: studi con un grande elenco di pazienti dormienti e nessuno con le ore per lavorarlo.
-- Prezzo: da 297 EUR al mese.
-- Perché si distingue: chiude tutto il ciclo, dalla pulizia dell'elenco alla prenotazione della risposta, sullo stesso sistema dei promemoria.
-- Da sapere: non è un'app che attivi e configuri da solo in un pomeriggio. Prima definiamo insieme a te il perimetro.
-
-## 2. OrisDent
+## 1. OrisDent
 
 Se usi già OrisDent, la [pagina di Infodent](https://infodent.it/confronti/software-gestionale-da-studio) lo descrive con comunicazioni automatiche con i pazienti via SMS, email e WhatsApp, dentro la gestione completa dello studio. La brochure più recente parla di messaggi mirati su una programmazione che lo studio può personalizzare.
 
@@ -79,7 +68,7 @@ La mia lettura: è la strada più comoda per chi ha già il gestionale, perché 
 - Perché si distingue: vive dentro il gestionale dove sono già i dati dei pazienti.
 - Da sapere: le fonti sono discordanti su WhatsApp e non descrivono una campagna dedicata a chi non viene da anni.
 
-## 3. Xdent
+## 2. Xdent
 
 Xdent è il gestionale di CGM Italia. La [scheda di Infodent](https://infodent.it/confronti/software-gestionali-da-studio-6) descrive XInfo, il sistema di comunicazione studio-paziente, con notifiche sullo smartphone del paziente senza costi d'uso. Non ho potuto verificare se Xdent includa un modulo per campagne di richiamo via SMS ed email verso i pazienti inattivi, e non lo do per scontato.
 
@@ -89,6 +78,17 @@ Vale lo stesso discorso di OrisDent. Se sei già su Xdent, chiedi una dimostrazi
 - Prezzo: prezzo su richiesta.
 - Perché si distingue: un'app per il paziente collegata al gestionale.
 - Da sapere: non ho trovato un listino pubblico né una descrizione di una campagna per i pazienti persi da tempo.
+
+## 3. Automis
+
+Automis non è un'app: è un servizio chiavi in mano. Prendiamo l'elenco dei pazienti inattivi dal tuo gestionale, lo puliamo e lo dividiamo in gruppi, scriviamo i messaggi con il tono del tuo studio e li mandiamo per SMS, email o WhatsApp. Quando un paziente risponde, l'assistente propone gli orari liberi del tuo calendario e prenota, così la risposta diventa un appuntamento in agenda e non un bigliettino sulla scrivania.
+
+Lo stesso sistema copre chiamate perse, prenotazioni e promemoria, quindi la riattivazione non è un altro accesso da ricordare. Come prova: con Clinica Santa Maria, una clinica dentale, abbiamo costruito automazioni su chiamate perse, prenotazioni e no-show. È il lavoro su cui poggia tutto il resto, perché una campagna che riempie l'agenda di pazienti che poi non si presentano ha risolto poco. Non ho numeri di riattivazione di quella clinica da citare e non li invento.
+
+- Ideale per: studi con un grande elenco di pazienti dormienti e nessuno con le ore per lavorarlo.
+- Prezzo: da 297 EUR al mese.
+- Perché si distingue: chiude tutto il ciclo, dalla pulizia dell'elenco alla prenotazione della risposta, sullo stesso sistema dei promemoria.
+- Da sapere: non è un'app che attivi e configuri da solo in un pomeriggio. Prima definiamo insieme a te il perimetro.
 
 ## 4. Brevo
 

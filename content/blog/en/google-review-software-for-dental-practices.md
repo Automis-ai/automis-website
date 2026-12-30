@@ -34,13 +34,13 @@ faqs:
 
 For most dental practices the best Google review software is the one that actually sends the request after every visit, and that depends on who is running it. If you have a motivated person and no budget, a free Google link and QR code will do. If nobody has the time, a done-for-you setup beats any app you have to configure yourself.
 
-I co-founded Automis, and we are on this list, so grade our entry the way you would grade anyone marking their own homework. I put us first because collecting and answering reviews is part of the patient follow-up we build for dental practices, and I have tried to be as hard on our "worth knowing" line as on everyone else's. If you want the wider picture first, our [AI automations for clinics](/ai-automations) page shows what we build around the front desk.
+I co-founded Automis, and we are on this list, so grade our entry the way you would grade anyone marking their own homework. Collecting and answering reviews is part of the patient follow-up we build for dental practices, and I have tried to be as hard on our "worth knowing" line as on everyone else's. If you want the wider picture first, our [AI automations for clinics](/ai-automations) page shows what we build around the front desk.
 
 | Option | Best for | Starting price | One key fact |
 |---|---|---|---|
-| Automis | Practices that want it run for them | From 297 EUR per month | We build and run it, including replies and private routing of complaints |
 | Birdeye | Multi-site groups | Price on request | UK dental case study, integrations with UK practice software |
 | GatherUp | Single practices that want a self-serve tool | USD 99 per month, 1 location | AI-drafted replies, QR codes, up to 300 SMS per location per month |
+| Automis | Practices that want it run for them | From 297 EUR per month | We build and run it, including replies and private routing of complaints |
 | NiceJob | Small practices that like simple software | USD 95 per month (Starter) | SMS and email review requests, UK availability not stated |
 | Google link and QR code | Practices starting from zero | Free | Manual: someone has to remember to send it |
 
@@ -57,7 +57,29 @@ I picked these five because each one solves a different version of the same prob
 
 I left out any tool where I could not confirm what it costs or whether it is sold to a European practice. That is also why Podium is not here: I could not confirm UK availability for dental practices, and its [pricing page](https://www.podium.com/pricing) sends you to sales.
 
-## 1. Automis
+## 1. Birdeye
+
+Birdeye is the large reputation platform. Its [pricing page](https://www.birdeye.com/pricing/) publishes no prices, only a form with location bands from 1 to 3 up to 1000 or more, and says pricing is built around what you deploy at your locations. It does have a real UK dental footprint: its case study with [mydentist](https://birdeye.com/uk/resources/case-studies/how-mydentist-hit-99-google-review-responses-and-streamlined-more-than-530-listings/) covers more than 530 listings and a 99% Google review response rate, and it lists an integration with UltimoDental.
+
+My read: it makes sense if you run a group with many sites and someone whose job is reputation. For a single practice, I would want to see the quote before getting excited.
+
+- Best for: dental groups with several locations and a marketing owner.
+- Price: price on request.
+- Why it stands out: proven in UK dental at scale, with integrations to practice management software.
+- Worth knowing: you cannot see the price without talking to sales, and it is built for volume, so a one-chair practice may pay for features it never opens.
+
+## 2. GatherUp
+
+GatherUp is the self-serve option for a single practice. According to its [pricing page](https://www.gatherup.com/pricing), Reputation Management costs USD 99 per month for one location, or USD 60 per month per location for multiple locations, billed annually with month-to-month available. It includes review requests, QR codes, custom feedback links, up to 300 SMS and 3,000 email credits per location per month, and AI-crafted replies across 100 or more sites.
+
+The page does not say how the Google request itself works beyond "feedback and review requests", so ask for a demo and check that every patient gets the Google link, not only the happy ones. Its custom feedback links are where a gating mistake could creep in.
+
+- Best for: a single practice with someone willing to set up and monitor a tool.
+- Price: USD 99 per month for one location, in US dollars.
+- Why it stands out: published prices, AI replies and a generous message allowance.
+- Worth knowing: someone on your team still has to feed it patient contacts and watch it, and the price is in USD, so your card statement will move with the exchange rate.
+
+## 3. Automis
 
 Automis is a done-for-you service rather than an app. We build the follow-up, connect it to your calendar, WhatsApp or CRM, and run it. For reviews that means a message goes to each patient after their appointment with your Google review link, replies to new reviews are drafted in your practice's voice, and a patient who writes back unhappy gets a private line to your practice manager.
 
@@ -69,28 +91,6 @@ On proof: with Clinica Santa Maria, a dental clinic, we built automation around 
 - Price: from 297 EUR per month.
 - Why it stands out: it handles the reply side and the unhappy patient, and it sits on the same system as your bookings and reminders.
 - Worth knowing: it is not a self-serve app you sign up for and configure yourself in an afternoon. We scope it with you first.
-
-## 2. Birdeye
-
-Birdeye is the large reputation platform. Its [pricing page](https://www.birdeye.com/pricing/) publishes no prices, only a form with location bands from 1 to 3 up to 1000 or more, and says pricing is built around what you deploy at your locations. It does have a real UK dental footprint: its case study with [mydentist](https://birdeye.com/uk/resources/case-studies/how-mydentist-hit-99-google-review-responses-and-streamlined-more-than-530-listings/) covers more than 530 listings and a 99% Google review response rate, and it lists an integration with UltimoDental.
-
-My read: it makes sense if you run a group with many sites and someone whose job is reputation. For a single practice, I would want to see the quote before getting excited.
-
-- Best for: dental groups with several locations and a marketing owner.
-- Price: price on request.
-- Why it stands out: proven in UK dental at scale, with integrations to practice management software.
-- Worth knowing: you cannot see the price without talking to sales, and it is built for volume, so a one-chair practice may pay for features it never opens.
-
-## 3. GatherUp
-
-GatherUp is the self-serve option for a single practice. According to its [pricing page](https://www.gatherup.com/pricing), Reputation Management costs USD 99 per month for one location, or USD 60 per month per location for multiple locations, billed annually with month-to-month available. It includes review requests, QR codes, custom feedback links, up to 300 SMS and 3,000 email credits per location per month, and AI-crafted replies across 100 or more sites.
-
-The page does not say how the Google request itself works beyond "feedback and review requests", so ask for a demo and check that every patient gets the Google link, not only the happy ones. Its custom feedback links are where a gating mistake could creep in.
-
-- Best for: a single practice with someone willing to set up and monitor a tool.
-- Price: USD 99 per month for one location, in US dollars.
-- Why it stands out: published prices, AI replies and a generous message allowance.
-- Worth knowing: someone on your team still has to feed it patient contacts and watch it, and the price is in USD, so your card statement will move with the exchange rate.
 
 ## 4. NiceJob
 

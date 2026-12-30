@@ -43,11 +43,11 @@ Five tools, one table. Prices checked in December 2026 on each vendor's own site
 
 | Tool | Best for | Starting price with quote follow-up | Key fact |
 |---|---|---|---|
-| Automis | Contractors who want replies handled and visits booked | From 297 EUR per month | Done for you, reads and answers replies |
 | ServiceM8 | UK tradespeople who want it cheap | £25 per month (Starter) | Follow-up on every plan, extra texts 5p each |
 | Powered Now | UK sole traders and small teams | Premium, £40 per user per month on monthly billing | Chasing only on the top plan |
 | Tradify | Trades that quote in detail | $51 per user per month (Pro) | Reminders from Pro, not on Lite |
 | Jobber | Home-service firms with a crew | $99 per month on annual billing (Connect) | Not on Core, priced in USD |
+| Automis | Contractors who want replies handled and visits booked | From 297 EUR per month | Done for you, reads and answers replies |
 
 ## How did I pick these five?
 
@@ -57,7 +57,47 @@ First, does follow-up exist on a plan at a sensible price, or is it hidden behin
 
 I left out tools where I could not confirm automatic follow-up on the vendor's site. Housecall Pro, Joist and Fergus all quote and invoice, but their pricing pages did not describe automatic estimate follow-up when I read them, so I have not ranked them here.
 
-## 1. Automis
+## 1. ServiceM8
+
+ServiceM8 is a job management app popular with UK tradespeople, and its [UK pricing page](https://www.servicem8.com/uk/pricing) lists quote follow-up on every plan, including the free one. It sends automated emails and texts to prompt clients about issued quotes.
+
+The plans run Free (£0, 30 jobs a month, no SMS), Starter £25 (50 jobs, 100+ texts), Growing £59 (150 jobs, 300+ texts), Premium £119 and Premium Plus £269. Extra texts cost 5p each. For a one-man band quoting a few jobs a week, Starter is hard to beat on cost.
+
+- Best for: UK sole traders and small crews who want follow-up without paying much.
+- Price: From £25 a month (Starter), unlimited users.
+- Why it stands out: Follow-up is on every plan, and it goes out by both email and text.
+- Worth knowing: Texts beyond your plan allowance are billed at 5p each, and the follow-up is a prompt, not a conversation.
+
+## 2. Powered Now
+
+Powered Now is built for UK trades, and its [pricing page](https://powerednow.com/pricing) shows prices ex VAT: Business £28 a month, Professional £32 per user and Premium £40 per user on monthly billing (cheaper if you pay annually, from £23.33, £26.67 and £33.33 a month).
+
+The catch is plain: "Automatic invoice & quote chasing" is listed only on Premium. If you buy Business or Professional and expect quotes to chase themselves, they will not.
+
+- Best for: UK sole traders and small teams who want quoting, invoicing and chasing in one place.
+- Price: Premium is £40 per user per month, or £33.33 on annual billing, ex VAT.
+- Why it stands out: Quote and invoice chasing sit together, so overdue payments get the same treatment as quiet quotes.
+- Worth knowing: Automatic chasing is only on the top plan, so the cheap headline price does not get you the feature.
+
+## 3. Tradify
+
+Tradify is aimed at trades that send detailed quotes. On its [pricing page](https://www.tradifyhq.com/pricing), Lite is $47 per user per month, Pro $51 and Plus $61. "Quote & Invoice Reminders" start at Pro, where the page says quotes and invoices "chase themselves for approval and payment". Pro also adds online acceptance and quote options, so a customer can pick between two specifications and accept with a tap.
+
+- Best for: electricians, plumbers and builders who quote in options and want customers to accept online.
+- Price: From $51 per user per month (Pro), with a 14 day free trial.
+- Why it stands out: Online acceptance and quote options make the "yes" easy once the customer is ready.
+- Worth knowing: Per user pricing in USD adds up for a crew, and the cheapest plan has email tracking only, not reminders.
+
+## 4. Jobber
+
+Jobber is a home-service platform popular with lawn, cleaning and renovation firms. Its [pricing page](https://getjobber.com/pricing/) says automated quote follow-ups, emailed or texted when a client has not responded, are included in Connect, Grow and Plus but not Core. Core is $29 a month on annual billing, Connect $99, Grow $149. All prices are in USD.
+
+- Best for: crews of several people running recurring home-service work.
+- Price: From $99 a month on annual billing ($139 monthly) for Connect.
+- Why it stands out: A full client hub, with follow-up in the mid tier rather than only the top one.
+- Worth knowing: Prices are USD only and the cheap Core plan has no quote follow-up.
+
+## 5. Automis
 
 Automis is not a quoting app. It sits beside whichever one you use and takes over the part where a quote goes quiet. We build it, connect it to your calendar, WhatsApp or CRM, and run it.
 
@@ -70,49 +110,9 @@ What it looks like in practice: three days after the quote, the customer gets a 
 - Why it stands out: It reads replies, answers questions and books the visit, instead of firing the same message on a timer.
 - Worth knowing: It is not a self-serve app you sign up for and configure in an afternoon. We set it up with you, and you pay for the service, not just the software.
 
-## 2. ServiceM8
-
-ServiceM8 is a job management app popular with UK tradespeople, and its [UK pricing page](https://www.servicem8.com/uk/pricing) lists quote follow-up on every plan, including the free one. It sends automated emails and texts to prompt clients about issued quotes.
-
-The plans run Free (£0, 30 jobs a month, no SMS), Starter £25 (50 jobs, 100+ texts), Growing £59 (150 jobs, 300+ texts), Premium £119 and Premium Plus £269. Extra texts cost 5p each. For a one-man band quoting a few jobs a week, Starter is hard to beat on cost.
-
-- Best for: UK sole traders and small crews who want follow-up without paying much.
-- Price: From £25 a month (Starter), unlimited users.
-- Why it stands out: Follow-up is on every plan, and it goes out by both email and text.
-- Worth knowing: Texts beyond your plan allowance are billed at 5p each, and the follow-up is a prompt, not a conversation.
-
-## 3. Powered Now
-
-Powered Now is built for UK trades, and its [pricing page](https://powerednow.com/pricing) shows prices ex VAT: Business £28 a month, Professional £32 per user and Premium £40 per user on monthly billing (cheaper if you pay annually, from £23.33, £26.67 and £33.33 a month).
-
-The catch is plain: "Automatic invoice & quote chasing" is listed only on Premium. If you buy Business or Professional and expect quotes to chase themselves, they will not.
-
-- Best for: UK sole traders and small teams who want quoting, invoicing and chasing in one place.
-- Price: Premium is £40 per user per month, or £33.33 on annual billing, ex VAT.
-- Why it stands out: Quote and invoice chasing sit together, so overdue payments get the same treatment as quiet quotes.
-- Worth knowing: Automatic chasing is only on the top plan, so the cheap headline price does not get you the feature.
-
-## 4. Tradify
-
-Tradify is aimed at trades that send detailed quotes. On its [pricing page](https://www.tradifyhq.com/pricing), Lite is $47 per user per month, Pro $51 and Plus $61. "Quote & Invoice Reminders" start at Pro, where the page says quotes and invoices "chase themselves for approval and payment". Pro also adds online acceptance and quote options, so a customer can pick between two specifications and accept with a tap.
-
-- Best for: electricians, plumbers and builders who quote in options and want customers to accept online.
-- Price: From $51 per user per month (Pro), with a 14 day free trial.
-- Why it stands out: Online acceptance and quote options make the "yes" easy once the customer is ready.
-- Worth knowing: Per user pricing in USD adds up for a crew, and the cheapest plan has email tracking only, not reminders.
-
-## 5. Jobber
-
-Jobber is a home-service platform popular with lawn, cleaning and renovation firms. Its [pricing page](https://getjobber.com/pricing/) says automated quote follow-ups, emailed or texted when a client has not responded, are included in Connect, Grow and Plus but not Core. Core is $29 a month on annual billing, Connect $99, Grow $149. All prices are in USD.
-
-- Best for: crews of several people running recurring home-service work.
-- Price: From $99 a month on annual billing ($139 monthly) for Connect.
-- Why it stands out: A full client hub, with follow-up in the mid tier rather than only the top one.
-- Worth knowing: Prices are USD only and the cheap Core plan has no quote follow-up.
-
 ## Where does a reminder sequence stop working?
 
-A reminder sequence stops working the moment the customer answers with anything other than "yes". Every tool above sends a prompt on a schedule. That does the job when the quote went quiet because the customer forgot, and it is the cheapest fix there is.
+A reminder sequence stops working the moment the customer answers with anything other than "yes". Every self-serve tool above sends a prompt on a schedule. That does the job when the quote went quiet because the customer forgot, and it is the cheapest fix there is.
 
 It does not help when the customer was silent for a reason. They wanted to know if you could start earlier. They wanted to know if the figure includes waste removal. They compared you with another quote and wanted a reason to pick you. A timer cannot answer any of that, so the reply lands in your inbox and waits for you to get off site. By then it is Thursday.
 

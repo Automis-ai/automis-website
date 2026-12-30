@@ -42,8 +42,8 @@ The table below gives the shape of each option. Prices checked in November 2026 
 
 | Option | Best for | Starting price | One key fact |
 |---|---|---|---|
-| 1. Automis AI receptionist | Small and mid-sized portfolios | From 297 EUR a month | Sorts emergencies from routine repairs, alerts only your on-call tech |
-| 2. Adiuvo | Lettings, block management, build-to-rent | Price on request | Property specialist, triages against your procedures, report by next morning |
+| 1. Adiuvo | Lettings, block management, build-to-rent | Price on request | Property specialist, triages against your procedures, report by next morning |
+| 2. Automis AI receptionist | Small and mid-sized portfolios | From 297 EUR a month | Sorts emergencies from routine repairs, alerts only your on-call tech |
 | 3. Moneypenny | Firms that want a person and a known brand | Price on request | Three-month minimum on schemes of 150 minutes or fewer |
 | 4. AnswerConnect | Small firms wanting a general live answering service | Price on request | Monthly minutes adjustable, 24/7 live answering |
 | 5. Your own on-call rota | Very small portfolios | Staff allowance plus callouts | Full control, but a person is always the first call |
@@ -77,18 +77,7 @@ I picked on four things: how well the option sorts real emergencies from the res
 
 A limit on my research: Adiuvo, Moneypenny and AnswerConnect do not publish prices, so I cannot give you a number for them. I am not repeating third-party blog figures because they disagree with each other. Ask for a written quote at your real night-call volume.
 
-## 1. Automis AI receptionist
-
-Automis, an AI automation agency that builds and runs these systems for small businesses across Europe, sets up an AI receptionist that answers tenant calls out of hours, asks the triage questions, and decides whether the call is an emergency or a routine repair. Emergencies go to your on-call technician by call or message, with a short summary of what the tenant said. Everything else becomes a logged ticket you read with your coffee.
-
-We built a receptionist for Clinica Santa Maria, a dental clinic in Lisbon, around missed calls, booking and no-shows. That is a different trade, and I will not claim a property result we do not have. What carries over is the mechanism: the phone gets answered every time, and the person behind it only hears about what needs them. For property, the rules are the work. We write them with you from your own past calls: what you dispatch, what you log, who is on call which night.
-
-- Best for: Small and mid-sized portfolios that want a flat monthly cost and a quiet night
-- Price: From 297 EUR a month
-- Why it stands out: It answers every call at once, so a burst pipe does not queue behind a lockout, and it wakes only the on-call tech
-- Worth knowing: It is done for you, not a self-serve app you configure in an afternoon, and it does not diagnose faults or promise a repair time
-
-## 2. Adiuvo
+## 1. Adiuvo
 
 Adiuvo is the specialist in this list. Its [own page](https://www.propertymark.co.uk/membership/industry-suppliers/adiuvo.html) says it handles out-of-hours calls for letting agents, estate agents, block managers and build-to-rent operators, on a telephone line branded as yours. Calls are triaged against your agreed procedures, contractors are sent only when a problem cannot wait for the next working day, and you receive a report on every call by the next morning. It also runs contractor helpdesks and an AI assistant called Adi for repair reports.
 
@@ -98,6 +87,17 @@ It says it serves over 400 clients across the UK and Ireland. I have not used it
 - Price: Price on request
 - Why it stands out: Property-only focus and a written report on every call by the next morning
 - Worth knowing: No published pricing, and a call centre bills for the volume of calls you generate
+
+## 2. Automis AI receptionist
+
+Automis, an AI automation agency that builds and runs these systems for small businesses across Europe, sets up an AI receptionist that answers tenant calls out of hours, asks the triage questions, and decides whether the call is an emergency or a routine repair. Emergencies go to your on-call technician by call or message, with a short summary of what the tenant said. Everything else becomes a logged ticket you read with your coffee.
+
+We built a receptionist for Clinica Santa Maria, a dental clinic in Lisbon, around missed calls, booking and no-shows. That is a different trade, and I will not claim a property result we do not have. What carries over is the mechanism: the phone gets answered every time, and the person behind it only hears about what needs them. For property, the rules are the work. We write them with you from your own past calls: what you dispatch, what you log, who is on call which night.
+
+- Best for: Small and mid-sized portfolios that want a flat monthly cost and a quiet night
+- Price: From 297 EUR a month
+- Why it stands out: It answers every call at once, so a burst pipe does not queue behind a lockout, and it wakes only the on-call tech
+- Worth knowing: It is done for you, not a self-serve app you configure in an afternoon, and it does not diagnose faults or promise a repair time
 
 ## 3. Moneypenny
 

@@ -34,13 +34,13 @@ faqs:
 
 Per uno studio medico il miglior software per le recensioni Google è quello che manda davvero la richiesta dopo ogni visita, e quale sia dipende da chi lo gestisce. Se hai una persona motivata e nessun budget, bastano un link di Google e un QR code. Se nessuno ha tempo, un servizio chiavi in mano batte qualsiasi app da configurare da soli.
 
-Ho co-fondato Automis e siamo in questa lista, quindi valuta la nostra scheda come valuteresti chiunque corregga il proprio compito. Ci metto per primi perché raccogliere e gestire le recensioni fa parte del follow-up con i pazienti che costruiamo per gli studi, e ho cercato di essere severo con la nostra voce "Da sapere" quanto con quelle degli altri. Se vuoi prima il quadro generale, la pagina sulle [automazioni con IA per studi e cliniche](/it/ai-automations) mostra cosa costruiamo attorno alla segreteria.
+Ho co-fondato Automis e siamo in questa lista, quindi valuta la nostra scheda come valuteresti chiunque corregga il proprio compito. Raccogliere e gestire le recensioni fa parte del follow-up con i pazienti che costruiamo per gli studi, e ho cercato di essere severo con la nostra voce "Da sapere" quanto con quelle degli altri. Se vuoi prima il quadro generale, la pagina sulle [automazioni con IA per studi e cliniche](/it/ai-automations) mostra cosa costruiamo attorno alla segreteria.
 
 | Opzione | Ideale per | Prezzo di partenza | Un dato chiave |
 |---|---|---|---|
-| Automis | Studi che vogliono tutto gestito da altri | Da 297 EUR al mese | Costruiamo e gestiamo noi, risposte e reclami privati compresi |
 | EmbedSocial | Studi che vogliono mostrare le recensioni sul sito | Da 29 USD al mese (piano gratuito disponibile) | Sito in italiano, widget per le recensioni Google |
 | GatherUp | Singoli studi con uno strumento in autonomia | 99 USD al mese, 1 sede | Richieste, QR code, risposte scritte con IA, prova di 14 giorni |
+| Automis | Studi che vogliono tutto gestito da altri | Da 297 EUR al mese | Costruiamo e gestiamo noi, risposte e reclami privati compresi |
 | Birdeye | Gruppi con più sedi | Prezzo su richiesta | Piattaforma grande, listino non pubblico |
 | Link Google e QR code | Chi parte da zero | Gratis | Manuale: qualcuno deve ricordarsi di mandarlo |
 
@@ -57,7 +57,29 @@ Ho scelto questi cinque perché ognuno risolve una versione diversa dello stesso
 
 Ho escluso gli strumenti di cui non riuscivo a confermare il prezzo o la vendita a studi italiani. Per questo non c'è Doctible: pur avendo un listino pubblico, il suo sito parla di studi odontoiatrici, chiropratici e oculistici e non cita l'Italia né integrazioni italiane, né risulta in italiano. Per lo stesso motivo non c'è NiceJob, che sul sito offre solo inglese e francese. Su ognuno dei cinque ho aggiunto, nella scheda, quello che non sono riuscito a confermare.
 
-## 1. Automis
+## 1. EmbedSocial
+
+EmbedSocial nasce soprattutto per mostrare le recensioni sul tuo sito, con widget che si aggiornano da Google. Il [sito è in italiano](https://embedsocial.com/it/) e la [pagina dei prezzi](https://embedsocial.com/pricing/) elenca il piano gratuito, Pro a 29 USD al mese, Pro Plus a 49 USD, Premium a 99 USD, più un piano Enterprise su misura. Ogni sede Google conta come una fonte, e la fatturazione annuale costa il 20% in meno. Il sito indica una prova di 7 giorni per i piani a pagamento e nessun vincolo di contratto.
+
+Il mio giudizio: è utile se il problema principale è esporre bene sul sito le recensioni che hai già. Per la richiesta automatica dopo la visita ho trovato una funzione "Raccogli Recensioni" nel menu, ma la pagina dei prezzi non dice cosa includa ogni piano, quindi chiedilo prima di pagare.
+
+- Ideale per: studi che hanno già recensioni e vogliono mostrarle sul sito.
+- Prezzo: da 29 USD al mese, con un piano gratuito; i prezzi sono in dollari.
+- Perché si distingue: interfaccia in italiano e prezzo d'ingresso basso.
+- Da sapere: la pagina dei prezzi non specifica quali funzioni di richiesta recensioni sono comprese in ciascun piano, e il pagamento è in dollari.
+
+## 2. GatherUp
+
+GatherUp è l'opzione self-service per un singolo studio. Secondo la sua [pagina dei prezzi](https://www.gatherup.com/pricing), il piano Reputation Management costa 99 USD al mese per una sede, oppure 60 USD al mese a sede per più sedi, con fatturazione annuale (c'è anche il mensile). Include richieste di recensione, risposte scritte con IA, sondaggi, QR code e monitoraggio su oltre 100 siti. La prova è di 14 giorni senza carta di credito.
+
+La pagina non indica le lingue supportate, quindi non posso confermarti che l'italiano ci sia. Chiedilo in demo, e verifica che il link di Google arrivi a tutti i pazienti e non solo ai più contenti.
+
+- Ideale per: un singolo studio con qualcuno disposto a configurare e controllare lo strumento.
+- Prezzo: 99 USD al mese per una sede.
+- Perché si distingue: prezzi pubblicati, risposte con IA e prova gratuita.
+- Da sapere: non ho potuto confermare l'italiano, serve comunque qualcuno che alimenti lo strumento con i contatti dei pazienti, e il prezzo è in dollari.
+
+## 3. Automis
 
 Automis è un servizio chiavi in mano, non un'app. Costruiamo noi il follow-up, lo colleghiamo al tuo calendario, a WhatsApp o al gestionale, e lo gestiamo. Per le recensioni significa che dopo ogni appuntamento parte un messaggio al paziente con il tuo link di Google, che le risposte alle nuove recensioni vengono preparate con il tono del tuo studio, e che il paziente che risponde scontento ha una linea privata verso il responsabile.
 
@@ -69,28 +91,6 @@ Sul fronte delle prove: con la Clinica Santa Maria, una clinica dentale, abbiamo
 - Prezzo: da 297 EUR al mese.
 - Perché si distingue: copre anche le risposte e il paziente scontento, e poggia sullo stesso sistema di prenotazioni e promemoria.
 - Da sapere: non è un'app a cui ti iscrivi e che configuri da solo in un pomeriggio. Prima definiamo insieme cosa serve.
-
-## 2. EmbedSocial
-
-EmbedSocial nasce soprattutto per mostrare le recensioni sul tuo sito, con widget che si aggiornano da Google. Il [sito è in italiano](https://embedsocial.com/it/) e la [pagina dei prezzi](https://embedsocial.com/pricing/) elenca il piano gratuito, Pro a 29 USD al mese, Pro Plus a 49 USD, Premium a 99 USD, più un piano Enterprise su misura. Ogni sede Google conta come una fonte, e la fatturazione annuale costa il 20% in meno. Il sito indica una prova di 7 giorni per i piani a pagamento e nessun vincolo di contratto.
-
-Il mio giudizio: è utile se il problema principale è esporre bene sul sito le recensioni che hai già. Per la richiesta automatica dopo la visita ho trovato una funzione "Raccogli Recensioni" nel menu, ma la pagina dei prezzi non dice cosa includa ogni piano, quindi chiedilo prima di pagare.
-
-- Ideale per: studi che hanno già recensioni e vogliono mostrarle sul sito.
-- Prezzo: da 29 USD al mese, con un piano gratuito; i prezzi sono in dollari.
-- Perché si distingue: interfaccia in italiano e prezzo d'ingresso basso.
-- Da sapere: la pagina dei prezzi non specifica quali funzioni di richiesta recensioni sono comprese in ciascun piano, e il pagamento è in dollari.
-
-## 3. GatherUp
-
-GatherUp è l'opzione self-service per un singolo studio. Secondo la sua [pagina dei prezzi](https://www.gatherup.com/pricing), il piano Reputation Management costa 99 USD al mese per una sede, oppure 60 USD al mese a sede per più sedi, con fatturazione annuale (c'è anche il mensile). Include richieste di recensione, risposte scritte con IA, sondaggi, QR code e monitoraggio su oltre 100 siti. La prova è di 14 giorni senza carta di credito.
-
-La pagina non indica le lingue supportate, quindi non posso confermarti che l'italiano ci sia. Chiedilo in demo, e verifica che il link di Google arrivi a tutti i pazienti e non solo ai più contenti.
-
-- Ideale per: un singolo studio con qualcuno disposto a configurare e controllare lo strumento.
-- Prezzo: 99 USD al mese per una sede.
-- Perché si distingue: prezzi pubblicati, risposte con IA e prova gratuita.
-- Da sapere: non ho potuto confermare l'italiano, serve comunque qualcuno che alimenti lo strumento con i contatti dei pazienti, e il prezzo è in dollari.
 
 ## 4. Birdeye
 

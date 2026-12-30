@@ -39,8 +39,8 @@ Io sono co-fondatore di Automis e siamo in questa lista, quindi valuta la nostra
 
 | Soluzione | Ideale per | Prezzo di partenza | Fatto chiave |
 |---|---|---|---|
-| Automis | Chi vuole il bot già pronto e gestito | Da 297 EUR al mese | Lo costruiamo noi, collegato a calendario e WhatsApp |
 | App WhatsApp Business | Studi con pochi messaggi | Nessun canone da pagare per l'app | Benvenuto e assenza, nessuna vera automazione |
+| Automis | Chi vuole il bot già pronto e gestito | Da 297 EUR al mese | Lo costruiamo noi, collegato a calendario e WhatsApp |
 | Wati | Team che costruiscono da soli | 59 € al mese (annuale) | 3 utenti e chatbot dal piano base |
 | Respond.io | Chi ha già un flusso definito | 79 USD al mese (annuale) | Flussi automatici dal piano da 159 USD |
 | Callbell | Piccoli team, budget ridotto | 14 € per agente al mese | Il bot avanzato costa 59 € al mese a parte |
@@ -54,18 +54,7 @@ Ho scelto soluzioni che uno studio italiano può comprare oggi e le ho giudicate
 
 C'è un costo che le pagine dei fornitori mettono in secondo piano: i messaggi. Oltre al canone, Meta addebita [per singolo messaggio consegnato](https://developers.facebook.com/docs/whatsapp/pricing). Quelli che ti scrive il cliente sono gratuiti, ogni numero ha 1.000 messaggi di servizio gratuiti al mese e i messaggi di marketing si pagano sempre. Chi manda molti promemoria o comunicazioni a molti clienti deve inserire questa voce nel budget accanto all'abbonamento.
 
-## 1. Automis
-
-Costruiamo l'assistente che risponde su WhatsApp, capisce cosa chiede la persona, propone gli orari liberi, scrive l'appuntamento sul calendario e passa la chat a un collega quando serve. Poi lo gestiamo noi, aggiornando risposte e regole man mano che lo studio cambia. Il nostro lavoro con A Difesa è un esempio diretto: abbiamo costruito un bot che risponde ai contatti arrivati da una campagna Meta di acquisizione contatti, così chi lascia i dati riceve subito una risposta invece di aspettare che qualcuno lo richiami.
-
-È la scelta giusta se non vuoi diventare tu l'esperto di bot e se il tuo tempo vale più del canone. Non lo è se ti piace configurare uno strumento da solo in un pomeriggio.
-
-- Ideale per: studi e piccole attività che vogliono smettere di rispondere a mano e non hanno tempo di configurare nulla.
-- Prezzo: da 297 EUR al mese.
-- Perché si distingue: è un servizio chiavo in mano, collegato a calendario, WhatsApp e gestionale, con qualcuno che lo mantiene e lo corregge.
-- Da sapere: non è un'app che attivi da solo, si parte da un lavoro di configurazione fatto insieme, e questo richiede qualche giorno prima del lancio.
-
-## 2. App WhatsApp Business (gratuita)
+## 1. App WhatsApp Business (gratuita)
 
 È il punto di partenza, e per molti studi anche quello di arrivo. Sulla [pagina del prodotto](https://whatsappbusiness.com/products/business-app/) Meta descrive il messaggio di benvenuto che accoglie chi inizia una conversazione e le risposte quando sei lontano dal telefono. Per uno studio con dieci richieste al giorno può essere sufficiente.
 
@@ -77,6 +66,17 @@ Se parti da qui, crea almeno un link diretto alla chat con il messaggio già scr
 - Prezzo: nessun canone da pagare per l'app.
 - Perché si distingue: la attivi oggi, senza fornitori e senza contratti.
 - Da sapere: niente conversazioni guidate, niente collegamento all'agenda. Quando i messaggi crescono ti tocca rispondere a mano o passare all'API.
+
+## 2. Automis
+
+Costruiamo l'assistente che risponde su WhatsApp, capisce cosa chiede la persona, propone gli orari liberi, scrive l'appuntamento sul calendario e passa la chat a un collega quando serve. Poi lo gestiamo noi, aggiornando risposte e regole man mano che lo studio cambia. Il nostro lavoro con A Difesa è un esempio diretto: abbiamo costruito un bot che risponde ai contatti arrivati da una campagna Meta di acquisizione contatti, così chi lascia i dati riceve subito una risposta invece di aspettare che qualcuno lo richiami.
+
+È la scelta giusta se non vuoi diventare tu l'esperto di bot e se il tuo tempo vale più del canone. Non lo è se ti piace configurare uno strumento da solo in un pomeriggio.
+
+- Ideale per: studi e piccole attività che vogliono smettere di rispondere a mano e non hanno tempo di configurare nulla.
+- Prezzo: da 297 EUR al mese.
+- Perché si distingue: è un servizio chiavo in mano, collegato a calendario, WhatsApp e gestionale, con qualcuno che lo mantiene e lo corregge.
+- Da sapere: non è un'app che attivi da solo, si parte da un lavoro di configurazione fatto insieme, e questo richiede qualche giorno prima del lancio.
 
 ## 3. Wati
 

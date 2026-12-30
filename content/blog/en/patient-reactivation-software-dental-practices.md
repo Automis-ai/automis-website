@@ -34,12 +34,12 @@ faqs:
 
 For most dental practices the best way to reactivate lapsed patients is whatever sends the first message this month, because the hard part is not the software, it is that nobody owns the list. If your practice system has a lapsed report and a receptionist with spare hours, start there. If nobody has the time, a done-for-you setup beats any tool you have to configure yourself.
 
-I co-founded Automis, and we are on this list, so grade our entry the way you would grade anyone marking their own homework. I put us first because winning back patients from your existing list is part of the follow-up we build for dental practices, and I have tried to be as hard on our "worth knowing" line as on everyone else's. For the wider picture of what we build, see our [AI automations for clinics](/ai-automations) page.
+I co-founded Automis, and we are on this list, so grade our entry the way you would grade anyone marking their own homework. Winning back patients from your existing list is part of the follow-up we build for dental practices, and I have tried to be as hard on our "worth knowing" line as on everyone else's. For the wider picture of what we build, see our [AI automations for clinics](/ai-automations) page.
 
 | Option | Best for | Starting price | One key fact |
 |---|---|---|---|
-| Automis | Practices that want it run for them | From 297 EUR per month | We build and run it from your existing patient list |
 | Agilio Grow | Dentally practices | Price on request | Email, SMS, WhatsApp and voice, bookings written back into Dentally |
+| Automis | Practices that want it run for them | From 297 EUR per month | We build and run it from your existing patient list |
 | Software of Excellence Automated Recalls | Practices already on that system | Price on request | SMS, email and post, templates included |
 | Dentally lapsed report plus calls | Practices with spare reception time | No price stated on the page | Lists patients not seen since a date you choose |
 | Mailchimp | Practices comfortable building their own email | Free, then 12.01 EUR per month (Essentials) | SMS is a paid add-on, no price on the page |
@@ -57,7 +57,18 @@ I picked these five because each one is a different answer to the same question:
 
 I left out US-only tools. Most of the reactivation results you see online come from US vendors, and I have not quoted any, because I could not find independent UK data on response rates. Treat any "35% of lapsed patients came back" claim as one vendor's best case.
 
-## 1. Automis
+## 1. Agilio Grow
+
+Agilio Grow is the specialist option for practices on Dentally. According to its [product page](https://agiliosoftware.com/igrow-ai/), its assistant follows up on missed appointments and overdue check-ups and chases lapsed patients, across email, SMS, WhatsApp and voice, with bookings written back into Dentally.
+
+My read: if you are on Dentally and want a tool rather than a service, this is the closest fit I found. The page names no other practice management system, so if you are on something else, ask before you get excited. Pricing is not on the page, only a demo request.
+
+- Best for: Dentally practices that want automated follow-up inside their existing system.
+- Price: price on request.
+- Why it stands out: it writes bookings straight back into Dentally and covers four channels.
+- Worth knowing: the page names Dentally as the only integration, and I could not see a published price.
+
+## 2. Automis
 
 Automis is a done-for-you service rather than an app. We take the lapsed list from your practice system, clean and segment it, write the messages in your practice's voice, and send them by SMS, email or WhatsApp. When a patient replies, the assistant can offer slots from your calendar and book them, so a reply becomes a diary entry and not a note on someone's desk.
 
@@ -69,17 +80,6 @@ We also check the consent side before anything goes out (more on that below), an
 - Price: from 297 EUR per month.
 - Why it stands out: it runs the whole loop, from cleaning the list to booking the reply, and sits on the same system as your reminders and missed call handling.
 - Worth knowing: it is not a self-serve app you sign up for and configure yourself in an afternoon. We scope it with you first.
-
-## 2. Agilio Grow
-
-Agilio Grow is the specialist option for practices on Dentally. According to its [product page](https://agiliosoftware.com/igrow-ai/), its assistant follows up on missed appointments and overdue check-ups and chases lapsed patients, across email, SMS, WhatsApp and voice, with bookings written back into Dentally.
-
-My read: if you are on Dentally and want a tool rather than a service, this is the closest fit I found. The page names no other practice management system, so if you are on something else, ask before you get excited. Pricing is not on the page, only a demo request.
-
-- Best for: Dentally practices that want automated follow-up inside their existing system.
-- Price: price on request.
-- Why it stands out: it writes bookings straight back into Dentally and covers four channels.
-- Worth knowing: the page names Dentally as the only integration, and I could not see a published price.
 
 ## 3. Software of Excellence Automated Recalls
 
