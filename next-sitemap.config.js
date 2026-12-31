@@ -229,6 +229,7 @@ const STATIC_PATHS = [
   "/it/blog/analisi-profilo-instagram-gratis",
   "/it/blog/come-farsi-consigliare-da-chatgpt",
   "/it/blog/analisi-sito-web-gratis-cosa-controllare",
+  "/it/blog/intelligenza-artificiale-per-medici-da-dove-iniziare",
   // Portuguese tools
   "/pt/tools",
   "/pt/tools/calculadora-chamadas-perdidas",
