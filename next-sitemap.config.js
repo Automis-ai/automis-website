@@ -219,6 +219,7 @@ const STATIC_PATHS = [
   "/pt/blog/chatbot-whatsapp-preco-quanto-custa",
   "/pt/blog/perfil-de-empresa-no-google-auditoria",
   "/pt/blog/como-aparecer-no-chatgpt",
+  "/pt/blog/melhores-chatbots-para-clinicas",
   "/it/blog/recupero-chiamate-perse-agenzia-immobiliare",
   "/it/blog/migliori-software-recensioni-google-studi-medici",
   "/it/blog/migliori-strumenti-automazione-dm-instagram",
